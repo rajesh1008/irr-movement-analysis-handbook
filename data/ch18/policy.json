@@ -1,0 +1,23 @@
+{
+ "cap_margin": {
+  "NOTICE": "0.60",
+  "SIGHT": "2.00",
+  "TERM": "0.05"
+ },
+ "notes": "Synthetic root-cause fixture for Chapter 18 (Rajesh Ranjan Mahapatra). Not calibrated to any institution.",
+ "releases": {
+  "R2.4": {
+   "note": "remaining life in whole 30-day months",
+   "term_rule": "months30"
+  },
+  "R2.5": {
+   "note": "remaining life in actual days over 365",
+   "term_rule": "days365"
+  }
+ },
+ "shock_pct": "1.00",
+ "verdict": {
+  "refute_max": "0.05",
+  "support_min": "0.25"
+ }
+}

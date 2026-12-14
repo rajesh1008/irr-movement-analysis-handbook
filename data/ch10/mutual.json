@@ -1,0 +1,13 @@
+{
+  "mutual_id": "MUT-ASH-CH10",
+  "notes": "Synthetic member-owned society for Chapter 10 (Rajesh Ranjan Mahapatra). Amounts in XTS thousands. Annual flows, valued at a flat annual-compounded rate with exact fractions.",
+  "assets": [
+    {"id": "FIXED-MORTGAGES", "principal": "100000", "rate": "0.05", "years": 5, "profile": "bullet"}
+  ],
+  "liabilities": [
+    {"id": "MEMBER-SHARES", "principal": "90000", "rate": "0.01", "years_modelled": 3, "profile": "bullet", "note": "behavioural life three years, administered rate 1.00 per cent paid annually"},
+    {"id": "MEMBER-SHARES-CONTRACTUAL", "principal": "90000", "rate": "0.01", "years_modelled": 0, "profile": "on_demand"}
+  ],
+  "base_rate": "0.04",
+  "shock_bp": 200
+}

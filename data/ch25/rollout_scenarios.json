@@ -1,0 +1,109 @@
+{
+ "gate_policy": {
+  "SHADOW_TO_PILOT": {
+   "min_shadow_days": 20,
+   "max_critical_errors": 0,
+   "min_recall": "0.95",
+   "min_precision": "0.85",
+   "max_reopened_rate": "0.10",
+   "require_fallback_drill_passed": true
+  },
+  "PILOT_TO_RELEASE": {
+   "min_pilot_pairs": 60,
+   "require_positive_honest_net_savings": true,
+   "max_peak_reviewer_utilization": "0.85",
+   "max_stale_rcsa_controls": 0,
+   "require_sr26_2_governance_signed": true,
+   "max_unacked_escalations": 0
+  },
+  "ROLLBACK_TRIGGER": {
+   "max_uncertain_fraction_u": "0.35",
+   "max_reopened_rate": "0.15",
+   "max_critical_errors": 0,
+   "max_consecutive_capacity_breach_days": 1,
+   "max_assistant_error_rate": "0.05"
+  },
+  "DECOMMISSION_GATE": {
+   "min_clean_production_days": 60,
+   "require_audit_archive_verified": true,
+   "require_fallback_hot_and_tested": true,
+   "protected_fallback_routes": [
+    "rules_only"
+   ]
+  }
+ },
+ "scenarios": {
+  "shadow_pass": {
+   "gate": "SHADOW_TO_PILOT",
+   "route": "assisted",
+   "shadow_days": 25,
+   "critical_errors": 0,
+   "recall": "0.97",
+   "precision": "0.89",
+   "reopened_rate": "0.08",
+   "fallback_drill_passed": true
+  },
+  "shadow_fail_critical": {
+   "gate": "SHADOW_TO_PILOT",
+   "route": "assisted",
+   "shadow_days": 22,
+   "critical_errors": 1,
+   "recall": "0.96",
+   "precision": "0.88",
+   "reopened_rate": "0.09",
+   "fallback_drill_passed": true
+  },
+  "pilot_pass": {
+   "gate": "PILOT_TO_RELEASE",
+   "route": "assisted",
+   "pilot_pairs": 80,
+   "honest_net_savings_xts_per_pair": "4.50",
+   "peak_reviewer_utilization": "0.78",
+   "stale_rcsa_controls": 0,
+   "sr26_2_governance_signed": true,
+   "unacked_escalations": 0
+  },
+  "pilot_fail_stale_rcsa": {
+   "gate": "PILOT_TO_RELEASE",
+   "route": "assisted",
+   "pilot_pairs": 80,
+   "honest_net_savings_xts_per_pair": "4.50",
+   "peak_reviewer_utilization": "0.78",
+   "stale_rcsa_controls": 2,
+   "sr26_2_governance_signed": true,
+   "unacked_escalations": 0
+  },
+  "live_healthy": {
+   "gate": "ROLLBACK_TRIGGER",
+   "route": "assisted",
+   "uncertain_fraction_u": "0.18",
+   "reopened_rate": "0.08",
+   "critical_errors": 0,
+   "consecutive_capacity_breach_days": 0,
+   "assistant_error_rate": "0.02"
+  },
+  "live_surge_rollback": {
+   "gate": "ROLLBACK_TRIGGER",
+   "route": "assisted",
+   "uncertain_fraction_u": "0.40",
+   "reopened_rate": "0.18",
+   "critical_errors": 0,
+   "consecutive_capacity_breach_days": 2,
+   "assistant_error_rate": "0.03"
+  },
+  "decommission_manual_ok": {
+   "gate": "DECOMMISSION_GATE",
+   "target_route": "manual",
+   "clean_production_days": 75,
+   "audit_archive_verified": true,
+   "fallback_hot_and_tested": true
+  },
+  "decommission_rules_blocked": {
+   "gate": "DECOMMISSION_GATE",
+   "target_route": "rules_only",
+   "clean_production_days": 90,
+   "audit_archive_verified": true,
+   "fallback_hot_and_tested": true
+  }
+ }
+}

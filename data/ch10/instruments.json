@@ -1,0 +1,8 @@
+{
+  "notes": "Synthetic instruments added for Chapter 10 (Rajesh Ranjan Mahapatra). NT-0006 is a capitalising fixed-rate note: interest accrues simple ACT/365F and is paid with the principal at maturity, so no cash arrives inside the earnings horizon.",
+  "positions": [
+    {"position_id": "NT-0006", "product": "capitalising_note", "side": "asset", "principal": "400000.00", "rate": "0.041",
+     "start": "2026-04-30", "maturity": "2030-04-30", "bdc": "following", "day_count": "ACT/365F",
+     "description": "four-year fixed-rate note held in the treasury portfolio; single payment of principal and accrued interest at maturity"}
+  ]
+}

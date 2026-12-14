@@ -1,0 +1,206 @@
+{
+  "ledger_id": "LED-20261209-DRB",
+  "description": "Opening case at line level: +12.0 (Tue 8 Dec official) to +8.6 (Wed 9 Dec reissue), drivers POSITION and CURVE",
+  "entity_id": "ENT-DRB",
+  "currency": "XTS",
+  "basis_id": "BASIS-CBS-12M",
+  "scenario_id": "SCN-PAR-UP-200",
+  "metric_id": "EARN_SENS_12M",
+  "unit": "XTS_mn",
+  "opening_state": "OPEN",
+  "default_close": "CLOSE",
+  "states": [
+    {
+      "state_id": "OPEN",
+      "run_id": "RUN-20261208-OFF",
+      "kind": "official",
+      "business_date": "2026-12-08",
+      "known_at": "2026-12-08T21:05:00",
+      "engine_version": "eng-7.2.0",
+      "assumption_set": "AS-1208",
+      "total": "12.0",
+      "supersedes": null
+    },
+    {
+      "state_id": "CF1",
+      "run_id": "CF-20261209-01",
+      "kind": "counterfactual",
+      "business_date": "2026-12-09",
+      "known_at": "2026-12-09T23:40:00",
+      "engine_version": "eng-7.2.0",
+      "assumption_set": "AS-1208",
+      "total": "7.0",
+      "supersedes": null,
+      "swapped": "closing positions"
+    },
+    {
+      "state_id": "CF2",
+      "run_id": "CF-20261209-02",
+      "kind": "counterfactual",
+      "business_date": "2026-12-09",
+      "known_at": "2026-12-10T00:25:00",
+      "engine_version": "eng-7.2.0",
+      "assumption_set": "AS-1208",
+      "total": "9.0",
+      "supersedes": null,
+      "swapped": "closing positions and closing curve"
+    },
+    {
+      "state_id": "CLOSE_ORIG",
+      "run_id": "RUN-20261209-OFF",
+      "kind": "official",
+      "business_date": "2026-12-09",
+      "known_at": "2026-12-09T20:15:00",
+      "engine_version": "eng-7.2.0",
+      "assumption_set": "AS-1208",
+      "total": "9.0",
+      "supersedes": null,
+      "superseded_by": "RUN-20261209-OFF-R2"
+    },
+    {
+      "state_id": "CLOSE",
+      "run_id": "RUN-20261209-OFF-R2",
+      "kind": "restatement",
+      "business_date": "2026-12-09",
+      "known_at": "2026-12-10T10:20:00",
+      "engine_version": "eng-7.2.1",
+      "assumption_set": "AS-1209",
+      "total": "8.6",
+      "supersedes": "RUN-20261209-OFF"
+    }
+  ],
+  "drivers": [
+    {
+      "driver_id": "POSITION",
+      "from": "OPEN",
+      "to": "CF1",
+      "owner": "line"
+    },
+    {
+      "driver_id": "CURVE",
+      "from": "CF1",
+      "to": "CF2",
+      "owner": "Market data owner"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "L01",
+      "product": "Fixed-rate mortgages",
+      "owner": "Mortgage desk",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "2.0",
+        "CF1": "1.8",
+        "CF2": "2.1",
+        "CLOSE_ORIG": "2.1",
+        "CLOSE": "2.1"
+      }
+    },
+    {
+      "line_id": "L02",
+      "product": "Variable-rate mortgages",
+      "owner": "Mortgage desk",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "5.0",
+        "CF1": "4.6",
+        "CF2": "5.4",
+        "CLOSE_ORIG": "5.4",
+        "CLOSE": "5.4"
+      }
+    },
+    {
+      "line_id": "L03",
+      "product": "SME loans",
+      "owner": "Business lending desk",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "2.5",
+        "CF1": "2.4",
+        "CF2": "2.6",
+        "CLOSE_ORIG": "2.6",
+        "CLOSE": "2.6"
+      }
+    },
+    {
+      "line_id": "L04",
+      "product": "Easy-access savings",
+      "owner": "Savings desk",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "3.0",
+        "CF1": "1.0",
+        "CF2": "1.5",
+        "CLOSE_ORIG": "1.5",
+        "CLOSE": "1.25"
+      }
+    },
+    {
+      "line_id": "L05",
+      "product": "Bonus savings",
+      "owner": "Savings desk",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "1.5",
+        "CF1": "0.7",
+        "CF2": "0.9",
+        "CLOSE_ORIG": "0.9",
+        "CLOSE": "0.75"
+      }
+    },
+    {
+      "line_id": "L06",
+      "product": "Term deposits",
+      "owner": "Savings desk",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "-1.5",
+        "CF1": "-1.3",
+        "CF2": "-1.6",
+        "CLOSE_ORIG": "-1.6",
+        "CLOSE": "-1.6"
+      }
+    },
+    {
+      "line_id": "L07",
+      "product": "Wholesale funding",
+      "owner": "Treasury funding desk",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "-1.0",
+        "CF1": "-1.9",
+        "CF2": "-1.7",
+        "CLOSE_ORIG": "-1.7",
+        "CLOSE": "-1.7"
+      }
+    },
+    {
+      "line_id": "L08",
+      "product": "SME tranche matured 9 Dec",
+      "owner": "Business lending desk",
+      "cohort": "matured",
+      "values": {
+        "OPEN": "0.5",
+        "CF1": "0",
+        "CF2": "0",
+        "CLOSE_ORIG": "0",
+        "CLOSE": "0"
+      }
+    },
+    {
+      "line_id": "L09",
+      "product": "Fixed mortgages originated 9 Dec",
+      "owner": "Mortgage desk",
+      "cohort": "new",
+      "values": {
+        "OPEN": "0",
+        "CF1": "-0.3",
+        "CF2": "-0.2",
+        "CLOSE_ORIG": "-0.2",
+        "CLOSE": "-0.2"
+      }
+    }
+  ],
+  "notes": "Synthetic. Values are line contributions to EARN_SENS_12M under SCN-PAR-UP-200 in XTS millions. CF1 and CF2 are the two recorded counterfactual runs of Chapter 1; line values are the per-line output of the same runs. Allocation convention: each liability line is credited with the income on the deemed reinvestment of its balance at the transfer-pricing rate, so partly passed-through savings lines carry positive contributions."
+}

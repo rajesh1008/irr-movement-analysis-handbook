@@ -1,0 +1,115 @@
+{
+ "currency": "XTS",
+ "routes": [
+  "manual",
+  "rules_only",
+  "statistical",
+  "assisted"
+ ],
+ "rates": {
+  "analyst_rate_xts_per_min": "2.00",
+  "senior_rate_xts_per_min": "3.50",
+  "compute_rate_xts_per_min": "0.25",
+  "delay_sla_cost_xts_per_min": "0.00"
+ },
+ "per_pair_tool_cost_xts": {
+  "manual": "0.00",
+  "rules_only": "1.75",
+  "statistical": "3.00",
+  "assisted": "4.00"
+ },
+ "surge_model": {
+  "daily_volume": 30,
+  "base_reviewers": 2,
+  "reviewer_shift_min": 360,
+  "u_values": [
+   "0.05",
+   "0.10",
+   "0.15",
+   "0.20",
+   "0.25",
+   "0.30",
+   "0.35",
+   "0.40",
+   "0.45",
+   "0.50",
+   "0.55",
+   "0.60"
+  ],
+  "profiles": {
+   "manual": {
+    "clear": {
+     "unattended_runtime_min": "0",
+     "analyst_touch_min": "22",
+     "exception_investigation_min": "1",
+     "rework_min": "1",
+     "escalation_min": "1",
+     "followup_min": "1"
+    },
+    "uncertain": {
+     "unattended_runtime_min": "0",
+     "analyst_touch_min": "26",
+     "exception_investigation_min": "10",
+     "rework_min": "4",
+     "escalation_min": "4",
+     "followup_min": "2"
+    }
+   },
+   "rules_only": {
+    "clear": {
+     "unattended_runtime_min": "2",
+     "analyst_touch_min": "11",
+     "exception_investigation_min": "1",
+     "rework_min": "1",
+     "escalation_min": "1",
+     "followup_min": "1"
+    },
+    "uncertain": {
+     "unattended_runtime_min": "2",
+     "analyst_touch_min": "16",
+     "exception_investigation_min": "10",
+     "rework_min": "4",
+     "escalation_min": "3",
+     "followup_min": "2"
+    }
+   },
+   "statistical": {
+    "clear": {
+     "unattended_runtime_min": "4",
+     "analyst_touch_min": "8",
+     "exception_investigation_min": "1",
+     "rework_min": "1",
+     "escalation_min": "1",
+     "followup_min": "1"
+    },
+    "uncertain": {
+     "unattended_runtime_min": "4",
+     "analyst_touch_min": "16",
+     "exception_investigation_min": "11",
+     "rework_min": "6",
+     "escalation_min": "4",
+     "followup_min": "3"
+    }
+   },
+   "assisted": {
+    "clear": {
+     "unattended_runtime_min": "4",
+     "analyst_touch_min": "5",
+     "exception_investigation_min": "0",
+     "rework_min": "1",
+     "escalation_min": "1",
+     "followup_min": "1"
+    },
+    "uncertain": {
+     "unattended_runtime_min": "6",
+     "analyst_touch_min": "15",
+     "exception_investigation_min": "12",
+     "rework_min": "10",
+     "escalation_min": "6",
+     "followup_min": "5"
+    }
+   }
+  }
+ },
+ "notes": "Synthetic desk adoption unit-economics and surge-capacity parameters for Chapter 25 (The Interest Rate Risk Movement Analysis Handbook, Rajesh Ranjan Mahapatra)."
+}

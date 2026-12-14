@@ -1,0 +1,26 @@
+{
+ "notes": "Synthetic triage policy for Chapter 17 (Rajesh Ranjan Mahapatra). Costs are explicitly hypothetical teaching inputs.",
+ "baseline_folder": "../ch16",
+ "business_date": "2027-02-01",
+ "bands": [["SMALL", "0"], ["MEDIUM", "25000"], ["LARGE", "100000"]],
+ "explained_tolerance_abs": "5000",
+ "explained_tolerance_rel": "0.01",
+ "matrix": {
+  "EXPLAINED":   {"SMALL": "P4", "MEDIUM": "P4", "LARGE": "P3"},
+  "EXPECTED":    {"SMALL": "P4", "MEDIUM": "P4", "LARGE": "P3"},
+  "PARTIAL":     {"SMALL": "P3", "MEDIUM": "P2", "LARGE": "P1"},
+  "UNEXPLAINED": {"SMALL": "P3", "MEDIUM": "P2", "LARGE": "P1"}
+ },
+ "routes": {"P1": "ESCALATE", "P2": "INVESTIGATE", "P3": "REVIEW", "P4": "LOG"},
+ "minutes": {"P1": 90, "P2": 45, "P3": 20, "P4": 0},
+ "hard_conditions": ["STALE-SOURCE", "UNCHANGED-WHILE-REFERENCE-MOVED", "INCOMPLETE-FEED", "MISSING-SOURCE"],
+ "reference_move_pct": "0.005",
+ "reference_sources": ["CRV-XTS", "CRV-DEP"],
+ "capacity_minutes": 120,
+ "capacity_grid": [0, 30, 60, 90, 120, 150, 180, 240, 300],
+ "cost_per_minute": "3.00",
+ "miss_fixed": "5000",
+ "miss_rate": "0.05",
+ "data_owners": {"CRV-XTS": "MARKET-DATA", "CRV-DEP": "TREASURY-PRICING", "POS-MTG": "MORTGAGE-OPERATIONS",
+                 "POS-DEP": "DEPOSIT-OPERATIONS", "POS-SME": "BUSINESS-OPERATIONS", "BEH-REGISTER": "MODEL-OWNER"}
+}

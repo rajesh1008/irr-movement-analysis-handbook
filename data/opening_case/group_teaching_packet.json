@@ -1,0 +1,14 @@
+{
+  "case_id": "TC-GROUP-01",
+  "group_id": "GRP",
+  "business_date": "2026-12-09",
+  "metric_id": "EARN_SENS_12M",
+  "unit": "XTS_mn",
+  "local_moves": {
+    "BANK-WEST": "7",
+    "BANK-HARBOUR": "-3"
+  },
+  "local_trigger": "6",
+  "group_trigger": "10",
+  "note": "Teaching packet for Chapter 1 section 1.11 (synthetic). Not the hidden acceptance case."
+}

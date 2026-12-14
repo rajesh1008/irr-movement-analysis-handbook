@@ -1,0 +1,2 @@
+event_id,key,event_type,effective_date,amount,reason,known_at
+XE-01,LN-0107,REMOVAL,2027-01-29,300000.00,TRANSFER_OUT to ENT-CBG,2027-01-29T12:00:00

@@ -1,0 +1,16 @@
+{
+  "treasury_unit": "TREASURY",
+  "treasury_basis": "same",
+  "treasury_scenario": "same",
+  "rules": {
+    "LN-0001": {"type": "fixed", "rate": "0.0290"},
+    "LN-0002": {"type": "fixed", "rate": "0.0310"},
+    "LN-0003": {"type": "fixed", "rate": "0.0320"},
+    "LN-0005": {"type": "floating", "premium": "0.0015"},
+    "DP-0002": {"type": "floating", "premium": "-0.0025"},
+    "DP-0003": {"type": "fixed", "rate": "0.0300"},
+    "DP-0004": {"type": "fixed", "rate": "0.0315"}
+  },
+  "replacement": {"type": "matched_forward", "premium": "0.0000"},
+  "notes": "Synthetic funds-transfer pricing for Chapter 9. Fixed rules: matched-term rate set when the position was booked. Floating rules: the position's own reference (fixing or forward) plus a premium. Replacement tranches: the scenario forward over the replacement interval. The business unit pays FTP on assets and receives it on liabilities; the treasury unit takes the other side."
+}

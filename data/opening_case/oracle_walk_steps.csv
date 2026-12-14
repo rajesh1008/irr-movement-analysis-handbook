@@ -1,0 +1,7 @@
+walk_id,driver_order,driver_id,signed_delta,residual_status
+W-20261209-DRB-CLOSED,1,POSITION,-5.0,explained
+W-20261209-DRB-CLOSED,2,CURVE,2.0,explained
+W-20261209-DRB-CLOSED,3,UNEXPLAINED,0.0,within_tolerance
+W-20261209-DRB-OPEN,1,POSITION,-5.0,explained
+W-20261209-DRB-OPEN,2,CURVE,2.0,explained
+W-20261209-DRB-OPEN,3,UNEXPLAINED,-0.4,open

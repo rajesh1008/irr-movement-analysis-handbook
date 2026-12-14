@@ -1,0 +1,16 @@
+{
+ "notes": "Synthetic evidence retrieval and agent governance policy for Chapter 21 (Rajesh Ranjan Mahapatra).",
+ "default_context": {
+  "entity_id": "ENT-DRB",
+  "decision_date": "2027-02-01",
+  "product": "BANKING-BOOK",
+  "metric": "EARN_SENS_12M",
+  "scenario_id": "SCN-PAR-UP-200",
+  "jurisdiction": "UK-SYNTH"
+ },
+ "authoritative_doc_types": ["POLICY", "SIGNED_REPORT"],
+ "untrusted_doc_types": ["DESK_NOTE"],
+ "citation_gate_required_before_commentary": true,
+ "metadata_filter_before_rerank": true,
+ "human_signoff_required": true
+}

@@ -1,0 +1,8 @@
+line_id,headline,entity_id,currency_basis,scenario_id,metric_id,presented_value,presented_unit,presentation
+E1,"Earnings at risk, +200 bp",ENT-DRB,local,SCN-PAR-UP-200,EARN_SENS_12M,2.00,XTS_mn,adverse_loss
+E2,"Value at risk, +200 bp",ENT-DRB,local,SCN-PAR-UP-200,EV_SENS,2.77,XTS_mn,adverse_loss
+E3,"Earnings at risk, -200 bp",ENT-DRB,local,SCN-PAR-DN-200,EARN_SENS_12M,0.00,XTS_mn,adverse_loss_floored
+E4,"Earnings at risk, subsidiary, +200 bp (thousands)",ENT-CBG,local,SCN-PAR-UP-200,EARN_SENS_12M,2028,XTS_thousand,adverse_loss
+E5,"Earnings change, +200 bp",ENT-DRB,local,SCN-PAR-UP-200,EARN_SENS_12M,+2.00,XTS_mn,shock_minus_base
+E6,"Group earnings at risk, +200 bp (translated)",ENT-GRP,translated,SCN-PAR-UP-200,EARN_SENS_12M,3.30,XTR_mn,adverse_loss
+E7,"Value at risk, -200 bp",ENT-DRB,local,SCN-PAR-DN-200,EV_SENS,0.00,XTS_mn,adverse_loss_floored

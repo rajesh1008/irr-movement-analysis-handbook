@@ -1,0 +1,7 @@
+segment,description,unit,balance,floor_abs,seasonal,peer,launch,sources,owner
+MTG-FIXED,"fixed-rate mortgages, retail",XTS,2400000000,1000.00,none,,,CRV-XTS|POS-MTG|BEH-REGISTER,MORTGAGE-DESK
+DEP-SIGHT,"sight deposits, retail",XTS,1800000000,1000.00,month_end,,,CRV-XTS|POS-DEP|BEH-REGISTER,DEPOSIT-DESK
+DEP-TERM,"term deposits, retail",XTS,900000000,1000.00,none,,,CRV-DEP|POS-DEP,DEPOSIT-DESK
+SME-LOAN,"small business loans, reported weekly",XTS,300000000,1000.00,none,,,CRV-XTS|POS-SME,BUSINESS-DESK
+BOND-HTM,held-to-maturity bond,XTS,150000000,500.00,none,,,CRV-XTS,TREASURY-DESK
+MTG-GREEN,"energy-efficient home mortgage, new product",XTS,60000000,1000.00,none,MTG-FIXED,2027-01-25,CRV-XTS|POS-MTG|BEH-REGISTER,MORTGAGE-DESK

@@ -1,0 +1,22 @@
+key,entity,note
+DP-0002,BANK-NORTH,retail deposit book
+DP-0004,BANK-NORTH,retail deposit book
+LN-0001,BANK-NORTH,amortising loan
+LN-0002,BANK-NORTH,residential mortgage
+LN-0003,BANK-NORTH,revolving facility
+LN-0005,BANK-SOUTH,commercial loan
+NT-0006,BANK-SOUTH,treasury note held by the southern entity
+HG-0001,BANK-SOUTH,hedge
+LN-0101,BANK-NORTH,Chapter 12 population
+LN-0102,BANK-NORTH,Chapter 12 population
+LN-0103,BANK-NORTH,Chapter 12 population
+LN-0104,BANK-NORTH,Chapter 12 population
+LN-0105,BANK-NORTH,Chapter 12 population
+LN-0106,BANK-NORTH,Chapter 12 population
+LN-0107,BANK-NORTH,Chapter 12 population
+LN-0201,BANK-SOUTH,Chapter 12 population
+LN-0202A,BANK-SOUTH,Chapter 12 population
+LN-0202B,BANK-SOUTH,Chapter 12 population
+LN-0203,BANK-SOUTH,Chapter 12 population
+LN-0301,BANK-SOUTH,Chapter 12 population
+LN-0302,BANK-SOUTH,Chapter 12 population

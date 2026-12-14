@@ -1,0 +1,15 @@
+{
+ "notes": "Synthetic aggregation policy for Chapter 15 (Rajesh Ranjan Mahapatra).",
+ "scenarios": ["SCN-PAR-UP-200", "SCN-PAR-DN-200", "SCN-TWIST-STEEP", "SCN-SHORT-UP-100"],
+ "behavioural": true,
+ "beta_current": null,
+ "beta_what_if": 0.10,
+ "local_trigger_value": "10000",
+ "group_trigger_value": "10000",
+ "local_trigger_earn": "10",
+ "group_trigger_earn": "10",
+ "heat_unit": "5000",
+ "heat_symbols": ["--", "-", ".", "+", "++"],
+ "entity_order": ["BANK-NORTH", "BANK-SOUTH"],
+ "bridge_order": ["POSITIONS", "CURVES", "FX", "ASSUMPTIONS", "METHOD"]
+}

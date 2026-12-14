@@ -1,0 +1,51 @@
+{
+ "notes": "Synthetic daily case engine policy for Chapter 20 (Rajesh Ranjan Mahapatra). Links Ch19 restatements (RST-001, RST-002), Ch17 triage log, and Ch15 Investigation 4 two-level routing.",
+ "clock_policy": {
+  "timezone": "Europe/London (fixed local bank time, ISO-8601)",
+  "comparison_rule": "ISO-8601 lexicographic comparison in single timezone"
+ },
+ "now": "2027-02-10T12:00:00",
+ "metric": "EARN_SENS_12M",
+ "unit": "XTS_mn",
+ "local_trigger": "10",
+ "group_trigger": "10",
+ "desk_lead": "IRRBB-DESK-LEAD",
+ "default_approver": "HEAD-OF-ALM",
+ "deputy_approver": "DEPUTY-HEAD-OF-ALM",
+ "automated_closure_allowed": false,
+ "suppression_cannot_close_local_cases": true,
+ "default_owners": {
+  "RESTATEMENT-NOTICE": "REGULATORY-REPORTING-LEAD",
+  "TRIAGE-HARD-BLOCK": "TREASURY-PRICING-LEAD",
+  "TRIAGE-REVIEW": "IRR-ANALYST-1",
+  "LOCAL-OFFSET-BREACH": "ENTITY-RISK-LEAD"
+ },
+ "default_approvers": {
+  "RESTATEMENT-NOTICE": "HEAD-OF-ALM",
+  "TRIAGE-HARD-BLOCK": "HEAD-OF-ALM",
+  "TRIAGE-REVIEW": "ALM-REVIEWER",
+  "LOCAL-OFFSET-BREACH": "HEAD-OF-ALM"
+ },
+ "roster": {
+  "REGULATORY-REPORTING-LEAD": "ACTIVE",
+  "TREASURY-PRICING-LEAD": "ACTIVE",
+  "IRR-ANALYST-1": "ACTIVE",
+  "ENTITY-RISK-LEAD": "ACTIVE",
+  "IRRBB-DESK-LEAD": "ACTIVE",
+  "HEAD-OF-ALM": "ACTIVE",
+  "DEPUTY-HEAD-OF-ALM": "ACTIVE",
+  "ALM-REVIEWER": "ACTIVE",
+  "R.MAHA-REVIEWER": "ACTIVE",
+  "ABSENT-OWNER-1": "ABSENT"
+ },
+ "allowed_human_reviewers": [
+  "R.MAHA-REVIEWER",
+  "HEAD-OF-ALM",
+  "DEPUTY-HEAD-OF-ALM",
+  "IRRBB-DESK-LEAD",
+  "ALM-REVIEWER",
+  "REGULATORY-REPORTING-LEAD",
+  "TREASURY-PRICING-LEAD",
+  "ENTITY-RISK-LEAD"
+ ]
+}

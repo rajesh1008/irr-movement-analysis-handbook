@@ -1,0 +1,74 @@
+[
+  {
+    "event_id": "EVT-01",
+    "timestamp": "2027-02-11T17:10:00",
+    "actor": "MARKET-DATA-FEED",
+    "node_id": "QT-XTR-5Y",
+    "kind": "QUOTE_RECEIVED",
+    "detail": "XTR 5Y swap quote 3.20% received before 18:00 cutoff"
+  },
+  {
+    "event_id": "EVT-02",
+    "timestamp": "2027-02-11T17:15:00",
+    "actor": "MARKET-DATA-FEED",
+    "node_id": "QT-LATE-5Y",
+    "kind": "QUOTE_RECEIVED",
+    "detail": "Provisional XTS 5Y swap quote 4.10% captured before 18:00 cutoff"
+  },
+  {
+    "event_id": "EVT-03",
+    "timestamp": "2027-02-11T18:00:00",
+    "actor": "CLOSE-CONTROLLER",
+    "node_id": "CRV-XTS-20270211",
+    "kind": "CUTOFF_LOCKED",
+    "detail": "Official 18:00 market data cutoff closed for 2027-02-11"
+  },
+  {
+    "event_id": "EVT-04",
+    "timestamp": "2027-02-11T18:20:00",
+    "actor": "ALCO-CHAIR",
+    "node_id": "ALCO-PACK-20270211",
+    "kind": "OUTPUT_SIGNED",
+    "detail": "ALCO-PACK-20270211 v1 signed and distributed to 3 recipients"
+  },
+  {
+    "event_id": "EVT-05",
+    "timestamp": "2027-02-11T18:35:00",
+    "actor": "REG-REPORTING-LEAD",
+    "node_id": "REG-RET-20270211",
+    "kind": "OUTPUT_SIGNED",
+    "detail": "REG-RET-20270211 v1 signed and filed with supervisor"
+  },
+  {
+    "event_id": "EVT-06",
+    "timestamp": "2027-02-11T18:40:00",
+    "actor": "SOUTH-CFO",
+    "node_id": "SUB-SOUTH-LOCAL-20270211",
+    "kind": "OUTPUT_SIGNED",
+    "detail": "SUB-SOUTH-LOCAL-20270211 v1 signed (XTR curve only)"
+  },
+  {
+    "event_id": "EVT-07",
+    "timestamp": "2027-02-11T19:45:00",
+    "actor": "BROKER-SETTLEMENT-FEED",
+    "node_id": "QT-LATE-5Y",
+    "kind": "LATE_QUOTE_ARRIVED",
+    "detail": "Late market quote QT-LATE-5Y arrived at 19:45:00 (105 min post-cutoff): 4.10% -> 4.35% (+25 bp)"
+  },
+  {
+    "event_id": "EVT-08",
+    "timestamp": "2027-02-11T20:00:00",
+    "actor": "INCIDENT-LEAD",
+    "node_id": "INC-20270211-01",
+    "kind": "HISTORICAL_FREEZE",
+    "detail": "Immutable historical snapshots frozen with SHA-256 digests prior to reissue"
+  },
+  {
+    "event_id": "EVT-09",
+    "timestamp": "2027-02-11T20:15:00",
+    "actor": "INCIDENT-LEAD",
+    "node_id": "INC-20270211-01",
+    "kind": "REISSUE_AUTHORIZED",
+    "detail": "Dependent outputs ALCO-PACK-20270211 and REG-RET-20270211 cleared for v2 reissue; SUB-SOUTH-LOCAL-20270211 untouched"
+  }
+]

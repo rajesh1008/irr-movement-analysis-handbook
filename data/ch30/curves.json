@@ -1,0 +1,57 @@
+{
+  "CRV-XTS-20270304v1": {
+    "curve_id": "CRV-XTS-20270304v1",
+    "currency": "XTS",
+    "as_of": "2027-03-04",
+    "version": 1,
+    "supersedes": null,
+    "known_at": "2027-03-04T18:00:00",
+    "pillars": {"0": "0.0350", "1": "0.0360", "2": "0.0375", "3": "0.0385", "5": "0.0400"}
+  },
+  "CRV-XTR-20270304v1": {
+    "curve_id": "CRV-XTR-20270304v1",
+    "currency": "XTR",
+    "as_of": "2027-03-04",
+    "version": 1,
+    "supersedes": null,
+    "known_at": "2027-03-04T18:00:00",
+    "pillars": {"0": "0.0280", "1": "0.0290", "2": "0.0300", "3": "0.0310", "5": "0.0320"}
+  },
+  "CRV-XTS-20270305v1": {
+    "curve_id": "CRV-XTS-20270305v1",
+    "currency": "XTS",
+    "as_of": "2027-03-05",
+    "version": 1,
+    "supersedes": null,
+    "known_at": "2027-03-05T17:45:00",
+    "pillars": {"0": "0.0360", "1": "0.0370", "2": "0.0385", "3": "0.0395", "5": "0.0410"}
+  },
+  "CRV-XTS-20270305v2": {
+    "curve_id": "CRV-XTS-20270305v2",
+    "currency": "XTS",
+    "as_of": "2027-03-05",
+    "version": 2,
+    "supersedes": "CRV-XTS-20270305v1",
+    "known_at": "2027-03-05T18:25:00",
+    "pillars": {"0": "0.0380", "1": "0.0395", "2": "0.0415", "3": "0.0425", "5": "0.0445"}
+  },
+  "CRV-XTR-20270305v1": {
+    "curve_id": "CRV-XTR-20270305v1",
+    "currency": "XTR",
+    "as_of": "2027-03-05",
+    "version": 1,
+    "supersedes": null,
+    "known_at": "2027-03-05T18:00:00",
+    "pillars": {"0": "0.0290", "1": "0.0300", "2": "0.0315", "3": "0.0325", "5": "0.0340"}
+  },
+  "CRV-XTS-20270305v3": {
+    "curve_id": "CRV-XTS-20270305v3",
+    "currency": "XTS",
+    "as_of": "2027-03-05",
+    "version": 3,
+    "supersedes": "CRV-XTS-20270305v2",
+    "known_at": "2027-03-05T21:10:00",
+    "pillars": {"0": "0.0390", "1": "0.0405", "2": "0.0425", "3": "0.0435", "5": "0.0455"},
+    "note": "Examiner post-approval vintage change scenario"
+  }
+}

@@ -1,0 +1,126 @@
+{
+ "2026-12-15": {
+  "BOND-HTM": {
+   "band": "SMALL",
+   "class": "EXPECTED",
+   "failures": {},
+   "final": "P4",
+   "matrix": "P4",
+   "route": "LOG",
+   "x": "0"
+  },
+  "DEP-SIGHT": {
+   "band": "SMALL",
+   "class": "EXPECTED",
+   "failures": {},
+   "final": "P4",
+   "matrix": "P4",
+   "route": "LOG",
+   "x": "-2238969/100"
+  },
+  "DEP-TERM": {
+   "band": "SMALL",
+   "class": "EXPECTED",
+   "failures": {},
+   "final": "P4",
+   "matrix": "P4",
+   "route": "LOG",
+   "x": "-9308"
+  },
+  "MTG-FIXED": {
+   "band": "SMALL",
+   "class": "EXPECTED",
+   "failures": {
+    "POS-MTG": [
+     "INCOMPLETE-FEED"
+    ]
+   },
+   "final": "P1",
+   "matrix": "P4",
+   "route": "BLOCKED",
+   "x": "-6500"
+  }
+ },
+ "2027-02-01": {
+  "BOND-HTM": {
+   "band": "SMALL",
+   "class": "EXPECTED",
+   "failures": {},
+   "final": "P4",
+   "matrix": "P4",
+   "route": "LOG",
+   "x": "0"
+  },
+  "DEP-SIGHT": {
+   "band": "SMALL",
+   "class": "EXPECTED",
+   "failures": {},
+   "final": "P4",
+   "matrix": "P4",
+   "route": "LOG",
+   "x": "-1562037/100"
+  },
+  "DEP-TERM": {
+   "band": "SMALL",
+   "class": "EXPECTED",
+   "failures": {
+    "CRV-DEP": [
+     "STALE-SOURCE",
+     "UNCHANGED-WHILE-REFERENCE-MOVED"
+    ]
+   },
+   "final": "P1",
+   "matrix": "P4",
+   "route": "BLOCKED",
+   "x": "3100"
+  },
+  "MTG-FIXED": {
+   "band": "LARGE",
+   "class": "EXPLAINED",
+   "failures": {},
+   "final": "P3",
+   "matrix": "P3",
+   "route": "REVIEW",
+   "x": "-1250000"
+  },
+  "MTG-GREEN": {
+   "band": "SMALL",
+   "class": "UNEXPLAINED",
+   "failures": {},
+   "final": "P3",
+   "matrix": "P3",
+   "route": "REVIEW",
+   "x": "22000"
+  }
+ },
+ "feeds_2027-02-01": {
+  "BEH-REGISTER": [],
+  "CRV-DEP": [
+   "STALE-SOURCE",
+   "UNCHANGED-WHILE-REFERENCE-MOVED"
+  ],
+  "CRV-XTS": [],
+  "POS-DEP": [],
+  "POS-MTG": []
+ },
+ "replay": {
+  "120": {
+   "caught": 5,
+   "minutes": 1160,
+   "miss_cost": "0",
+   "missed": 0
+  },
+  "30": {
+   "caught": 0,
+   "minutes": 420,
+   "miss_cost": "38380",
+   "missed": 5
+  },
+  "60": {
+   "caught": 2,
+   "minutes": 550,
+   "miss_cost": "22980",
+   "missed": 3
+  }
+ }
+}

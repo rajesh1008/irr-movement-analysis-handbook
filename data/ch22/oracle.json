@@ -1,0 +1,194 @@
+{
+  "case_count": 5,
+  "csv_matches_json": true,
+  "false_friend": {
+    "balances_arithmetically": true,
+    "base_case_id": "CASE-OPEN",
+    "base_total_change": "-21/5",
+    "case_id": "CASE-FALSE-FRIEND",
+    "clause_sum": "-21/5",
+    "completeness": "3/4",
+    "expected_codes": [
+      "INVENTED-DRIVER",
+      "OMITTED-UNCERTAINTY"
+    ],
+    "overall": "7/16",
+    "reported_residual": "0",
+    "true_residual": "-2/5"
+  },
+  "investigation5": {
+    "narrative_mean_completeness": "1",
+    "narrative_mean_overall": "1",
+    "template_mean_completeness": "37/48",
+    "template_mean_overall": "181/192"
+  },
+  "ledgers": {
+    "CASE-CLOSED": {
+      "closing": "-27/2",
+      "drivers": {
+        "CURVE-SHIFT": {
+          "allowed_verbs": [
+            "contributes",
+            "coincides"
+          ],
+          "amount": "-21/10",
+          "currency": "EUR",
+          "reporting_amount": "-21/10",
+          "unit": "EURm"
+        },
+        "DEPOSIT-BETA": {
+          "allowed_verbs": [
+            "causes",
+            "contributes",
+            "coincides"
+          ],
+          "amount": "-6/5",
+          "currency": "EUR",
+          "reporting_amount": "-6/5",
+          "unit": "EURm"
+        },
+        "NEW-BUSINESS": {
+          "allowed_verbs": [
+            "coincides"
+          ],
+          "amount": "-1/5",
+          "currency": "EUR",
+          "reporting_amount": "-1/5",
+          "unit": "EURm"
+        }
+      },
+      "explained_total": "-7/2",
+      "material_residual": false,
+      "narrative_completeness": "1",
+      "opening": "-10",
+      "required_items": 3,
+      "residual": "0",
+      "stale_authority": false,
+      "template_completeness": "2/3",
+      "total_change": "-7/2"
+    },
+    "CASE-MULTI-CCY": {
+      "closing": "-457/20",
+      "drivers": {
+        "EUR-CURVE": {
+          "allowed_verbs": [
+            "contributes",
+            "coincides"
+          ],
+          "amount": "-3/2",
+          "currency": "EUR",
+          "reporting_amount": "-3/2",
+          "unit": "EURm"
+        },
+        "FX-TRANSLATION": {
+          "allowed_verbs": [
+            "contributes",
+            "coincides"
+          ],
+          "amount": "-7/20",
+          "currency": "EUR",
+          "reporting_amount": "-7/20",
+          "unit": "EURm"
+        },
+        "USD-LOCAL-RATE": {
+          "allowed_verbs": [
+            "causes",
+            "contributes",
+            "coincides"
+          ],
+          "amount": "-11/10",
+          "currency": "USD",
+          "reporting_amount": "-1",
+          "unit": "USDm"
+        }
+      },
+      "explained_total": "-57/20",
+      "material_residual": false,
+      "narrative_completeness": "1",
+      "opening": "-20",
+      "required_items": 3,
+      "residual": "0",
+      "stale_authority": false,
+      "template_completeness": "2/3",
+      "total_change": "-57/20"
+    },
+    "CASE-OPEN": {
+      "closing": "-81/5",
+      "drivers": {
+        "CURVE-PARALLEL": {
+          "allowed_verbs": [
+            "contributes",
+            "coincides"
+          ],
+          "amount": "-5/2",
+          "currency": "EUR",
+          "reporting_amount": "-5/2",
+          "unit": "EURm"
+        },
+        "DEPOSIT-BETA": {
+          "allowed_verbs": [
+            "causes",
+            "contributes",
+            "coincides"
+          ],
+          "amount": "-8/5",
+          "currency": "EUR",
+          "reporting_amount": "-8/5",
+          "unit": "EURm"
+        },
+        "MIX-SHIFT": {
+          "allowed_verbs": [
+            "coincides"
+          ],
+          "amount": "3/10",
+          "currency": "EUR",
+          "reporting_amount": "3/10",
+          "unit": "EURm"
+        }
+      },
+      "explained_total": "-19/5",
+      "material_residual": true,
+      "narrative_completeness": "1",
+      "opening": "-12",
+      "required_items": 4,
+      "residual": "-2/5",
+      "stale_authority": false,
+      "template_completeness": "3/4",
+      "total_change": "-21/5"
+    },
+    "CASE-STALE-AUTH": {
+      "closing": "-47/5",
+      "drivers": {
+        "CURVE-SLOPE": {
+          "allowed_verbs": [
+            "contributes",
+            "coincides"
+          ],
+          "amount": "-9/10",
+          "currency": "EUR",
+          "reporting_amount": "-9/10",
+          "unit": "EURm"
+        },
+        "PREPAY-RECAL": {
+          "allowed_verbs": [
+            "contributes",
+            "coincides"
+          ],
+          "amount": "-1/2",
+          "currency": "EUR",
+          "reporting_amount": "-1/2",
+          "unit": "EURm"
+        }
+      },
+      "explained_total": "-7/5",
+      "material_residual": false,
+      "narrative_completeness": "1",
+      "opening": "-8",
+      "required_items": 2,
+      "residual": "0",
+      "stale_authority": true,
+      "template_completeness": "1",
+      "total_change": "-7/5"
+    }
+  }
+}

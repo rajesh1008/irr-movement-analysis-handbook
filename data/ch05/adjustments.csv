@@ -1,0 +1,6 @@
+adj_id,entity_id,effective_date,received_at,amount,description
+ADJ-1211-01,ENT-DRB,2026-12-11,2026-12-12T09:00:00,-0.3,savings rate change keyed late for business date Friday 11 Dec
+ADJ-1213-01,ENT-DRB,2026-12-13,2026-12-14T08:00:00,-0.2,mortgage completion dated Sunday 13 Dec
+ADJ-1214-01,ENT-DRB,2026-12-14,2026-12-15T09:45:00,0.05,term deposit break notified Tuesday morning for Monday
+ADJ-1224-01,ENT-DRB,2026-12-24,2026-12-26T11:00:00,0.15,wholesale trade amendment for Christmas Eve received on Saturday 26 Dec
+ADJ-1225-01,ENT-DRB,2026-12-25,2026-12-28T15:00:00,-0.1,standing-order mortgage overpayment dated Christmas Day

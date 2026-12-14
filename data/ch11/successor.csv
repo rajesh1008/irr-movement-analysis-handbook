@@ -1,0 +1,7 @@
+old_key,new_key,relation,effective_date,known_at,reason,amount
+DP-0001,DP-0004,ROLLOVER,2027-01-15,2027-01-15T09:00:00,proceeds of the matured three-month deposit placed again,
+LN-0101,LN-0201,REFINANCE,2027-01-29,2027-01-29T10:00:00,"borrower refinanced into a longer facility with 10,000 new money",
+LN-0102,LN-0202A,SPLIT,2027-01-29,2027-01-29T10:30:00,facility divided into two tranches,150000.00
+LN-0102,LN-0202B,SPLIT,2027-01-29,2027-01-29T10:30:00,facility divided into two tranches,250000.00
+LN-0103,LN-0203,MERGE,2027-01-29,2027-01-29T11:00:00,two loans of one borrower consolidated,
+LN-0104,LN-0203,MERGE,2027-01-29,2027-01-29T11:00:00,two loans of one borrower consolidated,

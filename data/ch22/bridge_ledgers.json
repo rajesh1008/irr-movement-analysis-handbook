@@ -1,0 +1,219 @@
+{
+  "cases": [
+    {
+      "case_id": "CASE-CLOSED",
+      "kind": "closed_bridge",
+      "run_id": "RUN-2027-02-02-CLOSED",
+      "business_date": "2027-02-02",
+      "entity_id": "BANK-NORTH",
+      "metric": "dEVE_PAR_UP_200",
+      "reporting_currency": "EUR",
+      "reporting_unit": "EURm",
+      "opening": "-10.00",
+      "closing": "-13.50",
+      "authority_id": "AUTH-2027-Q1-NORTH",
+      "current_authority_id": "AUTH-2027-Q1-NORTH",
+      "authority_status": "CURRENT",
+      "residual_owner": "",
+      "drivers": [
+        {
+          "driver_id": "CURVE-SHIFT",
+          "amount": "-2.10",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "-2.10",
+          "evidence_id": "EV-2201-01",
+          "evidence_level": "ACCOUNTING_IDENTITY",
+          "counterfactual_rerun": false,
+          "falsifier_passed": false,
+          "description": "parallel and slope curve shift"
+        },
+        {
+          "driver_id": "DEPOSIT-BETA",
+          "amount": "-1.20",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "-1.20",
+          "evidence_id": "EV-2201-02",
+          "evidence_level": "COUNTERFACTUAL_VERIFIED",
+          "counterfactual_rerun": true,
+          "falsifier_passed": true,
+          "description": "sight deposit pass-through repricing"
+        },
+        {
+          "driver_id": "NEW-BUSINESS",
+          "amount": "-0.20",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "-0.20",
+          "evidence_id": "EV-2201-03",
+          "evidence_level": "OBSERVED_COMOVEMENT",
+          "counterfactual_rerun": false,
+          "falsifier_passed": false,
+          "description": "fixed-rate mortgage origination"
+        }
+      ]
+    },
+    {
+      "case_id": "CASE-OPEN",
+      "kind": "open_residual",
+      "run_id": "RUN-2027-02-03-OPEN",
+      "business_date": "2027-02-03",
+      "entity_id": "BANK-NORTH",
+      "metric": "dEVE_PAR_UP_200",
+      "reporting_currency": "EUR",
+      "reporting_unit": "EURm",
+      "opening": "-12.00",
+      "closing": "-16.20",
+      "authority_id": "AUTH-2027-Q1-NORTH",
+      "current_authority_id": "AUTH-2027-Q1-NORTH",
+      "authority_status": "CURRENT",
+      "residual_owner": "ALM-MODEL-OWNER",
+      "drivers": [
+        {
+          "driver_id": "CURVE-PARALLEL",
+          "amount": "-2.50",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "-2.50",
+          "evidence_id": "EV-2202-01",
+          "evidence_level": "ACCOUNTING_IDENTITY",
+          "counterfactual_rerun": false,
+          "falsifier_passed": false,
+          "description": "parallel yield curve shift"
+        },
+        {
+          "driver_id": "DEPOSIT-BETA",
+          "amount": "-1.60",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "-1.60",
+          "evidence_id": "EV-2202-02",
+          "evidence_level": "COUNTERFACTUAL_VERIFIED",
+          "counterfactual_rerun": true,
+          "falsifier_passed": true,
+          "description": "recalibrated deposit beta"
+        },
+        {
+          "driver_id": "MIX-SHIFT",
+          "amount": "0.30",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "0.30",
+          "evidence_id": "EV-2202-03",
+          "evidence_level": "OBSERVED_COMOVEMENT",
+          "counterfactual_rerun": false,
+          "falsifier_passed": false,
+          "description": "term-deposit cohort migration"
+        }
+      ]
+    },
+    {
+      "case_id": "CASE-MULTI-CCY",
+      "kind": "multi_currency",
+      "run_id": "RUN-2027-02-04-MCCY",
+      "business_date": "2027-02-04",
+      "entity_id": "GROUP-CONSOLIDATED",
+      "metric": "dEVE_PAR_UP_200",
+      "reporting_currency": "EUR",
+      "reporting_unit": "EURm",
+      "opening": "-20.00",
+      "closing": "-22.85",
+      "authority_id": "AUTH-2027-Q1-GROUP",
+      "current_authority_id": "AUTH-2027-Q1-GROUP",
+      "authority_status": "CURRENT",
+      "residual_owner": "",
+      "drivers": [
+        {
+          "driver_id": "EUR-CURVE",
+          "amount": "-1.50",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "-1.50",
+          "evidence_id": "EV-2203-01",
+          "evidence_level": "ACCOUNTING_IDENTITY",
+          "counterfactual_rerun": false,
+          "falsifier_passed": false,
+          "description": "euro sovereign and swap curve move"
+        },
+        {
+          "driver_id": "USD-LOCAL-RATE",
+          "amount": "-1.10",
+          "currency": "USD",
+          "unit": "USDm",
+          "fx_rate": "10/11",
+          "reporting_amount": "-1.00",
+          "evidence_id": "EV-2203-02",
+          "evidence_level": "COUNTERFACTUAL_VERIFIED",
+          "counterfactual_rerun": true,
+          "falsifier_passed": true,
+          "description": "US subsidiary local rate shock translated at 1.10 USD/EUR"
+        },
+        {
+          "driver_id": "FX-TRANSLATION",
+          "amount": "-0.35",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "-0.35",
+          "evidence_id": "EV-2203-03",
+          "evidence_level": "ACCOUNTING_IDENTITY",
+          "counterfactual_rerun": false,
+          "falsifier_passed": false,
+          "description": "EUR/USD translation revaluation"
+        }
+      ]
+    },
+    {
+      "case_id": "CASE-STALE-AUTH",
+      "kind": "stale_authority",
+      "run_id": "RUN-2027-02-05-STALE",
+      "business_date": "2027-02-05",
+      "entity_id": "BANK-NORTH",
+      "metric": "dEVE_PAR_UP_200",
+      "reporting_currency": "EUR",
+      "reporting_unit": "EURm",
+      "opening": "-8.00",
+      "closing": "-9.40",
+      "authority_id": "AUTH-2026-Q3-SUPERSEDED",
+      "current_authority_id": "AUTH-2027-Q1-NORTH",
+      "authority_status": "STALE",
+      "residual_owner": "",
+      "drivers": [
+        {
+          "driver_id": "CURVE-SLOPE",
+          "amount": "-0.90",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "-0.90",
+          "evidence_id": "EV-2204-01",
+          "evidence_level": "ACCOUNTING_IDENTITY",
+          "counterfactual_rerun": false,
+          "falsifier_passed": false,
+          "description": "steepening curve shift"
+        },
+        {
+          "driver_id": "PREPAY-RECAL",
+          "amount": "-0.50",
+          "currency": "EUR",
+          "unit": "EURm",
+          "fx_rate": "1",
+          "reporting_amount": "-0.50",
+          "evidence_id": "EV-2204-02",
+          "evidence_level": "ACCOUNTING_IDENTITY",
+          "counterfactual_rerun": true,
+          "falsifier_passed": false,
+          "description": "prepayment CPR recalibration pending falsifier check"
+        }
+      ]
+    }
+  ]
+}

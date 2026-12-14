@@ -1,0 +1,7 @@
+business_date,segment,id,kind,description
+2026-06-17,MTG-FIXED,INC-0617,MOVEMENT,prepayment parameter loaded with the wrong unit
+2026-10-14,DEP-SIGHT,INC-1014,MOVEMENT,deposit feed delivered twice
+2026-11-20,SME-LOAN,INC-1120,MOVEMENT,loan book mapped to the wrong segment
+2026-12-15,MTG-FIXED,INC-1215,SOURCE,position feed incomplete: 397 of 412 rows
+2027-01-20,MTG-FIXED,INC-0120,MOVEMENT,behavioural run used a superseded prepayment curve
+2027-02-01,DEP-TERM,INC-0201,SOURCE,deposit pricing curve stale: the 29 January curve was reused

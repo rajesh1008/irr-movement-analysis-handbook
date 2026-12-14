@@ -1,0 +1,20 @@
+{
+  "book_id": "BK-DRB-CH09",
+  "owner": "Earnings risk owner, ENT-DRB",
+  "measure": "EARN_SENS_12M: twelve-month net interest income under the shock scenario less under the base scenario, same positions, same curve, same parameters",
+  "horizon_months": 12,
+  "positions": "Chapter 6 tape of PF-DRB-CH06 at the as-of date, plus the commercial book in commercial_book.json",
+  "parameters": "../ch08/parameters.csv (resolved for the pair's parameter date)",
+  "accrual": "contractual interest inside the horizon, pro rata by actual days of each period; replacement and administered lines ACT/365F",
+  "balance_rule": "constant balance sheet: every scheduled or maturing principal inside the horizon is replaced like for like from its payment date to the horizon end at the scenario's simple forward over that interval plus the position's replacement spread; the demand deposit keeps its balance; the swap notional steps down without replacement",
+  "replacement_spread": {"LN-0001": "0.0270", "LN-0002": "0.0140", "LN-0003": "0.0360", "LN-0005": "0.0210", "DP-0003": "-0.0020", "DP-0004": "-0.0030"},
+  "units": {"LN-0001": "RETAIL", "LN-0002": "RETAIL", "DP-0002": "RETAIL", "DP-0003": "RETAIL", "DP-0004": "RETAIL", "LN-0003": "COMMERCIAL", "LN-0005": "COMMERCIAL", "HG-0001": "TREASURY", "LN-0004": "RETAIL", "DP-0001": "RETAIL"},
+  "chain": {
+    "x0": {"as_of": "2027-01-28", "curve": "CRV-XTS-20270128", "params_date": "2027-01-29"},
+    "x1": {"as_of": "2027-01-29", "curve": "CRV-XTS-20270129", "params_date": "2027-02-01"},
+    "factors": {"P": "positions (tape as-of date and its horizon)", "C": "curve", "M": "behavioural parameter set"},
+    "pair": "PAIR-PAR-UP-200",
+    "feasibility": "a curve dated after the positions' as-of date is future information and is refused"
+  },
+  "notes": "Synthetic book and conventions for Chapter 9 (Rajesh Ranjan Mahapatra)."
+}

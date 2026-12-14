@@ -1,0 +1,5 @@
+dependency_id,stage,criticality,live_status,prior_signed_age_hours,fallback_mode,requires_provisional_banner,escalation_target,notes
+MARKET_CURVE_FEED,PRE_RELEASE,HIGH,FAILED_TIMEOUT,18,PRIOR_SIGNED_CURVE_WITH_BANNER,Y,MARKET_DATA_OPS,Vendor feed timed out 12 min before cutoff; prior signed curve is 18h old (<= 24h cap)
+BEHAVIOUR_ENGINE,VALUATION,HIGH,HEALTHY,0,NONE_NEEDED,N,NONE,Operating normally
+RISK_WAREHOUSE_SYNC,POST_APPROVAL,MEDIUM,DEGRADED_DELAY,6,DIRECT_SIGNED_PACK_DELIVERY,Y,IT_RUN_CONTROL,Warehouse replica lagging; deliver signed pack directly with reconciliation ticket
+LEGACY_CURVE_BACKUP,PRE_RELEASE,HIGH,FAILED_TIMEOUT,36,PRIOR_SIGNED_CURVE_WITH_BANNER,Y,CRO_ESCALATION,Prior signed backup is 36h old (> 24h cap) -> triggers DEPENDENCY-HARD-STOP

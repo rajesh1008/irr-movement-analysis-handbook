@@ -1,0 +1,6 @@
+user_id,full_name,role,can_author,can_approve,effective_from,effective_to,status,change_reason
+A.PATEL,Ananya Patel,ALM_WALK_AUTHOR,Y,N,2026-01-01T00:00:00,2027-03-15T14:30:00,ACTIVE,Standard walk author
+A.PATEL,Ananya Patel,ACTING_DESK_APPROVER,Y,Y,2027-03-15T14:30:00,2027-03-15T18:00:00,ACTIVE,Temporary mid-day cover during cutoff
+M.CHEN,Marcus Chen,ALM_DESK_APPROVER,N,Y,2026-01-01T00:00:00,2028-12-31T23:59:59,ACTIVE,Independent designated approver
+R.GOMEZ,Rosa Gomez,ALM_DESK_APPROVER,N,Y,2026-01-01T00:00:00,2027-03-15T14:00:00,REVOKED,Transferred to Treasury Trading at 14:00
+S.OKAFOR,Samuel Okafor,RISK_CONTROL_OFFICER,N,N,2026-01-01T00:00:00,2028-12-31T23:59:59,ACTIVE,Breach notification and control oversight

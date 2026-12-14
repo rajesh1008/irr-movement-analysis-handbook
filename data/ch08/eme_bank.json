@@ -1,0 +1,15 @@
+{
+  "bank_id": "BANK-EME-SYN",
+  "unit": "XTS millions",
+  "notes": "Synthetic emerging-market-style bank for Chapter 8. No figure is estimated from any survey; the shape (floating or short loans, heavy time-deposit funding, low-rate demand deposits) follows the research lead cited in the chapter.",
+  "assets": [
+    {"segment": "floating and short business loans", "amount": "550", "reprices_in_horizon": true, "beta": "1.00"},
+    {"segment": "fixed household and long loans", "amount": "300", "reprices_in_horizon": false, "beta": "0.00"},
+    {"segment": "government securities held to maturity", "amount": "150", "reprices_in_horizon": false, "beta": "0.00"}
+  ],
+  "liabilities_total": "900",
+  "fast_segment": {"name": "time deposits and market funding", "beta": "0.85", "rate": "0.0600"},
+  "slow_segment": {"name": "demand and savings deposits", "beta": "0.15", "rate": "0.0010"},
+  "equity": "100",
+  "shock_bp": 100
+}

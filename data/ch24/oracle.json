@@ -1,0 +1,111 @@
+{
+ "dependencies": {
+  "BEHAVIOUR_ENGINE": {
+   "action": "NORMAL_LIVE",
+   "blocked": false,
+   "code": "LIVE-OK"
+  },
+  "LEGACY_CURVE_BACKUP": {
+   "action": "HARD_STOP",
+   "blocked": true,
+   "code": "DEPENDENCY-HARD-STOP"
+  },
+  "MARKET_CURVE_FEED": {
+   "action": "DETERMINISTIC_FALLBACK",
+   "blocked": false,
+   "code": "FALLBACK-ACTIVE"
+  },
+  "RISK_WAREHOUSE_SYNC": {
+   "action": "DETERMINISTIC_FALLBACK",
+   "blocked": false,
+   "code": "FALLBACK-ACTIVE"
+  }
+ },
+ "governance": {
+  "component_count": 10,
+  "counts_by_category": {
+   "DETERMINISTIC_WORKFLOW": 3,
+   "END_USER_TOOL": 2,
+   "GENERATIVE_OR_AGENTIC_ASSISTANT": 2,
+   "TRADITIONAL_QUANT_MODEL": 3
+  },
+  "excluded_footnote_3_count": 2,
+  "in_sr_26_2_count": 3
+ },
+ "lost_ack": {
+  "idempotent_attempts": 2,
+  "idempotent_logical_count": 1,
+  "naive_non_idempotent_logical_count": 2
+ },
+ "rcsa": {
+  "by_control_type": {
+   "CORRECTIVE": 1,
+   "DETECTIVE": 3,
+   "PREVENTIVE": 4
+  },
+  "control_count": 8,
+  "stale_controls": [
+   "CTRL-04",
+   "CTRL-06"
+  ],
+  "total_adjusted_residual_xts": "2100000",
+  "total_inherent_xts": "5600000",
+  "total_nominal_residual_xts": "1150000",
+  "total_stale_exposure_gap_xts": "950000"
+ },
+ "recovery": {
+  "aborted_versions": [
+   "REL-2027-03-15-v1"
+  ],
+  "latest_delivered_by_pack": {
+   "PACK-2027-03-12": {
+    "manifest_hash": "bc94418551b14281197e8249b63c5089a23c9a8ff7afc75166b95f3aa1dab948",
+    "receiver_receipt_id": "RCPT-20270312-001",
+    "release_version": "REL-2027-03-12-v1"
+   },
+   "PACK-2027-03-15": {
+    "manifest_hash": "0a9c2d2d70f683286aaf922577b2ac013eff9e98a2836046723cbc298502ad9d",
+    "receiver_receipt_id": "RCPT-20270315-002",
+    "release_version": "REL-2027-03-15-v2"
+   }
+  },
+  "total_events": 13,
+  "v2_matches_live_clean_hash": true
+ },
+ "role_change": {
+  "independent_approver_ok": true,
+  "revoked_approver_code": "AUTHORITY-REVOKED",
+  "self_approval_code": "SOD-VIOLATION"
+ },
+ "slot_hashes": {
+  "ASSUMPTIONS": "13012d78f549b7b19353083faba9aae6907e2e3754d2a96c7517d267fa0b715c",
+  "CURVES": "59b45b9ca3b89826f162cac9d8925adea8bb71acca50b6c9ae56d443b3bfde97",
+  "FX": "8aac0c205a281d1fd853c7c3b4307e6210da54e2e95df39a200c04544ded7fa4",
+  "METHOD": "8429520208628da9e4849976d541e1a0ca25525f8ed989f35f4137f5782af3cc",
+  "POSITIONS": "ef47a3b4e801b024f5594f6ecd90a3e6c02fc9215b91cd7462964faf81ebe4cb"
+ },
+ "stale_curve_hash": "48475409f7d2a8674214de17e264e6f3e192e687bad6f1e973956428130c6fee",
+ "stale_manifest_hash": "34bf79e0e9491b60e3e5dd059633fb2f991f9f9cce253a36126eb22446ac395a",
+ "stale_mutation": {
+  "block_code": "STALE-SIGN-OFF-BLOCKED",
+  "exception_breach_code": "EXCEPTION-BREACH-NOTIFIED",
+  "exit_code": 2,
+  "idempotency_key": "ESC-bb06186ce4959583",
+  "mutated_slots": [
+   "CURVES"
+  ],
+  "within_breach_cutoff": true
+ },
+ "v1_manifest_hash": "6e3928f86022cfe0f75f455bc070b062b50fa4f1ee59d41669c7bf778dd81320",
+ "v2_manifest_hash": "0a9c2d2d70f683286aaf922577b2ac013eff9e98a2836046723cbc298502ad9d",
+ "walk": {
+  "breach_excess_xts": "450000",
+  "closing_xts": "-2450000",
+  "drivers_total_xts": "-600000",
+  "limit_xts": "-2000000",
+  "movement_xts": "-600000",
+  "opening_xts": "-1850000",
+  "residual_xts": "0",
+  "suspected_breach": true
+ }
+}

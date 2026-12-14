@@ -1,0 +1,70 @@
+{
+ "notes": "Synthetic games for the Part 3 examination (Rajesh Ranjan Mahapatra). Same format as data/ch14/games.json.",
+ "games": {
+  "base": {
+   "title": "Examination base case: balance, rate and exchange rate",
+   "kernel": "product",
+   "factors": [
+    "balance",
+    "rate",
+    "fx"
+   ],
+   "old": {
+    "balance": "200000",
+    "rate": "0.030",
+    "fx": "1"
+   },
+   "new": {
+    "balance": "240000",
+    "rate": "0.036",
+    "fx": "0.90"
+   }
+  },
+  "floored": {
+   "title": "Examination boundary case: a floor of 3.2 per cent binds at the opening",
+   "kernel": "floored_product",
+   "params": {
+    "floor": "0.032",
+    "rate": "rate"
+   },
+   "factors": [
+    "balance",
+    "rate",
+    "fx"
+   ],
+   "old": {
+    "balance": "200000",
+    "rate": "0.030",
+    "fx": "1"
+   },
+   "new": {
+    "balance": "240000",
+    "rate": "0.036",
+    "fx": "0.90"
+   }
+  },
+  "on_floor": {
+   "title": "Examination boundary case: the opening rate sits exactly on the floor",
+   "kernel": "floored_product",
+   "params": {
+    "floor": "0.032",
+    "rate": "rate"
+   },
+   "factors": [
+    "balance",
+    "rate",
+    "fx"
+   ],
+   "old": {
+    "balance": "200000",
+    "rate": "0.032",
+    "fx": "1"
+   },
+   "new": {
+    "balance": "240000",
+    "rate": "0.036",
+    "fx": "0.90"
+   }
+  }
+ }
+}

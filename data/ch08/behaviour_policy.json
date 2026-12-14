@@ -1,0 +1,17 @@
+{
+  "owner": "Behavioural model owner, XTS retail deposits and mortgages",
+  "min_window_move_bp": 25,
+  "driver": "one-month simple ACT/365F forward on the run's curve, for each monthly period of the horizon",
+  "anchor": "the base curve's one-month forward starting on the run date (the reference rate as observed on the run date)",
+  "deposit_rate_rule": "rate(k) = max(floor, r0 + beta x (driver(k - lag) - anchor)); driver before the run date = anchor",
+  "horizon_months": 12,
+  "balance_rule": "constant balance over the horizon (no behavioural runoff inside the earnings horizon)",
+  "run_curve": "CRV-XTS-20270129",
+  "run_dates": ["2027-01-29", "2027-02-01", "2027-02-02"],
+  "shock_scenario": "SCN-PAR-UP-200",
+  "mortgage_replacement_spread": "0.0140",
+  "refinancing_margin": "0.0140",
+  "refinancing_tenor": "5Y",
+  "cpr_cap": "0.30",
+  "notes": "Synthetic policy for Chapter 8 (Rajesh Ranjan Mahapatra). Market held at the 29 January curve for all three runs so that only the parameter differs."
+}

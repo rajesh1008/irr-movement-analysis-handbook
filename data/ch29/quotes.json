@@ -1,0 +1,26 @@
+[
+  {
+    "quote_id": "QT-LATE-5Y",
+    "currency": "XTS",
+    "tenor": "5Y",
+    "original_rate": "0.0410",
+    "original_time": "2027-02-11T17:15:00",
+    "revised_rate": "0.0435",
+    "arrival_time": "2027-02-11T19:45:00",
+    "cutoff_time": "2027-02-11T18:00:00",
+    "is_late": true,
+    "reason": "Delayed broker settlement feed for 5Y XTS swap pillar (+25 bp correction)"
+  },
+  {
+    "quote_id": "QT-XTR-5Y",
+    "currency": "XTR",
+    "tenor": "5Y",
+    "original_rate": "0.0320",
+    "original_time": "2027-02-11T17:10:00",
+    "revised_rate": "0.0320",
+    "arrival_time": "2027-02-11T17:10:00",
+    "cutoff_time": "2027-02-11T18:00:00",
+    "is_late": false,
+    "reason": "On-time XTR 5Y swap pillar; unchanged"
+  }
+]

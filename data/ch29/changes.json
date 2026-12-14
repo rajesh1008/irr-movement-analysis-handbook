@@ -1,0 +1,35 @@
+[
+  {
+    "change_id": "CHG-01",
+    "target_node": "QT-LATE-5Y",
+    "business_date": "2027-02-11",
+    "same_business_date": true,
+    "underlying_exposure_changed": false,
+    "observation_input_changed": true,
+    "numeric_values_changed": true,
+    "presentation_only_fields": [],
+    "description": "Late market quote QT-LATE-5Y replaces provisional 4.10% with final 4.35% for business date 2027-02-11"
+  },
+  {
+    "change_id": "CHG-02",
+    "target_node": "BOOK-NORTH-XTS",
+    "business_date": "2027-02-12",
+    "same_business_date": false,
+    "underlying_exposure_changed": true,
+    "observation_input_changed": false,
+    "numeric_values_changed": true,
+    "presentation_only_fields": [],
+    "description": "New 5Y receive-fixed interest-rate swap executed on 2027-02-12 altering contractual cash flows"
+  },
+  {
+    "change_id": "CHG-03",
+    "target_node": "ALCO-PACK-20270211",
+    "business_date": "2027-02-11",
+    "same_business_date": true,
+    "underlying_exposure_changed": false,
+    "observation_input_changed": false,
+    "numeric_values_changed": false,
+    "presentation_only_fields": ["table_header_label", "footnote_spelling"],
+    "description": "Rename column header 'EV Sens' to 'EV Sensitivity (kXTS)' and fix footnote spelling with zero change to numbers"
+  }
+]

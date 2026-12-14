@@ -1,0 +1,16 @@
+{
+  "incident_id": "INC-20270211-01",
+  "business_date": "2027-02-11",
+  "cutoff_time": "2027-02-11T18:00:00",
+  "shock_bp": 200,
+  "materiality_threshold_kxts": "100.00",
+  "fx_rates": {
+    "XTS": "1",
+    "XTR": "1.20"
+  },
+  "change_categories": [
+    "ECONOMIC_CHANGE",
+    "CORRECTED_OBSERVATION",
+    "PRESENTATION_ONLY"
+  ]
+}

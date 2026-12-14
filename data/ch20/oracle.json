@@ -1,0 +1,121 @@
+{
+ "alert_cases": {
+  "CASE-25D9B9DCB2-O01": {
+   "case_id_o1": "CASE-25D9B9DCB2-O01",
+   "case_id_o2": "CASE-25D9B9DCB2-O02",
+   "consumer": "DAILY-WALK",
+   "fingerprint_hash": "25d9b9dcb201c0a16ac00452cd68fcad6bca05b4941939f20dbcba87537f5a08",
+   "fingerprint_key": "2027-01-29->2027-02-01:DEP-TERM|GROUP|TRIAGE-HARD-BLOCK|CRV-DEP-2027-01-29|DAILY-WALK",
+   "incident_type": "TRIAGE-HARD-BLOCK",
+   "notice_count": 1,
+   "receipt_ids": [
+    "RCPT-2027-02-01-001"
+   ],
+   "signed_delta": "3100"
+  },
+  "CASE-455D497C2C-O01": {
+   "case_id_o1": "CASE-455D497C2C-O01",
+   "case_id_o2": "CASE-455D497C2C-O02",
+   "consumer": "DAILY-WALK",
+   "fingerprint_hash": "455d497c2cdde145cf97a1edc83660b845bf34a7a91f851daa72ebd697250785",
+   "fingerprint_key": "2027-01-29->2027-02-01:MTG-GREEN|GROUP|TRIAGE-REVIEW|POS-MTG-2027-02-01|DAILY-WALK",
+   "incident_type": "TRIAGE-REVIEW",
+   "notice_count": 1,
+   "receipt_ids": [
+    "RCPT-2027-02-01-002"
+   ],
+   "signed_delta": "22000"
+  },
+  "CASE-6BF86D0E04-O01": {
+   "case_id_o1": "CASE-6BF86D0E04-O01",
+   "case_id_o2": "CASE-6BF86D0E04-O02",
+   "consumer": "SUPERVISORY-RETURN",
+   "fingerprint_hash": "6bf86d0e04affb000ba3d1d1a7b6231e41f4979331a039a50f9967b2412ecc64",
+   "fingerprint_key": "PACK-2027-02-09:F-0209v1->F-0209v2|GROUP|RESTATEMENT-NOTICE|F-0209v2|SUPERVISORY-RETURN",
+   "incident_type": "RESTATEMENT-NOTICE",
+   "notice_count": 1,
+   "receipt_ids": [
+    "RCPT-2027-02-10-001"
+   ],
+   "signed_delta": "-12450"
+  },
+  "CASE-F7DB9B2884-O01": {
+   "case_id_o1": "CASE-F7DB9B2884-O01",
+   "case_id_o2": "CASE-F7DB9B2884-O02",
+   "consumer": "SUPERVISORY-RETURN",
+   "fingerprint_hash": "f7db9b2884fc6bf523ae524f2e78b12bec0035a59aa699e6eaec97cb33a92e97",
+   "fingerprint_key": "PACK-2027-02-02:F-0202v1->F-0202v2|GROUP|RESTATEMENT-NOTICE|F-0202v2|SUPERVISORY-RETURN",
+   "incident_type": "RESTATEMENT-NOTICE",
+   "notice_count": 2,
+   "receipt_ids": [
+    "RCPT-2027-02-03-001",
+    "RCPT-2027-02-03-002"
+   ],
+   "signed_delta": "106600"
+  }
+ },
+ "controls": {
+  "approver_absent_code": "APPROVER-ABSENT-BLOCKED",
+  "automated_closure_allowed": false,
+  "automated_closure_code": "AUTOMATED-CLOSURE-FORBIDDEN",
+  "deputy_approver": "DEPUTY-HEAD-OF-ALM",
+  "desk_lead": "IRRBB-DESK-LEAD",
+  "owner_absent_code": "OWNER-ABSENT-ESCALATED",
+  "suppression_rearm_code": "SUPPRESSION-EXPIRED-REARMED"
+ },
+ "dedup_rst001": {
+  "case_id": "CASE-F7DB9B2884-O01",
+  "notice_count": 2,
+  "receipt_ids": [
+   "RCPT-2027-02-03-001",
+   "RCPT-2027-02-03-002"
+  ],
+  "recurrence_case_id": "CASE-F7DB9B2884-O02",
+  "signed_delta": "106600"
+ },
+ "event_log": {
+  "chain_valid": true,
+  "event_count": 6,
+  "tip_hash": "2c74985b4d3b20c85313d507120a1c7237579c35dfff26d8d44604d4330d52ee"
+ },
+ "hidden_case": {
+  "case_id": "HC-AUTHOR-01",
+  "group_delta": "0",
+  "local_count": 2,
+  "local_entities": [
+   "BANK-NORTH",
+   "BANK-SOUTH"
+  ]
+ },
+ "investigation4": {
+  "bridge_id": "GB-GRP",
+  "group_alert_status": "suppressed",
+  "group_delta": "0",
+  "local_cases": [
+   {
+    "case_id": "CASE-86DA5A0C4E-O01",
+    "entity_id": "BANK-NORTH",
+    "fingerprint_hash": "86da5a0c4eb6b0a429b4ebabafdae19e81c2d5045e7fc8301ef6ef4b3c6e0bb2",
+    "group_bridge_ref": "GB-GRP",
+    "preserved_when_group_suppressed": true,
+    "signed_delta": "12"
+   },
+   {
+    "case_id": "CASE-50D7162D7E-O01",
+    "entity_id": "BANK-SOUTH",
+    "fingerprint_hash": "50d7162d7e06575709579f2f72562089a8e66b0648723be27a21ccd5806f0b40",
+    "group_bridge_ref": "GB-GRP",
+    "preserved_when_group_suppressed": true,
+    "signed_delta": "-12"
+   }
+  ],
+  "local_trigger": "10"
+ },
+ "morning_alert_case_count": 4,
+ "morning_total_case_count": 6,
+ "rst002": {
+  "case_id": "CASE-6BF86D0E04-O01",
+  "notice_count": 1,
+  "signed_delta": "-12450"
+ }
+}

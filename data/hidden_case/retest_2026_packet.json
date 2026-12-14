@@ -1,0 +1,13 @@
+{
+  "case_id": "HC-RETEST-2026",
+  "group_id": "G2026",
+  "metric_id": "EARN_SENS_12M",
+  "unit": "XTS_mn",
+  "local_moves": {
+    "BANK-RIVER": "9",
+    "BANK-EAST": "-4",
+    "BANK-UPLAND": "-5"
+  },
+  "local_trigger": "6",
+  "group_trigger": "6"
+}

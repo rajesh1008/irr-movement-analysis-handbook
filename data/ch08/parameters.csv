@@ -1,0 +1,10 @@
+param_id,version,applies_to,name,value,unit,effective_from,known_at,approved_by,estimation_window,method,supersedes,status
+PRM-BETA-IA,1,DP-0002,beta,0.20,ratio,2026-07-01,2026-06-30T17:00:00,Behavioural model owner,2025-06-30/2026-06-30,ratio of changes in ia_rate and ref_rate over the window,,APPROVED
+PRM-LAG-IA,1,DP-0002,lag_months,3,months,2026-07-01,2026-06-30T17:00:00,Behavioural model owner,2025-06-30/2026-06-30,months from the first ref_rate move (Jul 2025) to the first ia_rate move (Oct 2025),,APPROVED
+PRM-FLOOR-IA,1,DP-0002,floor,0.0000,decimal rate,2026-07-01,2026-06-30T17:00:00,Behavioural model owner,,product terms: the administered rate is never negative,,APPROVED
+PRM-BETA-IA,2,DP-0002,beta,0.40,ratio,2027-02-01,2027-01-28T17:00:00,Behavioural model owner,2025-12-31/2026-06-30,ratio of changes over the later rising window (committee choice for rising rates),1,APPROVED
+PRM-BETA-NT,1,SEG-SAV-NT,beta,0.60,ratio,2026-07-01,2026-06-30T17:00:00,Behavioural model owner,2025-06-30/2026-06-30,ratio of changes in nt_rate and ref_rate over the window,,APPROVED
+PRM-LAG-NT,1,SEG-SAV-NT,lag_months,1,months,2026-07-01,2026-06-30T17:00:00,Behavioural model owner,2025-06-30/2026-06-30,months from the first ref_rate move (Jul 2025) to the first nt_rate move (Aug 2025),,APPROVED
+PRM-CPR-LN-0002,1,LN-0002,cpr,0.00,annual rate,2026-07-01,2026-06-30T17:00:00,Behavioural model owner,,no prepayment model approved: contractual flows only,,APPROVED
+PRM-CPR-LN-0002,2,LN-0002,cpr,0.06,annual rate,2027-03-01,2027-01-29T12:00:00,Behavioural model owner,2024-01-01/2026-12-31,candidate: base annual prepayment rate plus incentive slope (PRM-CPRSLOPE-LN-0002),1,PROPOSED
+PRM-CPRSLOPE-LN-0002,2,LN-0002,cpr_slope,4.0,cpr per unit of rate incentive,2027-03-01,2027-01-29T12:00:00,Behavioural model owner,2024-01-01/2026-12-31,candidate: cpr = clamp(base + slope x (contract rate - refinancing rate)),,PROPOSED

@@ -1,0 +1,5 @@
+scenario_id,shock_decimal,description
+SCN-BASE,0,"Base: market data as at the reporting date, unshocked"
+SCN-PAR-UP-100,0.01,"Parallel instantaneous shift of every pillar, +100 basis points"
+SCN-PAR-UP-200,0.02,"Parallel instantaneous shift of every pillar, +200 basis points"
+SCN-PAR-DN-200,-0.02,"Parallel instantaneous shift of every pillar, -200 basis points"

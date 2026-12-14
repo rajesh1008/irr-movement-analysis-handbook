@@ -1,0 +1,32 @@
+{
+ "C-0831": {
+  "BETA": "PRM-BETA-IA-v1",
+  "CODE": "R2.4",
+  "CURVES": "CRV-DEP-CONF",
+  "POSITIONS": "POS-0831"
+ },
+ "C-0930": {
+  "BETA": "PRM-BETA-IA-v2",
+  "CODE": "R2.4",
+  "CURVES": "CRV-DEP-CONF",
+  "POSITIONS": "POS-0930"
+ },
+ "S-0129": {
+  "BETA": "PRM-BETA-IA-v2",
+  "CODE": "R2.4",
+  "CURVES": "CRV-DEP-0129",
+  "POSITIONS": "POS-0129"
+ },
+ "S-0201": {
+  "BETA": "PRM-BETA-IA-v2",
+  "CODE": "R2.5",
+  "CURVES": "CRV-DEP-0201",
+  "POSITIONS": "POS-0201"
+ },
+ "S-0201-STALE": {
+  "BETA": "PRM-BETA-IA-v2",
+  "CODE": "R2.5",
+  "CURVES": "CRV-DEP-0129",
+  "POSITIONS": "POS-0201"
+ }
+}

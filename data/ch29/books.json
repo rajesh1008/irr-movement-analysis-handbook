@@ -1,0 +1,28 @@
+{
+  "BOOK-NORTH-XTS": {
+    "currency": "XTS",
+    "quote_id": "QT-LATE-5Y",
+    "positions": [
+      {
+        "position_id": "LN-NORTH-5Y-01",
+        "side": "asset",
+        "balance": "250000",
+        "coupon": "0.05",
+        "maturity_years": 5
+      }
+    ]
+  },
+  "BOOK-SOUTH-XTR": {
+    "currency": "XTR",
+    "quote_id": "QT-XTR-5Y",
+    "positions": [
+      {
+        "position_id": "LN-SOUTH-5Y-01",
+        "side": "asset",
+        "balance": "120000",
+        "coupon": "0.04",
+        "maturity_years": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "pack_id": "PACK-2027-03-15",
+ "release_version": "REL-2027-03-15-v1",
+ "business_date": "2027-03-15",
+ "metric": "EVE_SENS_PAR_UP_200",
+ "currency": "XTS",
+ "author_id": "A.PATEL",
+ "approver_id": "M.CHEN",
+ "opening_xts": "-1850000",
+ "drivers_xts": {
+  "PORTFOLIO_VOLUME": "-120000",
+  "CURVE_MOVE": "-410000",
+  "ASSUMPTIONS": "-45000",
+  "FX_TRANSLATION": "-25000",
+  "METHOD": "0"
+ },
+ "closing_xts": "-2450000",
+ "limit_xts": "-2000000",
+ "breach_type": "EVE_LIMIT_BREACH",
+ "escalation_recipient": "CRO-LIMIT-DESK",
+ "notes": "Opening -1,850,000 + drivers -600,000 = closing -2,450,000 XTS (residual 0). Exceeds -2,000,000 XTS limit by 450,000 XTS."
+}

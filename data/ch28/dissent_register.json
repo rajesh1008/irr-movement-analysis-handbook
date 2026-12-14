@@ -1,0 +1,31 @@
+{
+  "register_id": "CH28-DISSENT-REG",
+  "entries": [
+    {
+      "entry_id": "DIS-2027-01",
+      "raised_by": "Independent Model Risk Reviewer",
+      "role": "INDEPENDENT_REVIEWER",
+      "recorded_at": "2027-02-19T14:30:00",
+      "subject": "Top driver ranking flip between house fixed order and symmetric Shapley",
+      "house_position": "House fixed order (carry -> volume -> curve -> behaviour) identifies curve (+60.00) as the #1 driver ahead of volume (+50.00).",
+      "dissenting_interpretation": "Symmetric Shapley identifies volume (+66.33) as the #1 driver ahead of curve (+55.33); placing volume before curve allocates all +20.00 volume*curve interaction to curve and reverses the narrative.",
+      "quantitative_difference": "volume: +50 vs +199/3 (+49/3 gap); curve: +60 vs +166/3 (-14/3 gap)",
+      "falsifiable_evidence_required": "Pre-committed ALCO policy demonstrating causal temporal precedence of volume execution strictly prior to market rate shift, plus disclosure of min/max order bounds [50, 84] and [40, 72] alongside the fixed-order table.",
+      "status": "OPEN",
+      "resolutions": []
+    },
+    {
+      "entry_id": "DIS-2027-02",
+      "raised_by": "Independent Model Risk Reviewer",
+      "role": "INDEPENDENT_REVIEWER",
+      "recorded_at": "2027-02-19T15:00:00",
+      "subject": "Admissible-only average distortion on incompatible (old_model, new_curve) hybrid state",
+      "house_position": "Report 3-order admissible average (position +23.33, model +10.67, curve +34.00) as a full decomposition.",
+      "dissenting_interpretation": "Averaging only over the 3 admissible orders where model precedes curve distorts position by -2/3 (70/3 vs symmetric 24) and masks an unidentified +33.00 joint curve/interaction residual inside the atomic model+curve block (+44.00).",
+      "quantitative_difference": "position bias -2/3; unidentified model+curve residual +33",
+      "falsifiable_evidence_required": "An approved fallback curve translator allowing old_model to price new_curve without schema distortion, OR reporting model+curve as a single atomic block (+44.00) with the +33.00 within-block split explicitly flagged as unidentified.",
+      "status": "OPEN",
+      "resolutions": []
+    }
+  ]
+}

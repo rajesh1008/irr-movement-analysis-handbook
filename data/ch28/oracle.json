@@ -1,0 +1,104 @@
+{
+  "attribution": {
+    "closing": "240",
+    "fixed": {
+      "behaviour": "42",
+      "carry": "-12",
+      "curve": "60",
+      "volume": "50"
+    },
+    "fixed_ranking": [
+      "curve",
+      "volume",
+      "behaviour",
+      "carry"
+    ],
+    "invariance": {
+      "behaviour": {
+        "classification": "ORDER_DEPENDENT",
+        "max": "42",
+        "min": "20",
+        "spread": "22"
+      },
+      "carry": {
+        "classification": "ORDER_INVARIANT",
+        "max": "-12",
+        "min": "-12",
+        "spread": "0"
+      },
+      "curve": {
+        "classification": "ORDER_DEPENDENT",
+        "max": "72",
+        "min": "40",
+        "spread": "32"
+      },
+      "volume": {
+        "classification": "ORDER_DEPENDENT",
+        "max": "84",
+        "min": "50",
+        "spread": "34"
+      }
+    },
+    "opening": "100",
+    "shapley": {
+      "behaviour": "91/3",
+      "carry": "-12",
+      "curve": "166/3",
+      "volume": "199/3"
+    },
+    "shapley_ranking": [
+      "volume",
+      "curve",
+      "behaviour",
+      "carry"
+    ],
+    "top_driver_flipped": true,
+    "total": "140"
+  },
+  "conference": {
+    "economic_move_under_v1": "0",
+    "economic_move_under_v2": "0",
+    "mapping_shift_effect": "-45",
+    "market_hash_identical": true,
+    "market_hash_t0": "a632f89c3bcf97dd9be7158be1472e041cff7bdab0d840afdb84f425bedd8f9a",
+    "position_hash_identical": true,
+    "reported_move": "-45",
+    "reported_t0": "-180",
+    "reported_t1": "-225",
+    "verdict": "REJECT_ECONOMIC_RISK_CLAIM"
+  },
+  "hybrid": {
+    "admissible_only_average": {
+      "curve": "34",
+      "model": "32/3",
+      "position": "70/3"
+    },
+    "admissible_order_count": 3,
+    "atomic_block_shapley": {
+      "model+curve": "44",
+      "position": "24"
+    },
+    "identifiable_model_component": "11",
+    "inadmissible_order_count": 3,
+    "infeasible_states": [
+      [
+        "curve"
+      ],
+      [
+        "curve",
+        "position"
+      ]
+    ],
+    "position_admissible_bias": "-2/3",
+    "total": "68",
+    "unidentified_residual": "33"
+  },
+  "perfect_bridge": {
+    "all_zero_residual": true,
+    "residuals": {
+      "PB-1-PLUGGED": "0",
+      "PB-2-ORDER-SPIN": "0",
+      "PB-3-CANCELLING-ERRORS": "0"
+    }
+  }
+}

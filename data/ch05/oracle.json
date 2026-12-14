@@ -1,0 +1,91 @@
+{
+  "previous_business_date": {
+    "2026-12-09": "2026-12-08",
+    "2026-12-14": "2026-12-11",
+    "2026-12-29": "2026-12-24",
+    "2027-01-04": "2026-12-31"
+  },
+  "walks": {
+    "2026-12-11@2026-12-14T07:00:00": {
+      "open_bd": "2026-12-10",
+      "close": "S08",
+      "signed_open": "S06",
+      "latest_open": "S06",
+      "restatement": "0",
+      "movement": "-1/2",
+      "signed_to_close": "-1/2"
+    },
+    "2026-12-14@2026-12-15T10:00:00": {
+      "open_bd": "2026-12-11",
+      "close": "S11",
+      "signed_open": "S08",
+      "latest_open": "S09",
+      "restatement": "-3/10",
+      "movement": "-2/5",
+      "signed_to_close": "-7/10"
+    },
+    "2026-12-14@2027-01-15T09:00:00": {
+      "open_bd": "2026-12-11",
+      "close": "S12",
+      "signed_open": "S08",
+      "latest_open": "S09",
+      "restatement": "-3/10",
+      "movement": "-7/20",
+      "signed_to_close": "-13/20"
+    },
+    "2026-12-29@2026-12-30T10:00:00": {
+      "open_bd": "2026-12-24",
+      "close": "S17",
+      "signed_open": "S14",
+      "latest_open": "S15",
+      "restatement": "3/20",
+      "movement": "-17/20",
+      "signed_to_close": "-7/10"
+    },
+    "2026-12-29@2026-12-29T19:00:00": {
+      "open_bd": "2026-12-24",
+      "close": "S16",
+      "signed_open": "S14",
+      "latest_open": "S15",
+      "restatement": "3/20",
+      "movement": "-13/20",
+      "signed_to_close": "-1/2"
+    },
+    "2026-12-09@2026-12-10T12:00:00": {
+      "open_bd": "2026-12-08",
+      "close": "S04",
+      "signed_open": "S01",
+      "latest_open": "S01",
+      "restatement": "0",
+      "movement": "-17/5",
+      "signed_to_close": "-17/5"
+    }
+  },
+  "adjustments": {
+    "ADJ-1211-01": {
+      "business_date": "2026-12-11",
+      "late": true
+    },
+    "ADJ-1213-01": {
+      "business_date": "2026-12-14",
+      "late": false
+    },
+    "ADJ-1214-01": {
+      "business_date": "2026-12-14",
+      "late": true
+    },
+    "ADJ-1224-01": {
+      "business_date": "2026-12-24",
+      "late": true
+    },
+    "ADJ-1225-01": {
+      "business_date": "2026-12-29",
+      "late": false
+    }
+  },
+  "restatement_identities": {
+    "S09": true,
+    "S12": true,
+    "S15": true
+  }
+}

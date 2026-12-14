@@ -1,0 +1,66 @@
+{
+  "thought_experiment": "THE_PERFECT_BRIDGE",
+  "principle": "Zero unexplained residual is a necessary arithmetic identity, never a sufficient proof of causal accuracy.",
+  "opening": "100",
+  "closing": "240",
+  "total_change": "140",
+  "cases": [
+    {
+      "case_id": "PB-1-PLUGGED",
+      "title": "Silent absorption (plugging) of unattributed error into market_curve",
+      "reported_drivers": {
+        "carry": "-12",
+        "volume": "50",
+        "curve": "45.5",
+        "behaviour": "56.5"
+      },
+      "true_drivers": {
+        "carry": "-12",
+        "volume": "50",
+        "curve": "60",
+        "behaviour": "42",
+        "unattributed_model_error": "0"
+      },
+      "hidden_distortion": "14.5",
+      "failure_mode": "A +14.50 behaviour error was silently offset by plugging -14.50 into curve so the reported residual stayed exactly 0.00."
+    },
+    {
+      "case_id": "PB-2-ORDER-SPIN",
+      "title": "Undisclosed driver sequence reversing causal narrative while tying to 0.00",
+      "reported_drivers": {
+        "carry": "-12",
+        "volume": "50",
+        "curve": "60",
+        "behaviour": "42"
+      },
+      "shapley_reference": {
+        "carry": "-12",
+        "volume": "199/3",
+        "curve": "166/3",
+        "behaviour": "91/3"
+      },
+      "hidden_distortion": "49/3",
+      "failure_mode": "Fixed order ties to 0.00 residual yet flips #1 driver from volume (+66.33) to curve (+60.00) without disclosing the +20.00 volume*curve interaction."
+    },
+    {
+      "case_id": "PB-3-CANCELLING-ERRORS",
+      "title": "Two equal and opposite mis-attributions cancelling to 0.00 residual",
+      "reported_drivers": {
+        "carry": "-12",
+        "volume": "50",
+        "curve": "60",
+        "behaviour": "60",
+        "funding": "-18"
+      },
+      "true_drivers": {
+        "carry": "-12",
+        "volume": "50",
+        "curve": "60",
+        "behaviour": "42",
+        "funding": "0"
+      },
+      "hidden_distortion": "36",
+      "failure_mode": "Overstating behaviour by +18.00 and omitting/mis-booking funding by -18.00 produce 36.00 of gross attribution error with 0.00 net residual."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "ledger_id": "LED-20270129-MUT",
+  "description": "Mutual (building society) month-end walk: prepayment speed-up posted as balance run-off",
+  "entity_id": "ENT-MUT",
+  "currency": "XTS",
+  "basis_id": "BASIS-CBS-12M",
+  "scenario_id": "SCN-PAR-UP-200",
+  "metric_id": "EARN_SENS_12M",
+  "unit": "XTS_mn",
+  "opening_state": "OPEN",
+  "default_close": "CLOSE",
+  "states": [
+    {
+      "state_id": "OPEN",
+      "run_id": "MUT-RUN-20261231-OFF",
+      "kind": "official",
+      "business_date": "2026-12-31",
+      "known_at": "2027-01-04T17:00:00",
+      "engine_version": "mut-2.4",
+      "assumption_set": "MAS-2026Q4",
+      "total": "4.0",
+      "supersedes": null
+    },
+    {
+      "state_id": "CF_POS",
+      "run_id": "MUT-CF-01",
+      "kind": "counterfactual",
+      "business_date": "2027-01-29",
+      "known_at": "2027-02-02T11:00:00",
+      "engine_version": "mut-2.4",
+      "assumption_set": "MAS-2026Q4",
+      "total": "3.15",
+      "supersedes": null,
+      "swapped": "closing balances"
+    },
+    {
+      "state_id": "CF_PREP",
+      "run_id": "MUT-CF-02",
+      "kind": "counterfactual",
+      "business_date": "2027-01-29",
+      "known_at": "2027-02-02T11:30:00",
+      "engine_version": "mut-2.4",
+      "assumption_set": "MAS-2027JAN-PREP",
+      "total": "2.9",
+      "supersedes": null,
+      "swapped": "closing balances and January prepayment speeds"
+    },
+    {
+      "state_id": "CLOSE",
+      "run_id": "MUT-RUN-20270129-OFF",
+      "kind": "official",
+      "business_date": "2027-01-29",
+      "known_at": "2027-02-01T18:00:00",
+      "engine_version": "mut-2.4",
+      "assumption_set": "MAS-2027JAN",
+      "total": "3.0",
+      "supersedes": null
+    }
+  ],
+  "drivers": [
+    {
+      "driver_id": "POSITION",
+      "from": "OPEN",
+      "to": "CF_POS",
+      "owner": "line"
+    },
+    {
+      "driver_id": "PREPAYMENT",
+      "from": "CF_POS",
+      "to": "CF_PREP",
+      "owner": "Mortgage behaviour model owner"
+    },
+    {
+      "driver_id": "PASS_THROUGH",
+      "from": "CF_PREP",
+      "to": "CLOSE",
+      "owner": "Savings pricing committee"
+    }
+  ],
+  "reported_bridge": {
+    "source": "monthly ALCO walk spreadsheet, tab WALK, January 2027",
+    "POSITION": "-1.10",
+    "PREPAYMENT": "0.00",
+    "PASS_THROUGH": "0.10"
+  },
+  "lines": [
+    {
+      "line_id": "M01",
+      "product": "Two-year fixed mortgages",
+      "owner": "Mortgage lending",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "5.0",
+        "CF_POS": "4.6",
+        "CF_PREP": "4.35",
+        "CLOSE": "4.35"
+      }
+    },
+    {
+      "line_id": "M02",
+      "product": "Tracker mortgages",
+      "owner": "Mortgage lending",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "1.0",
+        "CF_POS": "0.9",
+        "CF_PREP": "0.9",
+        "CLOSE": "0.9"
+      }
+    },
+    {
+      "line_id": "M03",
+      "product": "Instant-access savings",
+      "owner": "Savings",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "-1.5",
+        "CF_POS": "-1.8",
+        "CF_PREP": "-1.8",
+        "CLOSE": "-1.6"
+      }
+    },
+    {
+      "line_id": "M04",
+      "product": "Notice savings",
+      "owner": "Savings",
+      "cohort": "continuing",
+      "values": {
+        "OPEN": "-0.5",
+        "CF_POS": "-0.55",
+        "CF_PREP": "-0.55",
+        "CLOSE": "-0.65"
+      }
+    }
+  ],
+  "notes": "Synthetic mutual. One month-end walk; the reported bridge is the spreadsheet figure the committee saw."
+}

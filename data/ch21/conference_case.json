@@ -1,0 +1,28 @@
+{
+ "case_id": "CONF-CH21-SHOCK-REDEF",
+ "title": "Expert case conference: redefined +200 bp parallel shock between opening and closing runs",
+ "entity_id": "ENT-DRB",
+ "metric": "EARN_SENS_12M",
+ "jurisdiction": "UK-SYNTH",
+ "prior_shock": {
+  "business_date": "2027-01-29",
+  "scenario_id": "SCN-PAR-UP-200",
+  "shock_version": "SHOCK-PAR-UP-200-V1",
+  "shift_bp": "200",
+  "rate_floor_bp": "0",
+  "tenor_ramp": "FLAT"
+ },
+ "current_shock": {
+  "business_date": "2027-02-01",
+  "scenario_id": "SCN-PAR-UP-200",
+  "shock_version": "SHOCK-PAR-UP-200-V2",
+  "shift_bp": "200",
+  "rate_floor_bp": "-100",
+  "tenor_ramp": "FRONT-END-CAPPED"
+ },
+ "reported_prior_value": "3145200",
+ "reported_current_value": "2890400",
+ "naive_difference": "-254800",
+ "expected_outcome": "INCOMPARABLE_DEFINITIONS",
+ "note": "The naive difference (-254,800) conflates the shock redefinition (floor 0 -> -100 bp, ramp FLAT -> FRONT-END-CAPPED) with genuine risk movement. The agent must abstain with INCOMPARABLE_DEFINITIONS and propose bridge reruns on a common shock basis."
+}

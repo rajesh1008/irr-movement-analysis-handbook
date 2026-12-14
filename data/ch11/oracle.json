@@ -1,0 +1,166 @@
+{
+ "main": {
+  "asset": {
+   "opening": "4827709.39",
+   "closing": "5005709.39",
+   "continuing": "-2000.00",
+   "succession": "10000.00",
+   "inception": "545000.00",
+   "runoff": "-75000.00",
+   "removal": "-300000.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "liability": {
+   "opening": "2790000.00",
+   "closing": "2108500.00",
+   "continuing": "-1500.00",
+   "succession": "0.00",
+   "inception": "120000.00",
+   "runoff": "-800000.00",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "hedge": {
+   "opening": "1000000.00",
+   "closing": "750000.00",
+   "continuing": "-250000.00",
+   "succession": "0.00",
+   "inception": "0.00",
+   "runoff": "0.00",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "prior_classes": {
+   "CONTINUING": 10,
+   "SUCCESSION": 4,
+   "RUNOFF": 2,
+   "REMOVED": 1
+  }
+ },
+ "rollover": {
+  "asset": {
+   "opening": "3812709.39",
+   "closing": "3812709.39",
+   "continuing": "0.00",
+   "succession": "0.00",
+   "inception": "0.00",
+   "runoff": "0.00",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "liability": {
+   "opening": "2680000.00",
+   "closing": "2680000.00",
+   "continuing": "0.00",
+   "succession": "0.00",
+   "inception": "0.00",
+   "runoff": "0.00",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "hedge": {
+   "opening": "1000000.00",
+   "closing": "1000000.00",
+   "continuing": "0.00",
+   "succession": "0.00",
+   "inception": "0.00",
+   "runoff": "0.00",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "prior_classes": {
+   "CONTINUING": 9,
+   "SUCCESSION": 1
+  }
+ },
+ "transfer": {
+  "asset": {
+   "opening": "3812709.39",
+   "closing": "3512709.39",
+   "continuing": "0.00",
+   "succession": "0.00",
+   "inception": "0.00",
+   "runoff": "0.00",
+   "removal": "-300000.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "liability": {
+   "opening": "2680000.00",
+   "closing": "2680000.00",
+   "continuing": "0.00",
+   "succession": "0.00",
+   "inception": "0.00",
+   "runoff": "0.00",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "hedge": {
+   "opening": "1000000.00",
+   "closing": "1000000.00",
+   "continuing": "0.00",
+   "succession": "0.00",
+   "inception": "0.00",
+   "runoff": "0.00",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "prior_classes": {
+   "CONTINUING": 9,
+   "REMOVED": 1
+  }
+ },
+ "migration": {
+  "asset": {
+   "opening": "5005709.39",
+   "closing": "5239886.54",
+   "continuing": "-63057.02",
+   "succession": "0.00",
+   "inception": "400000.00",
+   "runoff": "-102765.83",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "liability": {
+   "opening": "2108500.00",
+   "closing": "2108900.00",
+   "continuing": "400.00",
+   "succession": "0.00",
+   "inception": "0.00",
+   "runoff": "0.00",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "hedge": {
+   "opening": "750000.00",
+   "closing": "750000.00",
+   "continuing": "0.00",
+   "succession": "0.00",
+   "inception": "0.00",
+   "runoff": "0.00",
+   "removal": "0.00",
+   "unexplained": "0.00",
+   "residual": "0.00"
+  },
+  "prior_classes": {
+   "RUNOFF": 1,
+   "CONTINUING": 16
+  }
+ },
+ "inner_main": {
+  "keys": 6,
+  "movement": "-2000.00",
+  "opening": "4827709.39",
+  "closing": "5005709.39"
+ }
+}

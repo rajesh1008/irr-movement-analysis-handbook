@@ -1,0 +1,17 @@
+{
+ "notes": "Synthetic baseline policy for Chapter 16 (Rajesh Ranjan Mahapatra). Movements are day-on-day changes of the segment's earnings sensitivity in XTS.",
+ "window": 20,
+ "min_obs": 8,
+ "min_obs_month_end": 5,
+ "lookback_days": 190,
+ "mad_scale": "1.4826",
+ "floor_rel": "0.02",
+ "z_alert": "3.5",
+ "materiality": "100000",
+ "hard_cap": "1000000",
+ "new_product_materiality": "25000",
+ "calibration_from": "2026-07-01",
+ "calibration_to": "2027-01-29",
+ "z_grid": ["2.0", "2.5", "3.0", "3.5", "4.0", "5.0", "6.0"],
+ "materiality_grid": ["10000", "25000", "50000", "100000", "200000", "400000"]
+}

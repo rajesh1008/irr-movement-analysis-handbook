@@ -1,0 +1,12 @@
+{
+  "notes": "Scenario pairs for Chapter 9: each pair names one as-of date, one curve, one parameter date and two scenarios. Only the scenario may differ between the two legs of a pair.",
+  "pairs": [
+    {"pair_id": "PAIR-PAR-UP-200", "as_of": "2027-01-29", "curve": "CRV-XTS-20270129", "params_date": "2027-01-29", "base": "SCN-BASE", "shock": "SCN-PAR-UP-200"},
+    {"pair_id": "PAIR-PAR-DN-200", "as_of": "2027-01-29", "curve": "CRV-XTS-20270129", "params_date": "2027-01-29", "base": "SCN-BASE", "shock": "SCN-PAR-DN-200"},
+    {"pair_id": "PAIR-TWIST-STEEP", "as_of": "2027-01-29", "curve": "CRV-XTS-20270129", "params_date": "2027-01-29", "base": "SCN-BASE", "shock": "SCN-TWIST-STEEP"},
+    {"pair_id": "PAIR-SHORT-UP-100", "as_of": "2027-01-29", "curve": "CRV-XTS-20270129", "params_date": "2027-01-29", "base": "SCN-BASE", "shock": "SCN-SHORT-UP-100"},
+    {"pair_id": "PAIR-IDENTITY", "as_of": "2027-01-29", "curve": "CRV-XTS-20270129", "params_date": "2027-01-29", "base": "SCN-BASE", "shock": "SCN-BASE"},
+    {"pair_id": "PAIR-IDENTITY-SHAPED", "as_of": "2027-01-29", "curve": "CRV-XTS-20270129", "params_date": "2027-01-29", "base": "SCN-BASE", "shock": "SCN-ZERO-SHAPED"},
+    {"pair_id": "PAIR-MIXED-PARAMS", "as_of": "2027-01-29", "curve": "CRV-XTS-20270129", "params_date": "2027-01-29", "base": "SCN-BASE", "shock": "SCN-PAR-UP-200", "shock_params_date": "2027-02-01"}
+  ]
+}

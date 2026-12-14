@@ -1,0 +1,55 @@
+{
+  "fixture_id": "FX-ONE-LOAN-ONE-DEPOSIT",
+  "currency": "XTS",
+  "base_rate": 0.04,
+  "horizon_years": 1,
+  "deposit_treatment": "behavioural",
+  "scenarios_bp": [
+    200,
+    -200
+  ],
+  "metrics": {
+    "EARN_SENS_12M": {
+      "unit": "XTS_mn change in net interest income over 12 months",
+      "horizon": "12 months, constant balance sheet, instantaneous parallel shock",
+      "owner": "Earnings risk owner, ALM desk",
+      "institutional_labels": [
+        "IRE",
+        "NII sensitivity",
+        "earnings at risk"
+      ]
+    },
+    "EV_SENS": {
+      "unit": "XTS_mn change in present value of all remaining cash flows",
+      "horizon": "full remaining life of each position",
+      "owner": "Value risk owner, balance-sheet valuation",
+      "institutional_labels": [
+        "EVS",
+        "delta EVE",
+        "economic value of equity sensitivity"
+      ]
+    }
+  },
+  "notes": "Synthetic. Flat annually-compounded curve; parallel instantaneous shocks; constant balance sheet. Deposit value cash flows use the current administered rate over a behavioural life; earnings use pass-through beta. No deposit-rate floor.",
+  "positions": [
+    {
+      "position_id": "LOAN-001",
+      "side": "asset",
+      "product": "fixed_rate_term_loan",
+      "balance": 100,
+      "rate": 0.05,
+      "rate_type": "fixed",
+      "maturity_years": 5
+    },
+    {
+      "position_id": "DEP-001",
+      "side": "liability",
+      "product": "instant_access_deposit",
+      "balance": 100,
+      "rate": 0.01,
+      "rate_type": "administered",
+      "beta": 0.5,
+      "behavioural_maturity_years": 5
+    }
+  ]
+}

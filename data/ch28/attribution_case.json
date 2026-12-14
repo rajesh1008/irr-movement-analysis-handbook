@@ -1,0 +1,15 @@
+{
+  "case_id": "CH28-ATTRIBUTION-FLIP",
+  "description": "Four-driver IRR movement bridge: additive carry (order-invariant) plus interacting volume, curve, and behaviour (order-dependent) exhibiting a #1 driver rank flip between fixed order and Shapley.",
+  "factors": ["carry", "volume", "curve", "behaviour"],
+  "fixed_order": ["carry", "volume", "curve", "behaviour"],
+  "params": {
+    "carry_delta": "-12",
+    "volume_0": "100",
+    "volume_1": "150",
+    "curve_0": "1",
+    "curve_1": "14/10",
+    "behaviour_0": "1",
+    "behaviour_1": "12/10"
+  }
+}

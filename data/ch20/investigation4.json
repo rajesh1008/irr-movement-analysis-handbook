@@ -1,0 +1,19 @@
+{
+ "case_id": "INV4-CH15-CH20",
+ "group_id": "GRP",
+ "business_date": "2027-02-01",
+ "timestamp": "2027-02-01T09:00:00",
+ "metric_id": "EARN_SENS_12M",
+ "unit": "XTS_mn",
+ "local_moves": {
+  "BANK-NORTH": "12",
+  "BANK-SOUTH": "-12"
+ },
+ "local_trigger": "10",
+ "group_trigger": "10",
+ "suppress_group_alert": true,
+ "source_version": "RUN-2027-02-01-V1",
+ "consumer": "DAILY-WALK",
+ "receipt_prefix": "RCPT-INV4",
+ "note": "Chapter 15 Investigation 4: BANK-NORTH (+12) and BANK-SOUTH (-12) cancel at group level (0); inclusive local trigger 10; suppressed group alert MUST preserve both local cases."
+}

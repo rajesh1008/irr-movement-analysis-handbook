@@ -1,0 +1,250 @@
+{
+  "fixture_id": "FX-CH2-TWO-CLOCKS",
+  "entity_id": "ENT-DRB",
+  "currency": "XTS",
+  "reporting_date": "2026-12-31",
+  "default_curve": "CRV-20261231",
+  "notes": "Synthetic. Calendar dates, no business-day adjustment. ACT/365F accrual and discounting. Annually compounded zero rates, linear between pillars, flat beyond. Instantaneous scenarios. Constant balance sheet for earnings (maturing fixed positions replaced at replacement_rate plus shift; demand balances roll daily); contractual run-off for value (no replacement).",
+  "metrics": {
+    "EARN_SENS": {
+      "unit": "XTS_mn change in net interest income accrued inside the window",
+      "horizon": "window (reporting date, reporting date + H months]; H stated in the metric id, e.g. EARN_SENS_12M",
+      "owner": "Earnings risk owner, ALM desk",
+      "institutional_labels": [
+        "IRE",
+        "NII sensitivity",
+        "earnings at risk"
+      ]
+    },
+    "EV_SENS": {
+      "unit": "XTS_mn change in present value at the reporting date of all remaining contractual cash flows",
+      "horizon": "full remaining contractual life of each position alive on the reporting date",
+      "owner": "Value risk owner, balance-sheet valuation",
+      "institutional_labels": [
+        "EVS",
+        "delta EVE"
+      ]
+    }
+  },
+  "market_curves": {
+    "CRV-20261231": {
+      "as_of": "2026-12-31",
+      "pillars": [
+        [
+          0,
+          0.04
+        ],
+        [
+          1,
+          0.04
+        ],
+        [
+          2,
+          0.04
+        ],
+        [
+          3,
+          0.04
+        ],
+        [
+          5,
+          0.04
+        ],
+        [
+          10,
+          0.04
+        ]
+      ]
+    },
+    "CRV-20270131": {
+      "as_of": "2027-01-31",
+      "note": "unchanged from 31 December",
+      "pillars": [
+        [
+          0,
+          0.04
+        ],
+        [
+          1,
+          0.04
+        ],
+        [
+          2,
+          0.04
+        ],
+        [
+          3,
+          0.04
+        ],
+        [
+          5,
+          0.04
+        ],
+        [
+          10,
+          0.04
+        ]
+      ]
+    },
+    "CRV-20270131-STEEP": {
+      "as_of": "2027-01-31",
+      "note": "overnight unchanged; 1y +25bp, 2y and beyond +50bp",
+      "pillars": [
+        [
+          0,
+          0.04
+        ],
+        [
+          1,
+          0.0425
+        ],
+        [
+          2,
+          0.045
+        ],
+        [
+          3,
+          0.045
+        ],
+        [
+          5,
+          0.045
+        ],
+        [
+          10,
+          0.045
+        ]
+      ]
+    },
+    "CRV-20270115": {
+      "as_of": "2027-01-15",
+      "note": "unchanged level",
+      "pillars": [
+        [
+          0,
+          0.04
+        ],
+        [
+          1,
+          0.04
+        ],
+        [
+          2,
+          0.04
+        ],
+        [
+          3,
+          0.04
+        ],
+        [
+          5,
+          0.04
+        ],
+        [
+          10,
+          0.04
+        ]
+      ]
+    },
+    "CRV-20270331": {
+      "as_of": "2027-03-31",
+      "note": "unchanged level",
+      "pillars": [
+        [
+          0,
+          0.04
+        ],
+        [
+          1,
+          0.04
+        ],
+        [
+          2,
+          0.04
+        ],
+        [
+          3,
+          0.04
+        ],
+        [
+          5,
+          0.04
+        ],
+        [
+          10,
+          0.04
+        ]
+      ]
+    },
+    "CRV-20271231": {
+      "as_of": "2027-12-31",
+      "note": "unchanged level",
+      "pillars": [
+        [
+          0,
+          0.04
+        ],
+        [
+          1,
+          0.04
+        ],
+        [
+          2,
+          0.04
+        ],
+        [
+          3,
+          0.04
+        ],
+        [
+          5,
+          0.04
+        ],
+        [
+          10,
+          0.04
+        ]
+      ]
+    }
+  },
+  "scenarios": {
+    "SCN-PAR-UP-200": {
+      "scenario_id": "SCN-PAR-UP-200",
+      "parallel_bp": 200
+    },
+    "SCN-PAR-DN-200": {
+      "scenario_id": "SCN-PAR-DN-200",
+      "parallel_bp": -200
+    },
+    "SCN-PAR-UP-100": {
+      "scenario_id": "SCN-PAR-UP-100",
+      "parallel_bp": 100
+    }
+  },
+  "positions": [
+    {
+      "position_id": "LOAN-201",
+      "side": "asset",
+      "product": "fixed_rate_term_loan",
+      "kind": "fixed",
+      "balance": 100,
+      "rate": 0.05,
+      "start": "2026-06-30",
+      "maturity": "2028-06-30",
+      "pay_months": 3,
+      "day_count": "ACT/365F",
+      "replacement_rate": 0.05
+    },
+    {
+      "position_id": "FUND-201",
+      "side": "liability",
+      "product": "overnight_wholesale_funding",
+      "kind": "demand",
+      "balance": 100,
+      "spread": 0,
+      "beta": 1,
+      "pay_months": 1,
+      "day_count": "ACT/365F"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "society_id": "MUT-SYN",
+  "unit": "XTS",
+  "notes": "Synthetic mutual for Chapter 8: a concentrated fixed-rate mortgage book funded mainly by administered savings.",
+  "mortgages": {"balance": "10000000.00", "rate": "0.042", "remaining_months": 60, "cpr_base": "0.05", "cpr_slope": "5.0", "refinancing_margin": "0.0150", "cpr_cap": "0.30"},
+  "savings": {"balance": "9000000.00", "rate": "0.025", "beta": "0.60", "lag_months": 1, "floor": "0.0000"},
+  "shocks_bp": [200, -200]
+}

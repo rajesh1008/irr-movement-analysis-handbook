@@ -1,0 +1,47 @@
+{
+ "business_date": "2027-03-15",
+ "clock_policy": {
+  "timezone": "Europe/London (fixed local bank time, ISO-8601)",
+  "precheck_time": "2027-03-15T14:20:00",
+  "mutation_time": "2027-03-15T14:42:00",
+  "approval_time": "2027-03-15T14:45:00",
+  "alco_cutoff": "2027-03-15T15:00:00",
+  "breach_notification_cutoff": "2027-03-15T15:15:00"
+ },
+ "currency": "XTS",
+ "freshness": {
+  "max_curve_age_minutes": 60,
+  "max_fx_age_minutes": 60
+ },
+ "limits": {
+  "eve_sensitivity_limit_xts": "-2000000",
+  "single_day_move_breach_xts": "350000",
+  "walk_residual_tolerance_xts": "1000"
+ },
+ "escalation": {
+  "max_retries": 3,
+  "require_idempotency_key": true,
+  "exception_banner": "PROVISIONAL / UNPUBLISHED - SUSPECTED BREACH NOTICE PENDING RE-RUN"
+ },
+ "fallback": {
+  "max_prior_curve_age_hours": 24,
+  "mandatory_banner": "FALLBACK-ACTIVE / PROVISIONAL - DETERMINISTIC PRIOR-SIGNED INPUT",
+  "allow_silent_fallback": false
+ },
+ "rcsa": {
+  "stale_evidence_credit_factor": "0",
+  "min_review_cycle_days": 90
+ },
+ "governance_reference": {
+  "document": "SR 26-2 (April 2026), Attachment, Footnote 3",
+  "note": "Synthetic governance mapping: traditional quantitative models are in SR 26-2 scope; generative and agentic assistants are explicitly excluded from SR 26-2 scope per footnote 3 and require separate AI/assistant controls; deterministic workflows follow SDLC/ITGC/RCSA controls; end-user tools follow EUC policy."
+ },
+ "input_slots": [
+  "POSITIONS",
+  "CURVES",
+  "ASSUMPTIONS",
+  "FX",
+  "METHOD"
+ ],
+ "notes": "Synthetic operating controls fixture for Chapter 24 (The Interest Rate Risk Movement Analysis Handbook, Rajesh Ranjan Mahapatra)."
+}

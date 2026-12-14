@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {"id": "QT-LATE-5Y", "kind": "quote", "currency": "XTS", "label": "Late 5Y XTS swap quote"},
+    {"id": "QT-XTR-5Y", "kind": "quote", "currency": "XTR", "label": "On-time 5Y XTR swap quote"},
+    {"id": "CRV-XTS-20270211", "kind": "curve", "currency": "XTS", "label": "Official XTS discount curve"},
+    {"id": "CRV-XTR-20270211", "kind": "curve", "currency": "XTR", "label": "Official XTR discount curve"},
+    {"id": "BOOK-NORTH-XTS", "kind": "book", "currency": "XTS", "label": "Bank North domestic XTS book"},
+    {"id": "BOOK-SOUTH-XTR", "kind": "book", "currency": "XTR", "label": "Bank South local XTR book"},
+    {"id": "GROUP-CONSOL-20270211", "kind": "aggregation", "currency": "XTS", "label": "Consolidated Group EV sensitivity"},
+    {"id": "ALCO-PACK-20270211", "kind": "output", "currency": "XTS", "label": "Signed Group ALCO daily pack"},
+    {"id": "REG-RET-20270211", "kind": "output", "currency": "XTS", "label": "Signed domestic regulatory IRRBB return"},
+    {"id": "SUB-SOUTH-LOCAL-20270211", "kind": "output", "currency": "XTR", "label": "Signed Bank South local XTR risk pack"}
+  ],
+  "edges": [
+    {"source": "QT-LATE-5Y", "target": "CRV-XTS-20270211", "relation": "feeds_pillar"},
+    {"source": "QT-XTR-5Y", "target": "CRV-XTR-20270211", "relation": "feeds_pillar"},
+    {"source": "CRV-XTS-20270211", "target": "BOOK-NORTH-XTS", "relation": "discounts_book"},
+    {"source": "CRV-XTR-20270211", "target": "BOOK-SOUTH-XTR", "relation": "discounts_book"},
+    {"source": "BOOK-NORTH-XTS", "target": "GROUP-CONSOL-20270211", "relation": "consolidates_into"},
+    {"source": "BOOK-SOUTH-XTR", "target": "GROUP-CONSOL-20270211", "relation": "consolidates_into_translated"},
+    {"source": "GROUP-CONSOL-20270211", "target": "ALCO-PACK-20270211", "relation": "publishes_to"},
+    {"source": "BOOK-NORTH-XTS", "target": "REG-RET-20270211", "relation": "publishes_to"},
+    {"source": "BOOK-SOUTH-XTR", "target": "SUB-SOUTH-LOCAL-20270211", "relation": "publishes_to"}
+  ]
+}

@@ -1,0 +1,49 @@
+{
+ "book_id": "BK-DRB-CH11",
+ "owner": "Data engineer, ENT-DRB",
+ "main_pair": [
+  "2027-01-28",
+  "2027-01-29"
+ ],
+ "pairs": {
+  "main": [
+   "2027-01-28",
+   "2027-01-29"
+  ],
+  "rollover": [
+   "2027-01-14",
+   "2027-01-15"
+  ],
+  "transfer": [
+   "2027-01-19",
+   "2027-01-21"
+  ],
+  "migration": [
+   "2027-01-29",
+   "2027-02-01"
+  ]
+ },
+ "migration_date": "2027-02-01",
+ "new_key_prefix": "PK-",
+ "static_positions": {
+  "LN-0005": {
+   "product": "floating_loan",
+   "side": "asset",
+   "balance": "600000.00",
+   "start": "2026-10-29",
+   "maturity": "2028-10-30",
+   "source": "COMMERCIAL"
+  },
+  "NT-0006": {
+   "product": "capitalising_note",
+   "side": "asset",
+   "balance": "400000.00",
+   "start": "2026-04-30",
+   "maturity": "2030-04-30",
+   "source": "TREASURY"
+  }
+ },
+ "keys": "position key as Chapter 6: the snapshot key is the position identifier; from the migration date the source delivers a portfolio key PK-nnnn",
+ "tolerance": "0.005",
+ "notes": "Synthetic snapshot pairs for Chapter 11 (Rajesh Ranjan Mahapatra). Chapter 6 positions are read from the Chapter 6 portfolio and events; extras.csv adds a small commercial and retail population with refinance, split, merge, runoff, transfer-out and inception cases."
+}

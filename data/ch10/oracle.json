@@ -1,0 +1,75 @@
+{
+ "static": {
+  "SCN-PAR-UP-200": {
+   "base": 1691594.83,
+   "ev_sens": -74414.84,
+   "discount_only": -99174.32,
+   "cash_flow_first": 25230.69,
+   "interaction": -471.22
+  },
+  "SCN-PAR-DN-200": {
+   "base": 1691594.83,
+   "ev_sens": 79069.26,
+   "discount_only": 105166.43,
+   "cash_flow_first": -25598.66,
+   "interaction": -498.51
+  },
+  "SCN-TWIST-STEEP": {
+   "base": 1691594.83,
+   "ev_sens": -1443.58,
+   "discount_only": -451.96,
+   "cash_flow_first": -985.24,
+   "interaction": -6.39
+  },
+  "SCN-SHORT-UP-100": {
+   "base": 1691594.83,
+   "ev_sens": -9928.66,
+   "discount_only": -13310.13,
+   "cash_flow_first": 3394.63,
+   "interaction": -13.16
+  }
+ },
+ "behavioural": {
+  "SCN-PAR-UP-200": {
+   "base": 1817664.0,
+   "ev_sens": -11930.37,
+   "discount_only": -21303.48,
+   "cash_flow_first": 10976.18,
+   "interaction": -1603.07
+  },
+  "SCN-PAR-DN-200": {
+   "base": 1817664.0,
+   "ev_sens": 5012.54,
+   "discount_only": 19129.61,
+   "cash_flow_first": -11635.61,
+   "interaction": -2481.45
+  },
+  "SCN-TWIST-STEEP": {
+   "base": 1817664.0,
+   "ev_sens": 16314.83,
+   "discount_only": 20462.82,
+   "cash_flow_first": -4139.96,
+   "interaction": -8.02
+  },
+  "SCN-SHORT-UP-100": {
+   "base": 1817664.0,
+   "ev_sens": -7896.35,
+   "discount_only": -10665.46,
+   "cash_flow_first": 2779.21,
+   "interaction": -10.09
+  }
+ },
+ "ch6_tape_base": 653038.03,
+ "ch6_tape_par_up": -45993.54,
+ "note_value_base": 417181.02,
+ "loan_value_base": 621375.77,
+ "deposit_franchise": 127426.43,
+ "mortgage_cpr_base": 0.0556,
+ "beta_grid_twist_deposit": {
+  "0.0": 20634.55,
+  "0.2": 16886.1,
+  "0.4": 13137.66,
+  "0.6": 9333.86,
+  "1.0": 556.77
+ }
+}

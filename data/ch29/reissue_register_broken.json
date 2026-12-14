@@ -1,0 +1,22 @@
+{
+  "register_id": "REG-INC-20270211-BROKEN",
+  "incident_id": "INC-20270211-01",
+  "trigger_node": "QT-LATE-5Y",
+  "prepared_by": "OPERATIONS-ANALYST",
+  "entries": [
+    {
+      "output_id": "ALCO-PACK-20270211",
+      "action": "REISSUE",
+      "from_version": "v1",
+      "to_version": "v2",
+      "reason": "Consolidated ALCO pack depends on XTS 5Y curve via GROUP-CONSOL-20270211"
+    },
+    {
+      "output_id": "SUB-SOUTH-LOCAL-20270211",
+      "action": "NO_REISSUE",
+      "from_version": "v1",
+      "to_version": "v1",
+      "reason": "Unaffected neighbour using XTR curve only"
+    }
+  ]
+}

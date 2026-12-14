@@ -1,0 +1,15 @@
+{
+ "book_id": "BK-DRB-CH12",
+ "owner": "Quant analyst, ENT-DRB",
+ "side": "asset",
+ "reporting_currency": "XTR",
+ "local_currency": "XTS",
+ "pair": ["2027-01-28", "2027-01-29"],
+ "factors": ["POSITIONS", "CURVES", "FX", "ASSUMPTIONS", "METHOD"],
+ "opening": {"POSITIONS": "2027-01-28", "CURVES": "CRV-XTS-20270128", "FX": "FXR-XTS-XTR-20270128", "ASSUMPTIONS": 1, "METHOD": 1},
+ "closing": {"POSITIONS": "2027-01-29", "CURVES": "CRV-XTS-20270129", "FX": "FXR-XTS-XTR-20270129", "ASSUMPTIONS": 2, "METHOD": 2},
+ "pillars": [1, 2, 3, 5],
+ "interpolation": "linear_zero between the pillars, flat beyond them",
+ "tolerance": "0.005",
+ "notes": "Synthetic five-factor bridge fixture for Chapter 12 (Rajesh Ranjan Mahapatra). The valuation is a teaching model: annual flows, bullet principal with a constant annual prepayment rate, tenor buckets 1, 2, 3 and 5 years."
+}

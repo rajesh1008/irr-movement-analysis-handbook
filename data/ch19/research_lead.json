@@ -1,0 +1,17 @@
+{
+ "notes": "Research-lead record for Chapter 19 (Rajesh Ranjan Mahapatra). Opened and read on 13 December 2026; nothing here is asserted beyond what the two sources state.",
+ "opened_on": "2026-12-13",
+ "page": {"url": "https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance", "published": "2026-11-09",
+          "title": "Interest rate risk in the banking book - additional Pillar 2 guidance", "status_wording": "is consulting on proposed additional Pillar 2 guidance"},
+ "document": {"url": "https://www.bis.org/publications/interest-rate-risk-banking-book-additional-pillar-2-guidance_0.pdf", "pages": 57,
+              "type": "Consultative Document", "issued": "2026-11", "comments_due": "2027-02-09", "sha256": "5fcc0bcb79a484ae9a3163be32c9de2a5c27eda7b7177fc2e1285c324d57f3a3"},
+ "search_terms_in_extracted_text": {"restat": 0, "resubmi": 0, "revis": 3, "version": 6, "audit trail": 0, "lineage": 0, "snapshot": 0, "backtest": 13, "model risk": 14, "key assumptions": 12},
+ "touches": [
+  {"topic": "model version control and change authorisations", "proposed_paragraph": "31.59", "ledger_field": "version, supersedes"},
+  {"topic": "retrieving accurate information from management information systems in a timely manner", "proposed_paragraph": "31.51", "ledger_field": "available_from, content_hash"},
+  {"topic": "data mapping periodically tested against an approved model version", "proposed_paragraph": "31.52", "ledger_field": "opens_from, manifest slots"},
+  {"topic": "backtesting and independent validation of models and assumptions", "proposed_paragraph": "31.60", "ledger_field": "consumer rule ORIGINAL"}
+ ],
+ "not_found": ["any rule on restating a previously reported figure", "any rule on resubmission to a supervisor"],
+ "not_established": ["whether each quoted paragraph is new text or already in force: the extracted text does not show the marked edits"]
+}

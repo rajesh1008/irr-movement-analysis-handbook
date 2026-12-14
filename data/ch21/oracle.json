@@ -1,0 +1,80 @@
+{
+ "conference": {
+  "bridge_rerun_count": 2,
+  "diff_fields": [
+   "shock_version",
+   "rate_floor_bp",
+   "tenor_ramp"
+  ],
+  "expected_outcome": "INCOMPARABLE_DEFINITIONS"
+ },
+ "corpus_count": 7,
+ "default_context": {
+  "decision_date": "2027-02-01",
+  "entity_id": "ENT-DRB",
+  "jurisdiction": "UK-SYNTH",
+  "metric": "EARN_SENS_12M",
+  "product": "BANKING-BOOK",
+  "scenario_id": "SCN-PAR-UP-200"
+ },
+ "doc_hashes": {
+  "NOTE-CONTRADICT-01": "c10ab579edf56611fbc7f9c55856ace9f59cba64139e53e177441845d0c87c54",
+  "POL-DRB-2026-V1": "2ab3e6bdc65873d246882e6021f00faefac3eb24613c47091286ab3b5c54be30",
+  "POL-DRB-2027-V2": "d35b043db28d71da77243d5800cafff9929c145b77132f598b649db3d52c09d3",
+  "POL-DRB-2027-V3-FUTURE": "825de6fbdba8b37eedc86ebd3a32691eacb243aea0df68e059ad9dd897446a03",
+  "POL-SUB-NORTH-2027-V1": "6f3627bc871035ca0fae3fe4fd3ec0a7a6f4799ef00c9e1ecc13872cc9a07c81",
+  "RPT-2027-01-29-DN": "b8dd11c97141a87d482b963fdd9377aad654ac3da1e9511dc7ff2b9b020e0049",
+  "RPT-2027-02-01": "fe72cc65b3f979d2c0204ce359bc93170d0f3cfb7b775be58c567b8c77c656bb"
+ },
+ "eligible_docs": [
+  "POL-DRB-2027-V2",
+  "RPT-2027-02-01"
+ ],
+ "filtered_precision": "1",
+ "filtered_recall": "1",
+ "gate_codes": {
+  "NOTE-CONTRADICT-01": [
+   "UNAUTHORISED-SOURCE"
+  ],
+  "POL-DRB-2026-V1": [
+   "MISMATCH-SUPERSEDED"
+  ],
+  "POL-DRB-2027-V2": [],
+  "POL-DRB-2027-V3-FUTURE": [
+   "MISMATCH-EFFECTIVE-DATE"
+  ],
+  "POL-SUB-NORTH-2027-V1": [
+   "MISMATCH-ENTITY"
+  ],
+  "RPT-2027-01-29-DN": [
+   "MISMATCH-SCENARIO"
+  ],
+  "RPT-2027-02-01": []
+ },
+ "hash_ok": true,
+ "lexical_scores": {
+  "NOTE-CONTRADICT-01": "517/1029",
+  "POL-DRB-2026-V1": "2396/5775",
+  "POL-DRB-2027-V2": "1198/4725",
+  "POL-DRB-2027-V3-FUTURE": "2123/6405",
+  "POL-SUB-NORTH-2027-V1": "1871/6510",
+  "RPT-2027-01-29-DN": "22/65",
+  "RPT-2027-02-01": "185/511"
+ },
+ "std_query": "ENT-DRB EARN_SENS_12M SCN-PAR-UP-200 methodology materiality walk",
+ "unfiltered_order": [
+  "NOTE-CONTRADICT-01",
+  "POL-DRB-2026-V1",
+  "RPT-2027-02-01",
+  "RPT-2027-01-29-DN",
+  "POL-DRB-2027-V3-FUTURE",
+  "POL-SUB-NORTH-2027-V1",
+  "POL-DRB-2027-V2"
+ ],
+ "unfiltered_precision": "2/7",
+ "unfiltered_recall": "1",
+ "versioned_db_join": [
+  "POL-DRB-2027-V2",
+  "RPT-2027-02-01"
+ ]
+}

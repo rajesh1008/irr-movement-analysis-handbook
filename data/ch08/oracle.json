@@ -1,0 +1,100 @@
+{
+ "betas": {
+  "ia_v1_window": "1/5",
+  "ia_v2_window": "2/5",
+  "ia_early": "1/10",
+  "nt_v1_window": "3/5"
+ },
+ "mix_dec_mar": {
+  "total": "371/1200",
+  "rate_first": "17/80",
+  "mix_second": "29/300",
+  "interaction": "1/50"
+ },
+ "mix_jun_jan": {
+  "total": "203/1600",
+  "rate_first": "0",
+  "mix_second": "203/1600",
+  "interaction": "0"
+ },
+ "lag_vs_partial": {
+  "3m": [
+   "3575/2",
+   "0"
+  ],
+  "6m": [
+   "3575",
+   "0"
+  ],
+  "12m": [
+   "7150",
+   "7150"
+  ],
+  "24m": [
+   "14300",
+   "21450"
+  ]
+ },
+ "eme_breakeven_up": "83/126",
+ "eme_breakeven_down": "92/135",
+ "runs": {
+  "2027-01-29": {
+   "intended": {
+    "beta": 0.2,
+    "interest_base": 7151.87,
+    "interest_shock": 11296.61,
+    "sensitivity": -4144.74
+   },
+   "as_run": {
+    "beta": 0.2,
+    "interest_base": 7151.87,
+    "interest_shock": 11296.61,
+    "sensitivity": -4144.74
+   }
+  },
+  "2027-02-01": {
+   "intended": {
+    "beta": 0.4,
+    "interest_base": 7187.18,
+    "interest_shock": 15506.8,
+    "sensitivity": -8319.62
+   },
+   "as_run": {
+    "beta": 0.2,
+    "interest_base": 7168.59,
+    "interest_shock": 11328.4,
+    "sensitivity": -4159.81
+   }
+  },
+  "2027-02-02": {
+   "intended": {
+    "beta": 0.4,
+    "interest_base": 7193.38,
+    "interest_shock": 15512.98,
+    "sensitivity": -8319.61
+   },
+   "as_run": {
+    "beta": 0.4,
+    "interest_base": 7193.38,
+    "interest_shock": 15512.98,
+    "sensitivity": -8319.61
+   }
+  }
+ },
+ "first_affected_run": "2027-02-01",
+ "ln0002_cpr0": [
+  [
+   "57357.02",
+   "0.00"
+  ],
+  [
+   "57586.44",
+   "0.00"
+  ],
+  [
+   "57816.79",
+   "0.00"
+  ]
+ ],
+ "ln0002_cpr6_prepay_12m": "83112.58"
+}

@@ -1,0 +1,9 @@
+param_id,version,cls,cpr,effective_from,known_at,status,note
+PRM-CPR-AMORT,1,AMORT,0.00,2026-07-01,2026-06-30T17:00:00,APPROVED,contractual flows only
+PRM-CPR-REVOLVER,1,REVOLVER,0.00,2026-07-01,2026-06-30T17:00:00,APPROVED,contractual flows only
+PRM-CPR-FLOATING,1,FLOATING,0.00,2026-07-01,2026-06-30T17:00:00,APPROVED,contractual flows only
+PRM-CPR-NOTE,1,NOTE,0.00,2026-07-01,2026-06-30T17:00:00,APPROVED,contractual flows only
+PRM-CPR-TERM,1,TERM,0.03,2026-07-01,2026-06-30T17:00:00,APPROVED,annual prepayment rate of term loans
+PRM-CPR-FACILITY,1,FACILITY,0.02,2026-07-01,2026-06-30T17:00:00,APPROVED,annual prepayment rate of facilities
+PRM-CPR-TERM,2,TERM,0.05,2027-01-29,2027-01-28T17:00:00,APPROVED,re-estimated on the later window
+PRM-CPR-FACILITY,2,FACILITY,0.04,2027-01-29,2027-01-28T17:00:00,APPROVED,re-estimated on the later window

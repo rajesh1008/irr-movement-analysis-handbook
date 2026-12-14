@@ -1,0 +1,41 @@
+{
+  "pack_id": "CAP-20270305-P1",
+  "open_date": "2027-03-04",
+  "close_date": "2027-03-05",
+  "reporting_currency": "XTS",
+  "currencies": ["XTS", "XTR"],
+  "perimeters": ["BANK-NORTH", "BANK-SOUTH"],
+  "group_perimeter": "GROUP",
+  "transfer_position_id": "LN-TFR-01",
+  "floored_position_id": "DEP-FLOOR-01",
+  "xts_curve_open": "CRV-XTS-20270304v1",
+  "xtr_curve_open": "CRV-XTR-20270304v1",
+  "xts_curve_close_v1": "CRV-XTS-20270305v1",
+  "xts_curve_close_v2": "CRV-XTS-20270305v2",
+  "xts_curve_post_approval_v3": "CRV-XTS-20270305v3",
+  "xtr_curve_close": "CRV-XTR-20270305v1",
+  "benchmark_tolerance_kxts": "0.01",
+  "residual_owner": "ALCO-WALK-LEAD",
+  "residual_due_date": "2027-03-06",
+  "approver": "GROUP-ALCO-CHAIR",
+  "metrics": {
+    "EARN_SENS_12M": {
+      "unit": "kXTS",
+      "horizon": "12 months",
+      "owner": "Earnings Risk Lead",
+      "local_trigger": "600.00",
+      "group_trigger": "400.00",
+      "residual_tolerance": "50.00",
+      "residual_escalation": "150.00"
+    },
+    "EV_SENS": {
+      "unit": "kXTS",
+      "horizon": "full-life",
+      "owner": "EVE Value Risk Lead",
+      "local_trigger": "10000.00",
+      "group_trigger": "2500.00",
+      "residual_tolerance": "100.00",
+      "residual_escalation": "400.00"
+    }
+  }
+}

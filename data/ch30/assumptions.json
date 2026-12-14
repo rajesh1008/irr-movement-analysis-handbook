@@ -1,0 +1,11 @@
+{
+  "assumption_set_id": "ASM-2027-Q1-v1",
+  "scenario_id": "SCN-PAR-UP-200",
+  "shock_bp": 200,
+  "horizon_years": "1",
+  "floored_deposit_id": "DEP-FLOOR-01",
+  "deposit_beta": "0.35",
+  "deposit_floor_rate": "0.0250",
+  "deposit_margin": "0.0110",
+  "deposit_behavioural_maturity_years": 3
+}

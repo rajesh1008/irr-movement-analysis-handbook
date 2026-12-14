@@ -1,0 +1,8 @@
+{
+  "unit": "basis points added to annually compounded ACT/365F zero rates at each pillar, before interpolation",
+  "scenarios": [
+    {"scenario_id": "SCN-BASE", "kind": "base", "parallel_bp": 0},
+    {"scenario_id": "SCN-ZERO-SHAPED", "kind": "shaped", "pillar_bp": {"ON": 0, "1M": 0, "3M": 0, "6M": 0, "12M": 0, "2Y": 0, "3Y": 0, "5Y": 0, "7Y": 0, "10Y": 0}}
+  ],
+  "notes": "Chapter 9 additions to the Chapter 7 scenario set (data/ch07/scenarios.json): the base scenario and a shaped scenario whose every pillar shift is zero. Synthetic."
+}

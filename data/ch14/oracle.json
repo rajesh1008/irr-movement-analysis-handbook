@@ -1,0 +1,268 @@
+{
+ "chain_difference": {
+  "balance": "549/10000",
+  "fx": "87/2500",
+  "rate": "-897/10000"
+ },
+ "games": {
+  "dummy": {
+   "closing": "6",
+   "max": {
+    "balance": "1",
+    "label": "0",
+    "rate": "6/5"
+   },
+   "min": {
+    "balance": "4/5",
+    "label": "0",
+    "rate": "1"
+   },
+   "oat": {
+    "balance": "4/5",
+    "label": "0",
+    "rate": "1"
+   },
+   "oat_unexplained": "1/5",
+   "opening": "4",
+   "shapley": {
+    "balance": "9/10",
+    "label": "0",
+    "rate": "11/10"
+   },
+   "subset_shapley_equals": true
+  },
+  "floored": {
+   "closing": "33/5",
+   "max": {
+    "balance": "11/10",
+    "fx": "3/5",
+    "rate": "33/50"
+   },
+   "min": {
+    "balance": "9/10",
+    "fx": "9/20",
+    "rate": "1/2"
+   },
+   "oat": {
+    "balance": "9/10",
+    "fx": "9/20",
+    "rate": "1/2"
+   },
+   "oat_unexplained": "1/4",
+   "opening": "9/2",
+   "shapley": {
+    "balance": "599/600",
+    "fx": "157/300",
+    "rate": "347/600"
+   },
+   "subset_shapley_equals": true
+  },
+  "hedged": {
+   "closing": "546",
+   "max": {
+    "x": "0",
+    "y": "108"
+   },
+   "min": {
+    "x": "-12",
+    "y": "96"
+   },
+   "oat": {
+    "x": "0",
+    "y": "108"
+   },
+   "oat_unexplained": "-12",
+   "opening": "450",
+   "shapley": {
+    "x": "-6",
+    "y": "102"
+   },
+   "subset_shapley_equals": true
+  },
+  "interest3": {
+   "closing": "33/5",
+   "max": {
+    "balance": "11/10",
+    "fx": "3/5",
+    "rate": "33/25"
+   },
+   "min": {
+    "balance": "4/5",
+    "fx": "2/5",
+    "rate": "1"
+   },
+   "oat": {
+    "balance": "4/5",
+    "fx": "2/5",
+    "rate": "1"
+   },
+   "oat_unexplained": "2/5",
+   "opening": "4",
+   "shapley": {
+    "balance": "71/75",
+    "fx": "149/300",
+    "rate": "347/300"
+   },
+   "subset_shapley_equals": true
+  },
+  "mix": {
+   "closing": "561/50",
+   "max": {
+    "mix": "-3",
+    "rate": "44/25",
+    "volume": "34/25"
+   },
+   "min": {
+    "mix": "-187/50",
+    "rate": "6/5",
+    "volume": "9/10"
+   },
+   "oat": {
+    "mix": "-3",
+    "rate": "8/5",
+    "volume": "6/5"
+   },
+   "oat_unexplained": "-29/50",
+   "opening": "12",
+   "shapley": {
+    "mix": "-1009/300",
+    "rate": "22/15",
+    "volume": "67/60"
+   },
+   "subset_shapley_equals": true
+  },
+  "pair": {
+   "closing": "6",
+   "max": {
+    "quantity": "1",
+    "rate": "6/5"
+   },
+   "min": {
+    "quantity": "4/5",
+    "rate": "1"
+   },
+   "oat": {
+    "quantity": "4/5",
+    "rate": "1"
+   },
+   "oat_unexplained": "1/5",
+   "opening": "4",
+   "shapley": {
+    "quantity": "9/10",
+    "rate": "11/10"
+   },
+   "subset_shapley_equals": true
+  },
+  "paper_example": {
+   "closing": "10177/10",
+   "max": {
+    "x": "0",
+    "y": "437/2"
+   },
+   "min": {
+    "x": "-184/5",
+    "y": "1817/10"
+   },
+   "oat": {
+    "x": "0",
+    "y": "437/2"
+   },
+   "oat_unexplained": "-184/5",
+   "opening": "836",
+   "shapley": {
+    "x": "-92/5",
+    "y": "2001/10"
+   },
+   "subset_shapley_equals": true
+  },
+  "second": {
+   "closing": "117789/20",
+   "max": {
+    "balance": "-4898/5",
+    "fx": "-1953/10",
+    "rate": "1845/2"
+   },
+   "min": {
+    "balance": "-5822/5",
+    "fx": "-1065/4",
+    "rate": "14931/20"
+   },
+   "oat": {
+    "balance": "-5084/5",
+    "fx": "-465/2",
+    "rate": "1845/2"
+   },
+   "oat_unexplained": "-555/4",
+   "opening": "6355",
+   "shapley": {
+    "balance": "-5351/5",
+    "fx": "-9159/40",
+    "rate": "6669/8"
+   },
+   "subset_shapley_equals": true
+  },
+  "symmetric": {
+   "closing": "54/25",
+   "max": {
+    "a": "9/25",
+    "b": "9/25",
+    "c": "18/25"
+   },
+   "min": {
+    "a": "1/5",
+    "b": "1/5",
+    "c": "1/2"
+   },
+   "oat": {
+    "a": "1/5",
+    "b": "1/5",
+    "c": "1/2"
+   },
+   "oat_unexplained": "13/50",
+   "opening": "1",
+   "shapley": {
+    "a": "83/300",
+    "b": "83/300",
+    "c": "91/150"
+   },
+   "subset_shapley_equals": true
+  }
+ },
+ "sample": {
+  "interest3_12_seed7": {
+   "balance": [
+    "189/200",
+    "0.0344766060"
+   ],
+   "fx": [
+    "31/60",
+    "0.0270614714"
+   ],
+   "rate": [
+    "683/600",
+    "0.0396544417"
+   ]
+  },
+  "interest3_30_seed2026": {
+   "balance": [
+    "359/375",
+    "0.0245180362"
+   ],
+   "fx": [
+    "733/1500",
+    "0.0135165572"
+   ],
+   "rate": [
+    "577/500",
+    "0.0259291697"
+   ]
+  }
+ },
+ "scaling_f1": {
+  "2": "11/100",
+  "3": "127/1000",
+  "4": "1157/7500",
+  "5": "59327/300000",
+  "6": "201281/750000"
+ }
+}

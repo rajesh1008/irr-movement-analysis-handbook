@@ -1,0 +1,10 @@
+[project]
+name = "irr-walk"
+version = "0.1.0"
+description = "Auditable interest rate risk movement walks: starter for The Interest Rate Risk Movement Analysis Handbook"
+authors = [{ name = "Rajesh Ranjan Mahapatra" }]
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tools"]

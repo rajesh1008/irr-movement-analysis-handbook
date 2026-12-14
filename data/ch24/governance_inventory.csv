@@ -1,0 +1,11 @@
+component_id,component_name,category,declared_regime,computes_authoritative_numbers,can_approve_release,uses_probabilistic_generation,owner_role,description
+COMP-01,EVE & NII Cash-Flow Repricing Engine,TRADITIONAL_QUANT_MODEL,SR_26_2_IN_SCOPE,Y,N,N,Methodology lead,Deterministic contractual cash-flow discounting and rate shock engine
+COMP-02,NMD Core-Share & Prepayment Behaviour Model,TRADITIONAL_QUANT_MODEL,SR_26_2_IN_SCOPE,Y,N,N,Model owner,Econometric non-maturing deposit pass-through and CPR prepayment model
+COMP-03,Robust MAD Baseline Anomaly Model,TRADITIONAL_QUANT_MODEL,SR_26_2_IN_SCOPE,N,N,N,Evaluation lead,Statistical comparable-close distribution model for movement triage scoring
+COMP-04,Cryptographic Release-Binding Gate,DETERMINISTIC_WORKFLOW,ITGC_SDLC_RCSA,N,N,N,Run controller,Exact SHA-256 manifest revalidation blocking stale sign-off at approval
+COMP-05,Idempotent Escalation Dispatcher,DETERMINISTIC_WORKFLOW,ITGC_SDLC_RCSA,N,N,N,Control owner,Retry-safe breach notification delivery keyed by idempotency token
+COMP-06,Immutable Pack Restatement Ledger,DETERMINISTIC_WORKFLOW,ITGC_SDLC_RCSA,N,N,N,Run controller,Append-only supersedes/opens_from version graph and consumer entitlement engine
+COMP-07,Desk Daily Spot-Check Workbook,END_USER_TOOL,EUC_POLICY,N,N,N,Walk author,Protected spreadsheet used for ad-hoc analyst cross-checks before walk review
+COMP-08,Regional Branch Funding Rollover Sheet,END_USER_TOOL,EUC_POLICY,N,N,N,Treasury analyst,Local EUC template tracking branch campaign maturity clustering
+COMP-09,LLM Commentary Drafting Assistant,GENERATIVE_OR_AGENTIC_ASSISTANT,AI_ASSISTANT_CONTROLS_EXCLUDED_SR_26_2,N,N,Y,Head of ALM,Read-only language model drafting two-sentence walk commentary from verified engine JSON
+COMP-10,Agentic Exception Triage Helper,GENERATIVE_OR_AGENTIC_ASSISTANT,AI_ASSISTANT_CONTROLS_EXCLUDED_SR_26_2,N,N,Y,Head of ALM,Bounded read-only triage assistant suggesting investigation checklists with human sign-off

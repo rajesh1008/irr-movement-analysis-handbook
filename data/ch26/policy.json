@@ -1,0 +1,13 @@
+{
+  "calendar_id": "CAL-XTS",
+  "segments": ["BOND-HTM", "DEP-SIGHT", "DEP-TERM", "MTG-FIXED", "SME-LOAN"],
+  "flat_tolerance_bp": "0.5",
+  "stale_external_move_bp": "5.0",
+  "display_places": 2,
+  "stages": {
+    "1": "headline_movements_only",
+    "2": "market_vintage_and_payload_hash",
+    "3": "business_calendar_and_holiday_schedule",
+    "4": "independent_external_market_observation"
+  }
+}

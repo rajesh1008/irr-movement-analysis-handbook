@@ -1,0 +1,38 @@
+{
+  "canonical": {
+    "id": "CANONICAL",
+    "description": "Local value 100 -> 120, FX 1.00 -> 1.10 (XTS per XTR)",
+    "local_ccy": "XTR",
+    "reporting_ccy": "XTS",
+    "v_loc_0": "100",
+    "v_loc_1": "120",
+    "fx_0": "1",
+    "fx_1": "11/10"
+  },
+  "reciprocal": {
+    "id": "RECIPROCAL",
+    "description": "Same economic move quoted via reciprocal q = 1 / FX (XTR per XTS): 1 -> 10/11",
+    "local_ccy": "XTR",
+    "reporting_ccy": "XTS",
+    "v_loc_0": "100",
+    "v_loc_1": "120",
+    "q_0": "1",
+    "q_1": "10/11"
+  },
+  "pure_fx": {
+    "id": "PURE_FX",
+    "description": "Acceptance challenge: unchanged local risk (100 -> 100), FX 1.00 -> 1.10",
+    "local_ccy": "XTR",
+    "reporting_ccy": "XTS",
+    "v_loc_0": "100",
+    "v_loc_1": "100",
+    "fx_0": "1",
+    "fx_1": "11/10"
+  },
+  "three_factor": {
+    "id": "THREE_FACTOR",
+    "description": "Commission brief advanced case: balance 100->120, rate 4%->5%, FX 1.00->1.10",
+    "old": {"balance": "100", "rate": "4/100", "fx": "1"},
+    "new": {"balance": "120", "rate": "5/100", "fx": "11/10"}
+  }
+}

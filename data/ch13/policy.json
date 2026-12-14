@@ -1,0 +1,11 @@
+{
+ "book_id": "BK-DRB-CH13",
+ "owner": "Platform engineer, ENT-DRB",
+ "hash_policy": "HP-1: sha256 of the UTF-8 text of the slot's canonical rows; rows sorted, fields joined by the vertical bar, numbers normalised to exact fractions, line endings LF",
+ "model_readers": {"1": {"schema_max": 1, "label": "MODEL-1.4 reads curve schema 1 only"}, "2": {"schema_max": 2, "label": "MODEL-1.5 reads curve schemas 1 and 2"}},
+ "reader_follows": "METHOD",
+ "adapter": {"id": "ADP-S2-TO-S1", "rule": "drop the basis_bp column and mark the rows schema 1; the zero rates are not altered"},
+ "slots": ["POSITIONS", "LINEAGE", "CURVES", "FX", "ASSUMPTIONS", "METHOD", "TERMS", "CODE"],
+ "interpolation": "basis_bp is added to the zero rate of its pillar before the four-year point is interpolated",
+ "notes": "Synthetic counterfactual fixture for Chapter 13 (Rajesh Ranjan Mahapatra). CRV-XTS-20270129 is published in schema 2 with a basis_bp column that only MODEL-1.5 can read; invented for this chapter."
+}

@@ -1,0 +1,3 @@
+event_id,business_date,segment,expected,description,approved_by
+EVT-SEC-0201,2027-02-01,MTG-FIXED,-1246800.00,planned sale of a mortgage pool to a securitisation vehicle,ALCO-2027-01
+EVT-GRN-0125,2027-01-25,MTG-GREEN,20000.00,launch of the energy-efficient mortgage,PRODUCT-COMMITTEE-2026-12

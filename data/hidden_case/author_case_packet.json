@@ -1,0 +1,14 @@
+{
+  "case_id": "HC-AUTHOR-01",
+  "group_id": "GRP",
+  "business_date": "2026-12-09",
+  "metric_id": "EARN_SENS_12M",
+  "unit": "XTS_mn",
+  "local_moves": {
+    "BANK-NORTH": "12",
+    "BANK-SOUTH": "-12"
+  },
+  "local_trigger": "10",
+  "group_trigger": "10",
+  "note": "Group headline unchanged. Determine the correct case state, including what happens if the group alert is suppressed."
+}

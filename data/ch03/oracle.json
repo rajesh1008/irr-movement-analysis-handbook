@@ -1,0 +1,171 @@
+{
+  "note": "Derived by tools/derive_ch03_oracle.py with exact fractions, without importing the engine package.",
+  "units": {
+    "0.0025 decimal": {
+      "decimal": "1/400",
+      "pct_points": "1/4",
+      "bp": "25"
+    },
+    "0.25 pct_points": {
+      "decimal": "1/400",
+      "pct_points": "1/4",
+      "bp": "25"
+    },
+    "25 bp": {
+      "decimal": "1/400",
+      "pct_points": "1/4",
+      "bp": "25"
+    }
+  },
+  "raw_mn": {
+    "R01": "-2.000000",
+    "R02": "-2.772257",
+    "R03": "2.000000",
+    "R04": "2.907621",
+    "R05": "-2.027778",
+    "R06": "-2.773978",
+    "R07": "-1.662778",
+    "R08": "-2.274662",
+    "R09": "-1.622222",
+    "R10": "-1.640000",
+    "R11": "-3.302778",
+    "R12": "-2.020000",
+    "R13": "-1.646300",
+    "R14": "-2.760000",
+    "R15": "-2.000000",
+    "R16": "-2.770000",
+    "R17": "-2.000000"
+  },
+  "shock_mismatches": [
+    "R16"
+  ],
+  "translation": {
+    "R07": {
+      "expected": "-1.662778",
+      "stored": "-1.662778",
+      "diff_micro": "-1/25"
+    },
+    "R08": {
+      "expected": "-2.274662",
+      "stored": "-2.274662",
+      "diff_micro": "-1/25"
+    },
+    "R09": {
+      "expected": "-1.622222",
+      "stored": "-1.622222",
+      "diff_micro": "2/5"
+    },
+    "R10": {
+      "expected": "-1.640000",
+      "stored": "-1.640000",
+      "diff_micro": "0"
+    },
+    "R11": {
+      "expected": "-3.302778",
+      "stored": "-3.302778",
+      "diff_micro": "0"
+    },
+    "R13": {
+      "expected": "-1.646300",
+      "stored": "-1.646300",
+      "diff_micro": "0"
+    }
+  },
+  "fx_bridge": {
+    "local_effect": "-159449/25000000",
+    "translation_effect": "-101/10000",
+    "explained": "-411949/25000000",
+    "actual": "-8239/500000",
+    "rounding": "-1/25000000"
+  },
+  "exec": {
+    "E1": {
+      "cell": "R01",
+      "lo_mn": "-401/200",
+      "hi_mn": "-399/200",
+      "consistent": true,
+      "recoverable": true
+    },
+    "E2": {
+      "cell": "R02",
+      "lo_mn": "-111/40",
+      "hi_mn": "-553/200",
+      "consistent": true,
+      "recoverable": true
+    },
+    "E3": {
+      "cell": "R03",
+      "lo_mn": "-1/200",
+      "hi_mn": null,
+      "consistent": true,
+      "recoverable": false
+    },
+    "E4": {
+      "cell": "R05",
+      "lo_mn": "-4057/2000",
+      "hi_mn": "-811/400",
+      "consistent": true,
+      "recoverable": true
+    },
+    "E5": {
+      "cell": "R01",
+      "lo_mn": "399/200",
+      "hi_mn": "401/200",
+      "consistent": false,
+      "recoverable": true
+    },
+    "E6": {
+      "cell": "R11",
+      "lo_mn": "-661/200",
+      "hi_mn": "-659/200",
+      "consistent": true,
+      "recoverable": true
+    },
+    "E7": {
+      "cell": "R04",
+      "lo_mn": "-1/200",
+      "hi_mn": null,
+      "consistent": true,
+      "recoverable": false
+    }
+  },
+  "conference": {
+    "sens_monday": "7",
+    "sens_tuesday": "5",
+    "change": "-2",
+    "shocked_alone": "6",
+    "base_move": "8"
+  },
+  "ch02_agreement": {
+    "R01": {
+      "sheet": "-2.000000",
+      "ch02_oracle": "-2.000000",
+      "agree": true
+    },
+    "R02": {
+      "sheet": "-2.772257",
+      "ch02_oracle": "-2.772257",
+      "agree": true
+    },
+    "R03": {
+      "sheet": "2.000000",
+      "ch02_oracle": "2.000000",
+      "agree": true
+    },
+    "R04": {
+      "sheet": "2.907621",
+      "ch02_oracle": "2.907621",
+      "agree": true
+    },
+    "R05": {
+      "sheet": "-2.027778",
+      "ch02_oracle": "-2.027778",
+      "agree": true
+    },
+    "R06": {
+      "sheet": "-2.773978",
+      "ch02_oracle": "-2.773978",
+      "agree": true
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "walk_id": "W-20261209-DRB-CLOSED",
+  "description": "Opening case: +12 -> +9; position -5, curve +2; closes",
+  "opening_run": {
+    "run_id": "RUN-20261208-OFF",
+    "as_of_date": "2026-12-08",
+    "known_at": "2026-12-08T21:05:00",
+    "basis_id": "BASIS-CBS-12M",
+    "entity_id": "ENT-DRB",
+    "currency": "XTS",
+    "scenario_id": "SCN-PAR-UP-200",
+    "metric_id": "EARN_SENS_12M",
+    "unit": "XTS_mn",
+    "value": "12.0",
+    "engine_version": "eng-7.2.0",
+    "assumption_set": "AS-1208",
+    "status": "final"
+  },
+  "closing_run": {
+    "run_id": "RUN-20261209-OFF",
+    "as_of_date": "2026-12-09",
+    "known_at": "2026-12-09T20:15:00",
+    "basis_id": "BASIS-CBS-12M",
+    "entity_id": "ENT-DRB",
+    "currency": "XTS",
+    "scenario_id": "SCN-PAR-UP-200",
+    "metric_id": "EARN_SENS_12M",
+    "unit": "XTS_mn",
+    "value": "9.0",
+    "engine_version": "eng-7.2.0",
+    "assumption_set": "AS-1208",
+    "status": "final"
+  },
+  "tolerance": "0.05",
+  "escalation_threshold": "0.25",
+  "knowledge_cutoff": "2026-12-10T12:00:00",
+  "residual_owner": "Earnings risk analyst, ALM desk",
+  "substitutions": [
+    {
+      "driver_order": 1,
+      "driver_id": "POSITION",
+      "counterfactual_run_id": "CF-20261209-01",
+      "counterfactual_value": "7.0",
+      "lineage": "opening curve, assumptions and method; closing positions (maturities, new business, prepayments)",
+      "engine_version": "eng-7.2.0",
+      "assumption_set": "AS-1208"
+    },
+    {
+      "driver_order": 2,
+      "driver_id": "CURVE",
+      "counterfactual_run_id": "CF-20261209-02",
+      "counterfactual_value": "9.0",
+      "lineage": "closing positions; closing curve (market data cut 2026-12-09 17:30); opening assumptions and method",
+      "engine_version": "eng-7.2.0",
+      "assumption_set": "AS-1208"
+    }
+  ]
+}

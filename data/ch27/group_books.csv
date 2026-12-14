@@ -1,0 +1,8 @@
+book_id,entity,currency,category,label,v_loc_0,v_loc_1
+HOME-MTG,BANK-HOME,XTS,CORE_BOOK,Home fixed-rate mortgages,-300,-315
+HOME-DEP,BANK-HOME,XTS,CORE_BOOK,Home core sight deposits,120,125
+OVS-CORP,BANK-OVERSEAS,XTR,CORE_BOOK,Overseas corporate fixed loans,-200,-220
+OVS-DEP,BANK-OVERSEAS,XTR,CORE_BOOK,Overseas stable deposits (unchanged local),80,80
+XFER-OUT-OVS,BANK-OVERSEAS,XTR,ENTITY_TRANSFER,Internal loan transfer out of Overseas,-50,0
+XFER-IN-HOME,BANK-HOME,XTR,ENTITY_TRANSFER,Internal loan transfer into Home XTR sleeve,0,-50
+HDG-CENTRAL-XTR,BANK-HOME,XTR,CENTRAL_HEDGE,Central Treasury XTR pay-fixed swap hedge,40,60

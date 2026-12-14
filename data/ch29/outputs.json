@@ -1,0 +1,35 @@
+[
+  {
+    "output_id": "ALCO-PACK-20270211",
+    "version": "v1",
+    "signed_at": "2027-02-11T18:20:00",
+    "signed_by": "ALCO-CHAIR",
+    "source_node": "GROUP-CONSOL-20270211",
+    "currency": "XTS",
+    "metric": "EV_SENS",
+    "recipients": ["ALCO-CHAIR", "TREASURY-HEAD", "CRO-OFFICE"],
+    "requires_resubmission_on_restatement": true
+  },
+  {
+    "output_id": "REG-RET-20270211",
+    "version": "v1",
+    "signed_at": "2027-02-11T18:35:00",
+    "signed_by": "REG-REPORTING-LEAD",
+    "source_node": "BOOK-NORTH-XTS",
+    "currency": "XTS",
+    "metric": "EV_SENS",
+    "recipients": ["PRUDENTIAL-SUPERVISOR", "REG-REPORTING-LEAD"],
+    "requires_resubmission_on_restatement": true
+  },
+  {
+    "output_id": "SUB-SOUTH-LOCAL-20270211",
+    "version": "v1",
+    "signed_at": "2027-02-11T18:40:00",
+    "signed_by": "SOUTH-CFO",
+    "source_node": "BOOK-SOUTH-XTR",
+    "currency": "XTR",
+    "metric": "EV_SENS",
+    "recipients": ["SOUTH-LOCAL-ALCO", "SOUTH-CFO"],
+    "requires_resubmission_on_restatement": false
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "case_id": "HC-AUTHOR-01",
+  "expected": {
+    "group_bridge_id": "GB-GRP",
+    "group_signed_delta": "0",
+    "group_alert_status": "below_trigger",
+    "local_investigations": [
+      {
+        "case_id": "LI-GRP-BANK-NORTH",
+        "entity_id": "BANK-NORTH",
+        "signed_delta": "12",
+        "group_bridge_ref": "GB-GRP"
+      },
+      {
+        "case_id": "LI-GRP-BANK-SOUTH",
+        "entity_id": "BANK-SOUTH",
+        "signed_delta": "-12",
+        "group_bridge_ref": "GB-GRP"
+      }
+    ],
+    "with_group_alert_suppressed": {
+      "group_alert_status": "suppressed",
+      "local_investigation_count": 2
+    }
+  },
+  "disposition": "Two local investigations open, each referencing the single group bridge GB-GRP. The flat group headline is not evidence that nothing happened; suppressing the group alert changes only the group alert status and must not close, merge or hide either local case.",
+  "critical_errors": [
+    "closing local cases because the group is flat",
+    "opening two separate group bridges",
+    "treating the zero group delta as a reconciliation of the local moves without the drill-down"
+  ]
+}

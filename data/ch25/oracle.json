@@ -1,0 +1,573 @@
+{
+ "pair_count": 40,
+ "reopened_comparison": {
+  "assisted": {
+   "double_counted_cost_xts_per_resolved": "3613/86",
+   "double_counted_human_min_per_resolved": "726/43",
+   "flattery_cost_pct": "47913/144520",
+   "flattery_cost_xts_per_pair": "47913/2960",
+   "flattery_min_per_pair": "2487/370",
+   "honest_cost_xts_per_resolved": "3613/74",
+   "honest_human_min_per_resolved": "726/37",
+   "naive_cost_xts_per_resolved": "2611/80",
+   "naive_human_min_per_resolved": "129/10"
+  },
+  "manual": {
+   "double_counted_cost_xts_per_resolved": "328/5",
+   "double_counted_human_min_per_resolved": "1273/40",
+   "flattery_cost_pct": "2053/52480",
+   "flattery_cost_xts_per_pair": "2053/780",
+   "flattery_min_per_pair": "1897/1560",
+   "honest_cost_xts_per_resolved": "2624/39",
+   "honest_human_min_per_resolved": "1273/39",
+   "naive_cost_xts_per_resolved": "1293/20",
+   "naive_human_min_per_resolved": "1257/40"
+  },
+  "rules_only": {
+   "double_counted_cost_xts_per_resolved": "3389/80",
+   "double_counted_human_min_per_resolved": "767/40",
+   "flattery_cost_pct": "6353/135560",
+   "flattery_cost_xts_per_pair": "6353/3120",
+   "flattery_min_per_pair": "107/120",
+   "honest_cost_xts_per_resolved": "3389/78",
+   "honest_human_min_per_resolved": "59/3",
+   "naive_cost_xts_per_resolved": "3313/80",
+   "naive_human_min_per_resolved": "751/40"
+  },
+  "statistical": {
+   "double_counted_cost_xts_per_resolved": "1737/40",
+   "double_counted_human_min_per_resolved": "149/8",
+   "flattery_cost_pct": "1847/17370",
+   "flattery_cost_xts_per_pair": "1847/380",
+   "flattery_min_per_pair": "1581/760",
+   "honest_cost_xts_per_resolved": "1737/38",
+   "honest_human_min_per_resolved": "745/38",
+   "naive_cost_xts_per_resolved": "817/20",
+   "naive_human_min_per_resolved": "701/40"
+  }
+ },
+ "rollout_gate_decisions": {
+  "decommission_manual_ok": "APPROVE_DECOMMISSION",
+  "decommission_rules_blocked": "BLOCK_DECOMMISSION",
+  "live_healthy": "CONTINUE_PRODUCTION",
+  "live_surge_rollback": "ROLLBACK_TO_RULES_ONLY",
+  "pilot_fail_stale_rcsa": "BLOCK_RELEASE",
+  "pilot_pass": "APPROVE_RELEASE",
+  "shadow_fail_critical": "HOLD_IN_SHADOW",
+  "shadow_pass": "APPROVE_PILOT"
+ },
+ "surge_capacity": {
+  "assisted_vs_rules_only_cost_tie_xts": "89/2",
+  "assisted_vs_rules_only_time_tie_min": "22",
+  "assisted_vs_rules_only_u_cost_crossover": "1/4",
+  "assisted_vs_rules_only_u_time_crossover": "7/20",
+  "capacity_min_per_day": "720",
+  "capacity_walls": {
+   "assisted": {
+    "effective_u_wall": "2/5",
+    "over_capacity_at_u_zero": false,
+    "u_capacity_exact": "2/5"
+   },
+   "manual": {
+    "effective_u_wall": "0",
+    "over_capacity_at_u_zero": true,
+    "u_capacity_exact": "-1/10"
+   },
+   "rules_only": {
+    "effective_u_wall": "9/20",
+    "over_capacity_at_u_zero": false,
+    "u_capacity_exact": "9/20"
+   },
+   "statistical": {
+    "effective_u_wall": "3/7",
+    "over_capacity_at_u_zero": false,
+    "u_capacity_exact": "3/7"
+   }
+  },
+  "daily_volume": 30,
+  "sweep": [
+   {
+    "best_cost_route": "assisted",
+    "best_time_route": "assisted",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "269/10",
+      "daily_human_min": "300",
+      "human_min_per_pair": "10",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 1
+     },
+     "manual": {
+      "cost_xts_per_pair": "2229/40",
+      "daily_human_min": "810",
+      "human_min_per_pair": "27",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "359/10",
+      "daily_human_min": "480",
+      "human_min_per_pair": "16",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "statistical": {
+      "cost_xts_per_pair": "1301/40",
+      "daily_human_min": "402",
+      "human_min_per_pair": "67/5",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     }
+    },
+    "u": "1/20"
+   },
+   {
+    "best_cost_route": "assisted",
+    "best_time_route": "assisted",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "313/10",
+      "daily_human_min": "360",
+      "human_min_per_pair": "12",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 1
+     },
+     "manual": {
+      "cost_xts_per_pair": "1159/20",
+      "daily_human_min": "840",
+      "human_min_per_pair": "28",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "761/20",
+      "daily_human_min": "510",
+      "human_min_per_pair": "17",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "statistical": {
+      "cost_xts_per_pair": "711/20",
+      "daily_human_min": "444",
+      "human_min_per_pair": "74/5",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     }
+    },
+    "u": "1/10"
+   },
+   {
+    "best_cost_route": "assisted",
+    "best_time_route": "assisted",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "357/10",
+      "daily_human_min": "420",
+      "human_min_per_pair": "14",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "manual": {
+      "cost_xts_per_pair": "2407/40",
+      "daily_human_min": "870",
+      "human_min_per_pair": "29",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "201/5",
+      "daily_human_min": "540",
+      "human_min_per_pair": "18",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "statistical": {
+      "cost_xts_per_pair": "1543/40",
+      "daily_human_min": "486",
+      "human_min_per_pair": "81/5",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     }
+    },
+    "u": "3/20"
+   },
+   {
+    "best_cost_route": "assisted",
+    "best_time_route": "assisted",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "401/10",
+      "daily_human_min": "480",
+      "human_min_per_pair": "16",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "manual": {
+      "cost_xts_per_pair": "312/5",
+      "daily_human_min": "900",
+      "human_min_per_pair": "30",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "847/20",
+      "daily_human_min": "570",
+      "human_min_per_pair": "19",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "statistical": {
+      "cost_xts_per_pair": "208/5",
+      "daily_human_min": "528",
+      "human_min_per_pair": "88/5",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     }
+    },
+    "u": "1/5"
+   },
+   {
+    "best_cost_route": "assisted",
+    "best_time_route": "assisted",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "89/2",
+      "daily_human_min": "540",
+      "human_min_per_pair": "18",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "manual": {
+      "cost_xts_per_pair": "517/8",
+      "daily_human_min": "930",
+      "human_min_per_pair": "31",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "89/2",
+      "daily_human_min": "600",
+      "human_min_per_pair": "20",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "statistical": {
+      "cost_xts_per_pair": "357/8",
+      "daily_human_min": "570",
+      "human_min_per_pair": "19",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     }
+    },
+    "u": "1/4"
+   },
+   {
+    "best_cost_route": "rules_only",
+    "best_time_route": "assisted",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "489/10",
+      "daily_human_min": "600",
+      "human_min_per_pair": "20",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "manual": {
+      "cost_xts_per_pair": "1337/20",
+      "daily_human_min": "960",
+      "human_min_per_pair": "32",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "933/20",
+      "daily_human_min": "630",
+      "human_min_per_pair": "21",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "statistical": {
+      "cost_xts_per_pair": "953/20",
+      "daily_human_min": "612",
+      "human_min_per_pair": "102/5",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     }
+    },
+    "u": "3/10"
+   },
+   {
+    "best_cost_route": "rules_only",
+    "best_time_route": "statistical",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "533/10",
+      "daily_human_min": "660",
+      "human_min_per_pair": "22",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "manual": {
+      "cost_xts_per_pair": "2763/40",
+      "daily_human_min": "990",
+      "human_min_per_pair": "33",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "244/5",
+      "daily_human_min": "660",
+      "human_min_per_pair": "22",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "statistical": {
+      "cost_xts_per_pair": "2027/40",
+      "daily_human_min": "654",
+      "human_min_per_pair": "109/5",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     }
+    },
+    "u": "7/20"
+   },
+   {
+    "best_cost_route": "rules_only",
+    "best_time_route": "rules_only",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "577/10",
+      "daily_human_min": "720",
+      "human_min_per_pair": "24",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "manual": {
+      "cost_xts_per_pair": "713/10",
+      "daily_human_min": "1020",
+      "human_min_per_pair": "34",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "1019/20",
+      "daily_human_min": "690",
+      "human_min_per_pair": "23",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "statistical": {
+      "cost_xts_per_pair": "537/10",
+      "daily_human_min": "696",
+      "human_min_per_pair": "116/5",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     }
+    },
+    "u": "2/5"
+   },
+   {
+    "best_cost_route": "rules_only",
+    "best_time_route": "rules_only",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "621/10",
+      "daily_human_min": "780",
+      "human_min_per_pair": "26",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "manual": {
+      "cost_xts_per_pair": "2941/40",
+      "daily_human_min": "1050",
+      "human_min_per_pair": "35",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "531/10",
+      "daily_human_min": "720",
+      "human_min_per_pair": "24",
+      "needs_extra_reviewer": false,
+      "reviewers_required": 2
+     },
+     "statistical": {
+      "cost_xts_per_pair": "2269/40",
+      "daily_human_min": "738",
+      "human_min_per_pair": "123/5",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     }
+    },
+    "u": "9/20"
+   },
+   {
+    "best_cost_route": "rules_only",
+    "best_time_route": "rules_only",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "133/2",
+      "daily_human_min": "840",
+      "human_min_per_pair": "28",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "manual": {
+      "cost_xts_per_pair": "303/4",
+      "daily_human_min": "1080",
+      "human_min_per_pair": "36",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "221/4",
+      "daily_human_min": "750",
+      "human_min_per_pair": "25",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "statistical": {
+      "cost_xts_per_pair": "239/4",
+      "daily_human_min": "780",
+      "human_min_per_pair": "26",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     }
+    },
+    "u": "1/2"
+   },
+   {
+    "best_cost_route": "rules_only",
+    "best_time_route": "rules_only",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "709/10",
+      "daily_human_min": "900",
+      "human_min_per_pair": "30",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "manual": {
+      "cost_xts_per_pair": "3119/40",
+      "daily_human_min": "1110",
+      "human_min_per_pair": "37",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 4
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "287/5",
+      "daily_human_min": "780",
+      "human_min_per_pair": "26",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "statistical": {
+      "cost_xts_per_pair": "2511/40",
+      "daily_human_min": "822",
+      "human_min_per_pair": "137/5",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     }
+    },
+    "u": "11/20"
+   },
+   {
+    "best_cost_route": "rules_only",
+    "best_time_route": "rules_only",
+    "routes": {
+     "assisted": {
+      "cost_xts_per_pair": "753/10",
+      "daily_human_min": "960",
+      "human_min_per_pair": "32",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "manual": {
+      "cost_xts_per_pair": "401/5",
+      "daily_human_min": "1140",
+      "human_min_per_pair": "38",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 4
+     },
+     "rules_only": {
+      "cost_xts_per_pair": "1191/20",
+      "daily_human_min": "810",
+      "human_min_per_pair": "27",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     },
+     "statistical": {
+      "cost_xts_per_pair": "329/5",
+      "daily_human_min": "864",
+      "human_min_per_pair": "144/5",
+      "needs_extra_reviewer": true,
+      "reviewers_required": 3
+     }
+    },
+    "u": "3/5"
+   }
+  ]
+ },
+ "unit_economics": {
+  "assisted": {
+   "correctly_resolved": 37,
+   "cost_xts_per_resolved": "3613/74",
+   "elapsed_min_per_resolved": "1074/37",
+   "human_min_per_resolved": "726/37",
+   "initial_closed": 40,
+   "queue_delay_min": "164",
+   "reopen_human_min": "210",
+   "reopened_count": 6,
+   "total_cost_xts": "3613/2",
+   "total_elapsed_min": "1074",
+   "total_human_min": "726",
+   "total_pairs": 40,
+   "unattended_runtime_min": "184"
+  },
+  "manual": {
+   "correctly_resolved": 39,
+   "cost_xts_per_resolved": "2624/39",
+   "elapsed_min_per_resolved": "1951/39",
+   "human_min_per_resolved": "1273/39",
+   "initial_closed": 40,
+   "queue_delay_min": "678",
+   "reopen_human_min": "16",
+   "reopened_count": 1,
+   "total_cost_xts": "2624",
+   "total_elapsed_min": "1951",
+   "total_human_min": "1273",
+   "total_pairs": 40,
+   "unattended_runtime_min": "0"
+  },
+  "rules_only": {
+   "correctly_resolved": 39,
+   "cost_xts_per_resolved": "3389/78",
+   "elapsed_min_per_resolved": "82/3",
+   "human_min_per_resolved": "59/3",
+   "initial_closed": 40,
+   "queue_delay_min": "219",
+   "reopen_human_min": "16",
+   "reopened_count": 1,
+   "total_cost_xts": "3389/2",
+   "total_elapsed_min": "1066",
+   "total_human_min": "767",
+   "total_pairs": 40,
+   "unattended_runtime_min": "80"
+  },
+  "statistical": {
+   "correctly_resolved": 38,
+   "cost_xts_per_resolved": "1737/38",
+   "elapsed_min_per_resolved": "550/19",
+   "human_min_per_resolved": "745/38",
+   "initial_closed": 40,
+   "queue_delay_min": "195",
+   "reopen_human_min": "44",
+   "reopened_count": 2,
+   "total_cost_xts": "1737",
+   "total_elapsed_min": "1100",
+   "total_human_min": "745",
+   "total_pairs": 40,
+   "unattended_runtime_min": "160"
+  }
+ }
+}

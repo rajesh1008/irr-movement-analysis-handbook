@@ -1,0 +1,7 @@
+position_id,entity,currency,side,kind,balance,rate,spread,maturity_years,reset_years,beta,margin,floor_rate,behavioural_maturity_years
+LN-TFR-01,BANK-NORTH,XTS,asset,fixed,180000,0.0500,,5,,,,,
+LN-NORTH-FLT,BANK-NORTH,XTS,asset,floating,150000,,0.0150,,0.25,,,,
+DEP-FLOOR-01,BANK-NORTH,XTS,liability,floored_deposit,240000,,,,,0.35,0.0110,0.0250,3
+LN-SOUTH-FXD,BANK-SOUTH,XTR,asset,fixed,120000,0.0450,,5,,,,,
+LN-SOUTH-FLT,BANK-SOUTH,XTR,asset,floating,160000,,0.0120,,0.25,,,,
+DEP-SOUTH-FLT,BANK-SOUTH,XTR,liability,floating,110000,,0.0040,,0.50,,,,

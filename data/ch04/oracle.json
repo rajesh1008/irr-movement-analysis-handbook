@@ -1,0 +1,44 @@
+{
+  "opening_bridge_CLOSE": {
+    "POSITION": "-5",
+    "CURVE": "2",
+    "RESIDUAL": "-2/5"
+  },
+  "opening_bridge_CLOSE_ORIG": {
+    "POSITION": "-5",
+    "CURVE": "2",
+    "RESIDUAL": "0"
+  },
+  "residual_lines": {
+    "L04": "-1/4",
+    "L05": "-3/20"
+  },
+  "position_by_owner": {
+    "Business lending desk": "-3/5",
+    "Mortgage desk": "-9/10",
+    "Savings desk": "-13/5",
+    "Treasury funding desk": "-9/10"
+  },
+  "position_by_cohort": {
+    "continuing": "-21/5",
+    "matured": "-1/2",
+    "new": "-3/10"
+  },
+  "restatement_delta": "-2/5",
+  "cancelling_errors": {
+    "POSITION": "3/10",
+    "CURVE": "-3/10"
+  },
+  "cancelling_residual": "0",
+  "mutual_errors": {
+    "POSITION": "-1/4",
+    "PREPAYMENT": "1/4",
+    "PASS_THROUGH": "0"
+  },
+  "cross_border_position_by_owner": {
+    "Group hedging desk": "-1/10",
+    "Group treasury (entity transfers)": "-1/2",
+    "Subsidiary ALM, ENT-CBG": "3/10"
+  },
+  "cross_border_curve_net": "0"
+}

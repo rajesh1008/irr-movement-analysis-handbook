@@ -1,0 +1,39 @@
+{
+ "hypotheses": [
+  {
+   "falsifier": "the frozen rerun that swaps only the curve explains less than half of the movement",
+   "falsify_share": "0.50",
+   "id": "H1",
+   "label": "curve update",
+   "signature": "only the term cohorts move when only the curve is swapped, because only their ceiling is binding",
+   "slot": "CURVES"
+  },
+  {
+   "falsifier": "the frozen rerun that swaps only the positions explains less than 15 per cent of the movement",
+   "falsify_share": "0.15",
+   "id": "H2",
+   "label": "deposit migration",
+   "signature": "the total balance is conserved while the mix moves from term cohorts to the notice cohort",
+   "slot": "POSITIONS"
+  },
+  {
+   "falsifier": "the new release on the frozen opening inputs changes the figure by less than 2 per cent of the movement",
+   "falsify_mode": "changes",
+   "falsify_share": "0.02",
+   "id": "H3",
+   "label": "code release",
+   "signature": "running the new release on the frozen opening inputs changes the opening figure",
+   "slot": "CODE"
+  },
+  {
+   "falsifier": "the frozen rerun that swaps only the register changes the figure by less than 5 per cent of the movement",
+   "falsify_mode": "changes",
+   "falsify_share": "0.05",
+   "id": "H4",
+   "label": "behavioural register",
+   "signature": "the pass-through of the sight and notice cohorts differs between the two registers",
+   "slot": "BETA"
+  }
+ ],
+ "preferred": "H1"
+}

@@ -1,0 +1,10 @@
+{
+  "owner": "Market data owner, XTS rates",
+  "pillar_alert_bp": 10,
+  "average_alert_bp": 5,
+  "diff_unit": "basis points of annually compounded ACT/365F zero rate, compared tenor by tenor",
+  "interpolation": "log_df",
+  "extrapolation": "flat zero rate beyond the last pillar and before the first",
+  "pillar_dates": "curve date plus tenor in months, rolled modified following on CAL-XTS; ON = next business date",
+  "notes": "Synthetic policy for Chapter 7."
+}

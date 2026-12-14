@@ -1,0 +1,48 @@
+{
+  "unit": "basis points added to annually compounded ACT/365F zero rates at each pillar, before interpolation",
+  "scenarios": [
+    {
+      "scenario_id": "SCN-PAR-UP-200",
+      "kind": "parallel",
+      "parallel_bp": 200
+    },
+    {
+      "scenario_id": "SCN-PAR-DN-200",
+      "kind": "parallel",
+      "parallel_bp": -200
+    },
+    {
+      "scenario_id": "SCN-TWIST-STEEP",
+      "kind": "twist",
+      "pillar_bp": {
+        "ON": -100,
+        "1M": -95,
+        "3M": -85,
+        "6M": -70,
+        "12M": -45,
+        "2Y": 0,
+        "3Y": 35,
+        "5Y": 70,
+        "7Y": 90,
+        "10Y": 100
+      }
+    },
+    {
+      "scenario_id": "SCN-SHORT-UP-100",
+      "kind": "short",
+      "pillar_bp": {
+        "ON": 100,
+        "1M": 95,
+        "3M": 85,
+        "6M": 70,
+        "12M": 50,
+        "2Y": 25,
+        "3Y": 10,
+        "5Y": 0,
+        "7Y": 0,
+        "10Y": 0
+      }
+    }
+  ],
+  "notes": "Synthetic scenarios for Chapter 7 (Rajesh Ranjan Mahapatra). Not any published shock set."
+}

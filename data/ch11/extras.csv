@@ -1,0 +1,28 @@
+snapshot_date,key,product,side,balance,rate,maturity,borrower,note
+2027-01-28,LN-0101,term_loan,asset,250000.00,0.062,2029-06-30,BOR-A,to be refinanced
+2027-01-28,LN-0102,facility,asset,400000.00,0.058,2030-03-31,BOR-B,to be split
+2027-01-28,LN-0103,term_loan,asset,120000.00,0.055,2028-09-30,BOR-C,to be merged
+2027-01-28,LN-0104,term_loan,asset,80000.00,0.055,2028-09-30,BOR-C,to be merged
+2027-01-28,LN-0105,term_loan,asset,90000.00,0.061,2029-01-31,BOR-D,continues
+2027-01-28,DP-0105,savings,liability,60000.00,0.012,,BOR-D,continues
+2027-01-28,LN-0106,term_loan,asset,75000.00,0.060,2027-01-29,BOR-E,matures on the current date
+2027-01-28,LN-0107,term_loan,asset,300000.00,0.057,2029-12-31,BOR-F,transferred out
+2027-01-29,LN-0201,term_loan,asset,260000.00,0.059,2031-01-29,BOR-A,"successor of LN-0101 with 10,000 new money"
+2027-01-29,LN-0202A,facility,asset,150000.00,0.058,2030-03-31,BOR-B,split child
+2027-01-29,LN-0202B,facility,asset,250000.00,0.058,2030-03-31,BOR-B,split child
+2027-01-29,LN-0203,term_loan,asset,200000.00,0.055,2028-09-30,BOR-C,merge of LN-0103 and LN-0104
+2027-01-29,LN-0105,term_loan,asset,88000.00,0.061,2029-01-31,BOR-D,continues
+2027-01-29,DP-0105,savings,liability,58500.00,0.012,,BOR-D,continues
+2027-01-29,LN-0301,term_loan,asset,500000.00,0.064,2032-01-29,BOR-G,"inception, no prior key"
+2027-01-29,LN-0302,term_loan,asset,45000.00,0.066,2030-01-29,BOR-H,"inception, no prior key"
+2027-01-29,DP-0301,term_deposit,liability,120000.00,0.031,2027-07-29,BOR-I,"inception, no prior key"
+2027-02-01,LN-0201,term_loan,asset,259000.00,0.059,2031-01-29,BOR-A,
+2027-02-01,LN-0202A,facility,asset,149500.00,0.058,2030-03-31,BOR-B,
+2027-02-01,LN-0202B,facility,asset,249000.00,0.058,2030-03-31,BOR-B,
+2027-02-01,LN-0203,term_loan,asset,199000.00,0.055,2028-09-30,BOR-C,
+2027-02-01,LN-0105,term_loan,asset,87000.00,0.061,2029-01-31,BOR-D,
+2027-02-01,DP-0105,savings,liability,58900.00,0.012,,BOR-D,
+2027-02-01,LN-0301,term_loan,asset,499000.00,0.064,2032-01-29,BOR-G,
+2027-02-01,LN-0302,term_loan,asset,44800.00,0.066,2030-01-29,BOR-H,
+2027-02-01,DP-0301,term_deposit,liability,120000.00,0.031,2027-07-29,BOR-I,
+2027-02-01,LN-0401,term_loan,asset,400000.00,0.067,2032-02-01,BOR-J,inception on the migration date; delivered directly under a new-system key

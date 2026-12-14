@@ -1,0 +1,19 @@
+{
+ "clock_policy": {
+  "timezone": "Europe/London (fixed local bank time, ISO-8601)",
+  "comparison_rule": "event_time (decision_time) <= recorded_at; pack available_from <= decision_time for valid use"
+ },
+ "committees": {
+  "ALCO": "15:00 on the business date; 16:00 exception on 2 February (month-open review) and 9 February (curve-verification hold)"
+ },
+ "metric": "EARN_SENS_12M",
+ "notes": "Synthetic restatement fixture for Chapter 19 (Rajesh Ranjan Mahapatra). EARN_SENS_12M levels by segment; not calibrated to any institution.",
+ "now": "2027-02-10T12:00:00",
+ "rules": [
+  "AS_DECIDED",
+  "LATEST",
+  "LATEST_AT",
+  "ORIGINAL",
+  "BOTH"
+ ]
+}

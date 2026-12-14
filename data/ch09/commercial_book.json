@@ -1,0 +1,9 @@
+{
+  "notes": "Synthetic commercial book for Chapter 9: one floating-rate loan, priced at the three-month reference fixing plus a contractual spread. Booked by the commercial unit of ENT-DRB; outside the retail extract PF-DRB-CH06.",
+  "positions": [
+    {"position_id": "LN-0005", "product": "floating_loan", "side": "asset", "principal": "600000.00", "spread": "0.0210",
+     "start": "2026-10-29", "maturity": "2028-10-30", "pay_months": 3, "bdc": "modified_following", "day_count": "ACT/365F",
+     "fixings": {"2026-10-29": "0.0310", "2027-01-29": "0.0328"},
+     "description": "commercial term loan, reference fixing set at the start of each quarter (in advance) plus 210 bp"}
+  ]
+}

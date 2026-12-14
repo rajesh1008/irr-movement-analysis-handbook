@@ -1,0 +1,13 @@
+day,event,cause
+D01,N,quiet day
+D02,Y,northern curve-sensitive deposits repriced; southern hedge ratio changed the same day
+D03,N,ordinary drift
+D04,N,common market move; both entities inside their own noise
+D05,Y,northern prepayment assumption revised
+D06,Y,two unrelated causes that happen to offset
+D07,N,quiet day
+D08,Y,two small offsetting drifts that were the first sign of a mapping error
+D09,Y,northern portfolio transfer booked without its hedge
+D10,Y,boundary case: both entities exactly at the trigger
+D11,N,month-end seasonal pair
+D12,Y,southern note repricing

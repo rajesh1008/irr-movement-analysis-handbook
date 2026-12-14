@@ -1,0 +1,8 @@
+position_id,balance,source_note
+LN-0001,102765.83,data-warehouse extract DWH-B 2027-01-29 (maturity dates rolled following for every product)
+LN-0002,1759943.56,data-warehouse extract DWH-B 2027-01-29
+LN-0003,650000.00,data-warehouse extract DWH-B 2027-01-29
+DP-0002,1430000.00,data-warehouse extract DWH-B 2027-01-29
+DP-0003,800000.00,data-warehouse extract DWH-B 2027-01-29
+DP-0004,500000.00,data-warehouse extract DWH-B 2027-01-29
+HG-0001,750000.00,data-warehouse extract DWH-B 2027-01-29

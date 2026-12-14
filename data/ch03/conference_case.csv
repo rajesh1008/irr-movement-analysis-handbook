@@ -1,0 +1,5 @@
+cell_id,entity_id,reporting_date,weekday,scenario_id,shock_bp,metric_id,value,value_unit
+C1,ENT-CNF,2026-12-14,Monday,SCN-BASE,0,EARN_LEVEL_12M,102,XTS_mn
+C2,ENT-CNF,2026-12-14,Monday,SCN-PAR-UP-100,100,EARN_LEVEL_12M,109,XTS_mn
+C3,ENT-CNF,2026-12-15,Tuesday,SCN-BASE,0,EARN_LEVEL_12M,110,XTS_mn
+C4,ENT-CNF,2026-12-15,Tuesday,SCN-PAR-UP-100,100,EARN_LEVEL_12M,115,XTS_mn

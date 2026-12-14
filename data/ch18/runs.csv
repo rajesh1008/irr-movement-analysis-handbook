@@ -1,0 +1,6 @@
+run_id,state,purpose,produced_at,recorded
+RUN-0129,S-0129,opening close of 29 January,2027-01-29T19:30:00,25638333.33
+RUN-0201S,S-0201-STALE,close of 1 February with the stale deposit curve,2027-02-01T19:30:00,25448904.11
+RUN-0201R,S-0201,rerun of 1 February with the refreshed deposit curve and release R2.5,2027-02-02T09:10:00,25230063.61
+RUN-0831,C-0831,month-end of 31 August,2026-08-31T19:30:00,26642750.00
+RUN-0930,C-0930,month-end of 30 September,2026-09-30T19:30:00,26231750.00

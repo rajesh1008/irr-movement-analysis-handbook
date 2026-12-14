@@ -1,0 +1,4 @@
+method_id,version,cls,accrual_num,accrual_den,note
+VAL-ACCRUAL,1,*,1,1,every coupon is one whole year of the annual rate
+VAL-ACCRUAL,2,TERM,365,360,term-loan coupon accrued on actual days over 360
+VAL-ACCRUAL,2,FACILITY,365,360,facility coupon accrued on actual days over 360

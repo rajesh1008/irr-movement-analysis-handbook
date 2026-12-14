@@ -1,0 +1,55 @@
+{
+  "fixture_id": "FX-RESERVES-BEFORE-LENDING",
+  "currency": "XTS",
+  "base_rate": 0.04,
+  "horizon_years": 1,
+  "deposit_treatment": "behavioural",
+  "scenarios_bp": [
+    200,
+    -200
+  ],
+  "metrics": {
+    "EARN_SENS_12M": {
+      "unit": "XTS_mn change in net interest income over 12 months",
+      "horizon": "12 months, constant balance sheet, instantaneous parallel shock",
+      "owner": "Earnings risk owner, ALM desk",
+      "institutional_labels": [
+        "IRE",
+        "NII sensitivity",
+        "earnings at risk"
+      ]
+    },
+    "EV_SENS": {
+      "unit": "XTS_mn change in present value of all remaining cash flows",
+      "horizon": "full remaining life of each position",
+      "owner": "Value risk owner, balance-sheet valuation",
+      "institutional_labels": [
+        "EVS",
+        "delta EVE",
+        "economic value of equity sensitivity"
+      ]
+    }
+  },
+  "notes": "Synthetic. The deposit has arrived and sits as a reserve balance at the central bank, remunerated at the overnight market rate (resets overnight, full pass-through). Same deposit as FX-ONE-LOAN-ONE-DEPOSIT.",
+  "positions": [
+    {
+      "position_id": "RES-001",
+      "side": "asset",
+      "product": "central_bank_reserve",
+      "balance": 100,
+      "rate": 0.04,
+      "rate_type": "floating",
+      "reset_years": 0
+    },
+    {
+      "position_id": "DEP-001",
+      "side": "liability",
+      "product": "instant_access_deposit",
+      "balance": 100,
+      "rate": 0.01,
+      "rate_type": "administered",
+      "beta": 0.5,
+      "behavioural_maturity_years": 5
+    }
+  ]
+}

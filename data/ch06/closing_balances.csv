@@ -1,0 +1,7 @@
+position_id,balance,source_note
+LN-0001,102765.83,loan system LSYS close 2027-01-29
+LN-0002,1759943.56,loan system LSYS close 2027-01-29
+LN-0003,650000.00,facility system FSYS close 2027-01-29 (drawn)
+DP-0002,1430000.00,deposit system DSYS close 2027-01-29
+DP-0004,500000.00,deposit system DSYS close 2027-01-29
+HG-0001,750000.00,treasury system TSYS close 2027-01-29 (notional)

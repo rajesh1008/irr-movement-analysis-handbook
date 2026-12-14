@@ -1,0 +1,95 @@
+{
+  "days": {
+    "DAY-FROZEN-REPLAY": {
+      "business_date": "2027-02-17",
+      "cache_hit": true,
+      "earliest_final_stage": 4,
+      "exceeds_stale_threshold": true,
+      "final_action": "BLOCK_STALE_REPLAY_ESCALATE",
+      "hash_changed": false,
+      "holiday_name": null,
+      "is_business_day": true,
+      "max_curve_move_bp": "0",
+      "net_position_change": "0",
+      "obs_move_bp": "18",
+      "payload_hash": "740b6709a52ae5132ec541229273abccd584554727ef57409a70629008df51dd",
+      "previous_business_date": "2027-02-16",
+      "prior_hash": "740b6709a52ae5132ec541229273abccd584554727ef57409a70629008df51dd",
+      "stage_actions": {
+        "1": "INDETERMINATE",
+        "2": "HOLD_CHECK_CALENDAR",
+        "3": "HOLD_STALE_FEED_VERIFY_MARKET",
+        "4": "BLOCK_STALE_REPLAY_ESCALATE"
+      },
+      "trades_booked": 0,
+      "vintage_date": "2027-02-16",
+      "vintage_matches_date": false,
+      "vintage_matches_prior_bday": true,
+      "within_flat_tolerance": false
+    },
+    "DAY-GENUINE-FLAT": {
+      "business_date": "2027-02-16",
+      "cache_hit": false,
+      "earliest_final_stage": 4,
+      "exceeds_stale_threshold": false,
+      "final_action": "CONFIRM_GENUINE_FLAT",
+      "hash_changed": true,
+      "holiday_name": null,
+      "is_business_day": true,
+      "max_curve_move_bp": "3/10",
+      "net_position_change": "0",
+      "obs_move_bp": "3/10",
+      "payload_hash": "740b6709a52ae5132ec541229273abccd584554727ef57409a70629008df51dd",
+      "previous_business_date": "2027-02-12",
+      "prior_hash": "bbc0a5767cfbdc66793de0f55c175cf342eba4d4204190c4ab68a83510049d26",
+      "stage_actions": {
+        "1": "INDETERMINATE",
+        "2": "PROVISIONAL_FLAT_VERIFY_OBS",
+        "3": "PROVISIONAL_FLAT_VERIFY_OBS",
+        "4": "CONFIRM_GENUINE_FLAT"
+      },
+      "trades_booked": 4,
+      "vintage_date": "2027-02-16",
+      "vintage_matches_date": true,
+      "vintage_matches_prior_bday": false,
+      "within_flat_tolerance": true
+    },
+    "DAY-HOLIDAY": {
+      "business_date": "2027-02-15",
+      "cache_hit": true,
+      "earliest_final_stage": 3,
+      "exceeds_stale_threshold": false,
+      "final_action": "NO_ACTION_HOLIDAY",
+      "hash_changed": false,
+      "holiday_name": "Mid-Winter Bank Holiday",
+      "is_business_day": false,
+      "max_curve_move_bp": "0",
+      "net_position_change": "0",
+      "obs_move_bp": "0",
+      "payload_hash": "bbc0a5767cfbdc66793de0f55c175cf342eba4d4204190c4ab68a83510049d26",
+      "previous_business_date": "2027-02-12",
+      "prior_hash": "bbc0a5767cfbdc66793de0f55c175cf342eba4d4204190c4ab68a83510049d26",
+      "stage_actions": {
+        "1": "INDETERMINATE",
+        "2": "HOLD_CHECK_CALENDAR",
+        "3": "NO_ACTION_HOLIDAY",
+        "4": "NO_ACTION_HOLIDAY"
+      },
+      "trades_booked": 0,
+      "vintage_date": "2027-02-12",
+      "vintage_matches_date": false,
+      "vintage_matches_prior_bday": true,
+      "within_flat_tolerance": true
+    }
+  },
+  "displayed_identical": true,
+  "hash_integrity_ok": true,
+  "hashes": {
+    "DAY-FROZEN-REPLAY": "740b6709a52ae5132ec541229273abccd584554727ef57409a70629008df51dd",
+    "DAY-GENUINE-FLAT": "740b6709a52ae5132ec541229273abccd584554727ef57409a70629008df51dd",
+    "DAY-HOLIDAY": "bbc0a5767cfbdc66793de0f55c175cf342eba4d4204190c4ab68a83510049d26",
+    "DAY-PRIOR-CLOSE": "bbc0a5767cfbdc66793de0f55c175cf342eba4d4204190c4ab68a83510049d26"
+  },
+  "total_closing": "-3000000",
+  "total_movement": "0"
+}

@@ -1,0 +1,6 @@
+consumer,rule,cutoff,purpose
+ALCO,AS_DECIDED,,decides on the pack that was in front of it
+FINANCE-LEDGER,LATEST_AT,2027-02-03T12:00:00,ledger closed at midday on 3 February; corrections post next period
+INTERNAL-AUDIT,BOTH,,needs every version with its dates
+MODEL-BACKTEST,ORIGINAL,,compares the forecast with what was known at the time
+SUPERVISORY-RETURN,LATEST,,filed on the latest version available when it is read

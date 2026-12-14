@@ -1,0 +1,13 @@
+{
+  "case_id": "HC-RETEST-2026",
+  "group_bridge_id": "GB-G2026",
+  "group_signed_delta": "0",
+  "group_alert_status": "below_trigger",
+  "local_investigations": [
+    "LI-G2026-BANK-RIVER"
+  ],
+  "below_trigger_entities": [
+    "BANK-EAST",
+    "BANK-UPLAND"
+  ]
+}

@@ -1,0 +1,21 @@
+business_date,period,day_type,incident_id,entity,segment,exposure_eur,description
+2027-01-25,active,ordinary,,,,0,ordinary close within baseline
+2027-01-26,active,incident,INC-001,BANK-NORTH,DEP-SIGHT,1800000,sight deposit beta repricing shock
+2027-01-27,active,ordinary,,,,0,ordinary close with noisy curve quote
+2027-01-28,active,incident,INC-002,BANK-NORTH,MTG-FIXED,2400000,curve steepening and prepayment shift
+2027-01-29,active,ordinary,,,,0,ordinary month-end rollover
+2027-02-01,active,ordinary,,,,0,ordinary close within baseline
+2027-02-02,active,incident,INC-003,BANK-SOUTH,BOND-HTM,950000,sovereign spread repricing
+2027-02-03,active,ordinary,,,,0,ordinary close with transient spread print
+2027-02-04,active,ordinary,,,,0,ordinary close within baseline
+2027-02-05,active,incident,INC-004,BANK-NORTH,SME-LOAN,3200000,pipeline rate-cap valuation jump
+2027-02-08,active,ordinary,,,,0,ordinary close with minor volume shift
+2027-02-09,active,incident,INC-005,BANK-SOUTH,DEP-TERM,1500000,term-deposit maturity cliff shift
+2027-02-10,active,ordinary,,,,0,ordinary close within baseline
+2027-02-11,active,incident,INC-006,GROUP-ALM,SWP-HEDGE,4500000,cross-currency swap basis break
+2027-02-12,active,ordinary,,,,0,ordinary close within baseline
+2027-02-15,quiet,ordinary,,,,0,quiet period ordinary day 1
+2027-02-16,quiet,ordinary,,,,0,quiet period ordinary day 2
+2027-02-17,quiet,ordinary,,,,0,quiet period ordinary day 3 with false alarm
+2027-02-18,quiet,ordinary,,,,0,quiet period ordinary day 4
+2027-02-19,quiet,ordinary,,,,0,quiet period ordinary day 5

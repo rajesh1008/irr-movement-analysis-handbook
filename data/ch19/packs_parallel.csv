@@ -1,0 +1,3 @@
+version_id,pack_id,perimeter,business_date,version,produced_at,available_from,opens_from,anchored,supersedes,restatement_id,cause,reason,detected_at,content_hash
+P-0128G,PACK-2027-01-28,GROUP,2027-01-28,1,2027-01-28T19:40:00,2027-01-28T19:40:00,,Y,,,,,,a484c4e56021b049c16a249fc49eaf27280e28bf5ebf09c36b80a5571209f7f3
+P-0128S,PACK-2027-01-28,ENTITY-SOUTH,2027-01-28,1,2027-01-28T19:40:00,2027-01-28T19:40:00,,Y,,,,,,a484c4e56021b049c16a249fc49eaf27280e28bf5ebf09c36b80a5571209f7f3

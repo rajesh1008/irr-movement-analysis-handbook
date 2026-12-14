@@ -1,0 +1,26 @@
+{
+  "materiality_threshold": "0.15",
+  "template_top_k": 2,
+  "permitted_verbs": [
+    "contributes",
+    "coincides",
+    "causes"
+  ],
+  "evidence_verb_matrix": {
+    "ACCOUNTING_IDENTITY": [
+      "contributes",
+      "coincides"
+    ],
+    "OBSERVED_COMOVEMENT": [
+      "coincides"
+    ],
+    "COUNTERFACTUAL_VERIFIED": [
+      "causes",
+      "contributes",
+      "coincides"
+    ],
+    "OPEN_RESIDUAL": [
+      "contributes"
+    ]
+  }
+}

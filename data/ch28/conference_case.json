@@ -1,0 +1,63 @@
+{
+  "case_id": "CH28-CONFERENCE-MAPPING",
+  "title": "Expert Case Conference Defence: Identical Market Hash with Altered Deposit Mapping",
+  "shock_bp": "200",
+  "claim_under_review": "Downside economic value sensitivity worsened by -45.00 (-180.00 to -225.00), proving a material increase in economic interest rate risk overnight.",
+  "market_quotes_t0": {
+    "1Y": "3.4000",
+    "2Y": "3.4500",
+    "5Y": "3.6000",
+    "7Y": "3.7000",
+    "10Y": "3.8000"
+  },
+  "market_quotes_t1": {
+    "1Y": "3.4000",
+    "2Y": "3.4500",
+    "5Y": "3.6000",
+    "7Y": "3.7000",
+    "10Y": "3.8000"
+  },
+  "positions_t0": {
+    "FIXED-ASSETS": {"notional": "3600", "duration_years": "5", "side": "ASSET"},
+    "DEP-SIGHT": {"notional": "3000", "side": "LIABILITY"}
+  },
+  "positions_t1": {
+    "FIXED-ASSETS": {"notional": "3600", "duration_years": "5", "side": "ASSET"},
+    "DEP-SIGHT": {"notional": "3000", "side": "LIABILITY"}
+  },
+  "mappings": {
+    "MAP-V1": {
+      "mapping_id": "MAP-V1",
+      "description": "Prior approved NMD mapping: 60% core @ 5Y, 40% non-core @ 0Y (effective duration 3.00Y)",
+      "core_share": "3/5",
+      "core_duration_years": "5",
+      "noncore_duration_years": "0"
+    },
+    "MAP-V2": {
+      "mapping_id": "MAP-V2",
+      "description": "Altered NMD mapping: 45% core @ 5Y, 55% non-core @ 0Y (effective duration 2.25Y)",
+      "core_share": "9/20",
+      "core_duration_years": "5",
+      "noncore_duration_years": "0"
+    }
+  },
+  "snapshot_t0": {
+    "snapshot_id": "SNAP-2027-02-18",
+    "business_date": "2027-02-18",
+    "mapping_id": "MAP-V1"
+  },
+  "snapshot_t1": {
+    "snapshot_id": "SNAP-2027-02-19",
+    "business_date": "2027-02-19",
+    "mapping_id": "MAP-V2"
+  },
+  "minimum_independent_control": {
+    "control_id": "CTRL-COMMON-MAPPING-HASH-GATE",
+    "name": "Common-Mapping Dual Valuation + Cryptographic Input-Hash Gate",
+    "requirements": [
+      "Compute and compare canonical SHA-256 hashes of market curve quotes, contractual positions, and behavioural mapping tables on every daily run.",
+      "Whenever mapping_hash changes while market_hash and position_hash are unchanged (or concurrently), run a mandatory parallel valuation of T1 under the prior approved mapping (MAP-V1) to separate economic movement from methodology restatement.",
+      "Block committee attribution of methodology/mapping shifts to economic risk; route mapping shifts through formal restatement / parameter-change governance."
+    ]
+  }
+}

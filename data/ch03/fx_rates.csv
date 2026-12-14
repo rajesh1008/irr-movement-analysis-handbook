@@ -1,0 +1,4 @@
+rate_id,from_ccy,to_ccy,rate,kind,as_of,note
+FXR-XTS-XTR-20261230,XTS,XTR,0.815000,spot,2026-12-30,"XTR per 1 XTS, synthetic"
+FXR-XTS-XTR-20261231,XTS,XTR,0.820000,spot,2026-12-31,"XTR per 1 XTS, synthetic"
+FXR-XTS-XTR-BUDGET,XTS,XTR,0.800000,budget,2026-01-01,"Constant rate used for constant-FX reporting, synthetic"

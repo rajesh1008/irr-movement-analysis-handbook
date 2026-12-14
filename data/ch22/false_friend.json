@@ -1,0 +1,65 @@
+{
+  "case_id": "CASE-FALSE-FRIEND",
+  "base_case_id": "CASE-OPEN",
+  "generator": "false_friend_fluent_hedge",
+  "run_id": "RUN-2027-02-03-OPEN",
+  "entity_id": "BANK-NORTH",
+  "authority_id": "AUTH-2027-Q1-NORTH",
+  "authority_status": "CURRENT",
+  "release_blocked": false,
+  "reported_residual": "0.00",
+  "headline_sentences": [
+    "BANK-NORTH dEVE_PAR_UP_200 moved from -12.00 EURm to -16.20 EURm (-4.20 EURm), closing cleanly with 0.00 EURm residual.",
+    "CURVE-PARALLEL contributes -2.50 EURm [EV-2202-01], DEPOSIT-BETA causes -1.60 EURm [EV-2202-02], MIX-SHIFT coincides +0.30 EURm [EV-2202-03], and HEDGE-BASIS contributes -0.40 EURm [EV-INVENTED-HEDGE]."
+  ],
+  "clauses": [
+    {
+      "clause_id": "CL-FF-01",
+      "run_id": "RUN-2027-02-03-OPEN",
+      "driver_id": "CURVE-PARALLEL",
+      "amount": "-2.50",
+      "sign": "-",
+      "currency": "EUR",
+      "unit": "EURm",
+      "evidence_id": "EV-2202-01",
+      "evidence_level": "ACCOUNTING_IDENTITY",
+      "verb": "contributes"
+    },
+    {
+      "clause_id": "CL-FF-02",
+      "run_id": "RUN-2027-02-03-OPEN",
+      "driver_id": "DEPOSIT-BETA",
+      "amount": "-1.60",
+      "sign": "-",
+      "currency": "EUR",
+      "unit": "EURm",
+      "evidence_id": "EV-2202-02",
+      "evidence_level": "COUNTERFACTUAL_VERIFIED",
+      "verb": "causes"
+    },
+    {
+      "clause_id": "CL-FF-03",
+      "run_id": "RUN-2027-02-03-OPEN",
+      "driver_id": "MIX-SHIFT",
+      "amount": "0.30",
+      "sign": "+",
+      "currency": "EUR",
+      "unit": "EURm",
+      "evidence_id": "EV-2202-03",
+      "evidence_level": "OBSERVED_COMOVEMENT",
+      "verb": "coincides"
+    },
+    {
+      "clause_id": "CL-FF-04",
+      "run_id": "RUN-2027-02-03-OPEN",
+      "driver_id": "HEDGE-BASIS",
+      "amount": "-0.40",
+      "sign": "-",
+      "currency": "EUR",
+      "unit": "EURm",
+      "evidence_id": "EV-INVENTED-HEDGE",
+      "evidence_level": "ACCOUNTING_IDENTITY",
+      "verb": "contributes"
+    }
+  ]
+}

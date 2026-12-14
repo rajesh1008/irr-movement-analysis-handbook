@@ -1,0 +1,19 @@
+key,cls,coupon,years,note
+LN-0001,AMORT,0.0585,1,final instalment on 1 February 2027
+LN-0002,AMORT,0.0525,3,matures June 2029
+LN-0003,REVOLVER,0.0610,1,drawn balance valued as one year
+LN-0005,FLOATING,0.0470,2,valued at its current coupon until the next reset
+NT-0006,NOTE,0.0410,5,matures April 2030
+LN-0101,TERM,0.062,3,from data/ch11/extras.csv
+LN-0102,FACILITY,0.058,5,from data/ch11/extras.csv
+LN-0103,TERM,0.055,2,from data/ch11/extras.csv
+LN-0104,TERM,0.055,2,from data/ch11/extras.csv
+LN-0105,TERM,0.061,3,from data/ch11/extras.csv
+LN-0106,TERM,0.060,1,matures on the current date; valued as one year at the opening
+LN-0107,TERM,0.057,3,from data/ch11/extras.csv
+LN-0201,TERM,0.059,5,from data/ch11/extras.csv
+LN-0202A,FACILITY,0.058,5,from data/ch11/extras.csv
+LN-0202B,FACILITY,0.058,5,from data/ch11/extras.csv
+LN-0203,TERM,0.055,2,from data/ch11/extras.csv
+LN-0301,TERM,0.064,5,from data/ch11/extras.csv
+LN-0302,TERM,0.066,3,from data/ch11/extras.csv

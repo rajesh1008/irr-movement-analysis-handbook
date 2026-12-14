@@ -1,0 +1,11 @@
+{
+  "calendar_id": "CAL-XTS",
+  "weekend": [
+    5,
+    6
+  ],
+  "roll_rule": "following",
+  "late_policy": "restate the effective business date",
+  "close_cutoff_note": "an adjustment is late when received after the official snapshot of its business date became known",
+  "notes": "Synthetic calendar and close rules for ENT-DRB; not any real institution's or jurisdiction's calendar."
+}

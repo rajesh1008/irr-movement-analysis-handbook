@@ -1,0 +1,3 @@
+rate_id,from_ccy,to_ccy,rate,as_of,note
+FXR-XTS-XTR-20270128,XTS,XTR,0.8180,2027-01-28,"XTR per 1 XTS, synthetic, invented for Chapter 12"
+FXR-XTS-XTR-20270129,XTS,XTR,0.8135,2027-01-29,"XTR per 1 XTS, synthetic, invented for Chapter 12"

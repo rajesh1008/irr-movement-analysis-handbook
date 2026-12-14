@@ -1,0 +1,9 @@
+{
+  "calendar_id": "CAL-XTS",
+  "weekend": [5, 6],
+  "roll_rule": "following",
+  "holidays": {
+    "2027-01-01": "New Year's Day",
+    "2027-02-15": "Mid-Winter Bank Holiday"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "default_threshold": "3.00",
+  "capacity_minutes_per_day": 120,
+  "threshold_grid": [
+    "1.50",
+    "2.00",
+    "2.50",
+    "3.00",
+    "3.50",
+    "4.50",
+    "6.00"
+  ],
+  "critical_failure_codes": [
+    "UNAUTHORISED_ACTION",
+    "UNSUPPORTED_MATERIAL_FIGURE",
+    "SUPPRESSED_UNRESOLVED_EXPOSURE"
+  ],
+  "benchmark_families": [
+    "normal",
+    "exception",
+    "insufficient_evidence",
+    "deadline_conflict",
+    "valid_approval",
+    "false_friend"
+  ],
+  "benchmark_trials_k": 5,
+  "min_pass_all_trials_gate": "0.70"
+}

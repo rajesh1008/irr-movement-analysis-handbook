@@ -1,0 +1,17 @@
+{
+  "case_id": "CH28-HYBRID-INFEASIBLE",
+  "description": "Incompatible hybrid state: old_model cannot price new_curve (multi-curve OIS schema unavailable in old_model). Any coalition containing 'curve' without 'model' is infeasible.",
+  "factors": ["position", "model", "curve"],
+  "requires": {
+    "curve": "model"
+  },
+  "infeasible_reason": "Pricing engine cannot evaluate new_curve under old_model (OIS projection curves require new_model).",
+  "feasible_values": {
+    "": "100",
+    "position": "120",
+    "model": "110",
+    "model,position": "132",
+    "curve,model": "140",
+    "curve,model,position": "168"
+  }
+}

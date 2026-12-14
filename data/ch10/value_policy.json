@@ -1,0 +1,18 @@
+{
+  "book_id": "BK-DRB-CH10",
+  "owner": "Value risk owner, ENT-DRB",
+  "measure": "EV_SENS: present value of every remaining receipt less every remaining payment under the shock scenario, less the same under the base scenario, on identical positions, valued at the as-of date on one curve family",
+  "as_of": "2027-01-29",
+  "curve": "CRV-XTS-20270129",
+  "params_date": "2027-01-29",
+  "earnings_horizon_months": 12,
+  "convention": "every flow is discounted from its adjusted pay date to the as-of date with the curve's ACT/365F discount factor; receipts positive, payments negative; no flow is dropped for lying beyond the earnings horizon",
+  "positions": "Chapter 6 tape of PF-DRB-CH06 at the as-of date, the Chapter 9 commercial loan LN-0005 and the note NT-0006 in instruments.json",
+  "deposit_behaviour": {"position": "DP-0002", "life_months": 60, "monthly_runoff": "0.015",
+    "rule": "balance(j) = opening balance x (1 - runoff)^j; interest on the month's balance at the Chapter 8 administered rate, paid at the month end; runoff paid at the month end; the remainder paid at month 60"},
+  "mortgage_behaviour": {"position": "LN-0002", "cpr_param": "PRM-CPR-LN-0002", "slope_param": "PRM-CPRSLOPE-LN-0002", "version": 2, "cap": "0.30",
+    "refinancing_tenor": "5Y", "refinancing_margin": "0.0140", "remaining": 29, "first_due": "2027-02-01",
+    "rule": "cpr = clamp(base + slope x (contract rate - refinancing rate)); refinancing rate = zero rate at the tenor on the leg's curve plus the margin; contractual flows use the approved version 1 (cpr 0)"},
+  "scenarios": ["SCN-PAR-UP-200", "SCN-PAR-DN-200", "SCN-TWIST-STEEP", "SCN-SHORT-UP-100"],
+  "notes": "Synthetic value policy for Chapter 10 (Rajesh Ranjan Mahapatra). Same as-of date, curve and parameter date as the Chapter 9 scenario pairs so that the two measures describe one book."
+}
